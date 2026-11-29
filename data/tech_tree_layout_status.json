@@ -3,21 +3,21 @@
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 199,
+    "placedUnits": 202,
     "groups": 34,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=usa",
     "raw_html": "data/wiki_tree_raw\\USA_air_aviation.html",
-    "updated_at": "2026-10-30T12:03:42+00:00"
+    "updated_at": "2026-11-27T09:49:44+00:00"
   },
   "USA|ground": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 153,
+    "placedUnits": 155,
     "groups": 19,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ground?v=t&t_c=usa",
     "raw_html": "data/wiki_tree_raw\\USA_ground_ground.html",
-    "updated_at": "2026-10-30T12:03:42+00:00"
+    "updated_at": "2026-11-27T09:49:45+00:00"
   },
   "USA|heli": {
     "ok": true,
@@ -27,47 +27,47 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/helicopters?v=t&t_c=usa",
     "raw_html": "data/wiki_tree_raw\\USA_heli_helicopters.html",
-    "updated_at": "2026-10-30T12:03:43+00:00"
+    "updated_at": "2026-11-27T09:49:45+00:00"
   },
   "USA|bluewater": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 56,
+    "placedUnits": 57,
     "groups": 2,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ships?v=t&t_c=usa",
     "raw_html": "data/wiki_tree_raw\\USA_bluewater_ships.html",
-    "updated_at": "2026-10-30T12:03:43+00:00"
+    "updated_at": "2026-11-27T09:49:46+00:00"
   },
   "USA|coastal": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 35,
+    "placedUnits": 36,
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/boats?v=t&t_c=usa",
     "raw_html": "data/wiki_tree_raw\\USA_coastal_boats.html",
-    "updated_at": "2026-10-30T12:03:44+00:00"
+    "updated_at": "2026-11-27T09:49:47+00:00"
   },
   "Germany|air": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 188,
+    "placedUnits": 189,
     "groups": 37,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=germany",
     "raw_html": "data/wiki_tree_raw\\Germany_air_aviation.html",
-    "updated_at": "2026-10-30T12:03:44+00:00"
+    "updated_at": "2026-11-27T09:49:47+00:00"
   },
   "Germany|ground": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 177,
+    "placedUnits": 178,
     "groups": 33,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ground?v=t&t_c=germany",
     "raw_html": "data/wiki_tree_raw\\Germany_ground_ground.html",
-    "updated_at": "2026-10-30T12:03:45+00:00"
+    "updated_at": "2026-11-27T09:49:48+00:00"
   },
   "Germany|heli": {
     "ok": true,
@@ -77,17 +77,17 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/helicopters?v=t&t_c=germany",
     "raw_html": "data/wiki_tree_raw\\Germany_heli_helicopters.html",
-    "updated_at": "2026-10-30T12:03:45+00:00"
+    "updated_at": "2026-11-27T09:49:49+00:00"
   },
   "Germany|bluewater": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 46,
+    "placedUnits": 47,
     "groups": 2,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ships?v=t&t_c=germany",
     "raw_html": "data/wiki_tree_raw\\Germany_bluewater_ships.html",
-    "updated_at": "2026-10-30T12:03:46+00:00"
+    "updated_at": "2026-11-27T09:49:49+00:00"
   },
   "Germany|coastal": {
     "ok": true,
@@ -97,27 +97,27 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/boats?v=t&t_c=germany",
     "raw_html": "data/wiki_tree_raw\\Germany_coastal_boats.html",
-    "updated_at": "2026-10-30T12:03:47+00:00"
+    "updated_at": "2026-11-27T09:49:50+00:00"
   },
   "USSR|air": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 198,
+    "placedUnits": 199,
     "groups": 36,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=ussr",
     "raw_html": "data/wiki_tree_raw\\USSR_air_aviation.html",
-    "updated_at": "2026-10-30T12:03:47+00:00"
+    "updated_at": "2026-11-27T09:49:51+00:00"
   },
   "USSR|ground": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 192,
+    "placedUnits": 194,
     "groups": 27,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ground?v=t&t_c=ussr",
     "raw_html": "data/wiki_tree_raw\\USSR_ground_ground.html",
-    "updated_at": "2026-10-30T12:03:48+00:00"
+    "updated_at": "2026-11-27T09:49:52+00:00"
   },
   "USSR|heli": {
     "ok": true,
@@ -127,17 +127,17 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/helicopters?v=t&t_c=ussr",
     "raw_html": "data/wiki_tree_raw\\USSR_heli_helicopters.html",
-    "updated_at": "2026-10-30T12:03:49+00:00"
+    "updated_at": "2026-11-27T09:49:52+00:00"
   },
   "USSR|bluewater": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 44,
+    "placedUnits": 46,
     "groups": 1,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ships?v=t&t_c=ussr",
     "raw_html": "data/wiki_tree_raw\\USSR_bluewater_ships.html",
-    "updated_at": "2026-10-30T12:03:49+00:00"
+    "updated_at": "2026-11-27T09:49:53+00:00"
   },
   "USSR|coastal": {
     "ok": true,
@@ -147,27 +147,27 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/boats?v=t&t_c=ussr",
     "raw_html": "data/wiki_tree_raw\\USSR_coastal_boats.html",
-    "updated_at": "2026-10-30T12:03:50+00:00"
+    "updated_at": "2026-11-27T09:49:54+00:00"
   },
   "Britain|air": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 164,
+    "placedUnits": 165,
     "groups": 28,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=britain",
     "raw_html": "data/wiki_tree_raw\\Britain_air_aviation.html",
-    "updated_at": "2026-10-30T12:03:50+00:00"
+    "updated_at": "2026-11-27T09:49:54+00:00"
   },
   "Britain|ground": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 144,
+    "placedUnits": 145,
     "groups": 25,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ground?v=t&t_c=britain",
     "raw_html": "data/wiki_tree_raw\\Britain_ground_ground.html",
-    "updated_at": "2026-10-30T12:03:51+00:00"
+    "updated_at": "2026-11-27T09:49:55+00:00"
   },
   "Britain|heli": {
     "ok": true,
@@ -177,17 +177,17 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/helicopters?v=t&t_c=britain",
     "raw_html": "data/wiki_tree_raw\\Britain_heli_helicopters.html",
-    "updated_at": "2026-10-30T12:03:52+00:00"
+    "updated_at": "2026-11-27T09:49:56+00:00"
   },
   "Britain|bluewater": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 57,
+    "placedUnits": 59,
     "groups": 3,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ships?v=t&t_c=britain",
     "raw_html": "data/wiki_tree_raw\\Britain_bluewater_ships.html",
-    "updated_at": "2026-10-30T12:03:52+00:00"
+    "updated_at": "2026-11-27T09:49:56+00:00"
   },
   "Britain|coastal": {
     "ok": true,
@@ -197,27 +197,27 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/boats?v=t&t_c=britain",
     "raw_html": "data/wiki_tree_raw\\Britain_coastal_boats.html",
-    "updated_at": "2026-10-30T12:03:53+00:00"
+    "updated_at": "2026-11-27T09:49:57+00:00"
   },
   "Japan|air": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 140,
+    "placedUnits": 142,
     "groups": 23,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=japan",
     "raw_html": "data/wiki_tree_raw\\Japan_air_aviation.html",
-    "updated_at": "2026-10-30T12:03:53+00:00"
+    "updated_at": "2026-11-27T09:49:58+00:00"
   },
   "Japan|ground": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 86,
+    "placedUnits": 87,
     "groups": 12,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ground?v=t&t_c=japan",
     "raw_html": "data/wiki_tree_raw\\Japan_ground_ground.html",
-    "updated_at": "2026-10-30T12:03:54+00:00"
+    "updated_at": "2026-11-27T09:49:59+00:00"
   },
   "Japan|heli": {
     "ok": true,
@@ -227,17 +227,17 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/helicopters?v=t&t_c=japan",
     "raw_html": "data/wiki_tree_raw\\Japan_heli_helicopters.html",
-    "updated_at": "2026-10-30T12:03:55+00:00"
+    "updated_at": "2026-11-27T09:50:00+00:00"
   },
   "Japan|bluewater": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 54,
+    "placedUnits": 55,
     "groups": 1,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ships?v=t&t_c=japan",
     "raw_html": "data/wiki_tree_raw\\Japan_bluewater_ships.html",
-    "updated_at": "2026-10-30T12:03:55+00:00"
+    "updated_at": "2026-11-27T09:50:00+00:00"
   },
   "Japan|coastal": {
     "ok": true,
@@ -247,27 +247,27 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/boats?v=t&t_c=japan",
     "raw_html": "data/wiki_tree_raw\\Japan_coastal_boats.html",
-    "updated_at": "2026-10-30T12:03:56+00:00"
+    "updated_at": "2026-11-27T09:50:01+00:00"
   },
   "China|air": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 89,
+    "placedUnits": 90,
     "groups": 12,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=china",
     "raw_html": "data/wiki_tree_raw\\China_air_aviation.html",
-    "updated_at": "2026-10-30T12:03:56+00:00"
+    "updated_at": "2026-11-27T09:50:02+00:00"
   },
   "China|ground": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 98,
-    "groups": 14,
+    "placedUnits": 99,
+    "groups": 15,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ground?v=t&t_c=china",
     "raw_html": "data/wiki_tree_raw\\China_ground_ground.html",
-    "updated_at": "2026-10-30T12:03:57+00:00"
+    "updated_at": "2026-11-27T09:50:03+00:00"
   },
   "China|heli": {
     "ok": true,
@@ -277,7 +277,7 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/helicopters?v=t&t_c=china",
     "raw_html": "data/wiki_tree_raw\\China_heli_helicopters.html",
-    "updated_at": "2026-10-30T12:03:58+00:00"
+    "updated_at": "2026-11-27T09:50:03+00:00"
   },
   "China|bluewater": {
     "ok": false,
@@ -285,9 +285,7 @@
     "safe_table_layout": false,
     "placedUnits": 0,
     "groups": 0,
-    "reason": "Not applicable: nation has no naval tech tree",
-    "raw_html": "data/wiki_tree_raw\\China_bluewater_ships.html",
-    "updated_at": "2026-10-30T12:03:58+00:00"
+    "reason": "Not applicable: no playable naval tech tree"
   },
   "China|coastal": {
     "ok": false,
@@ -295,9 +293,7 @@
     "safe_table_layout": false,
     "placedUnits": 0,
     "groups": 0,
-    "reason": "Not applicable: nation has no naval tech tree",
-    "raw_html": "data/wiki_tree_raw\\China_coastal_boats.html",
-    "updated_at": "2026-10-30T12:03:59+00:00"
+    "reason": "Not applicable: no playable naval tech tree"
   },
   "Italy|air": {
     "ok": true,
@@ -307,37 +303,37 @@
     "groups": 19,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=italy",
     "raw_html": "data/wiki_tree_raw\\Italy_air_aviation.html",
-    "updated_at": "2026-10-30T12:03:59+00:00"
+    "updated_at": "2026-11-27T09:50:05+00:00"
   },
   "Italy|ground": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 108,
+    "placedUnits": 110,
     "groups": 13,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ground?v=t&t_c=italy",
     "raw_html": "data/wiki_tree_raw\\Italy_ground_ground.html",
-    "updated_at": "2026-10-30T12:04:00+00:00"
+    "updated_at": "2026-11-27T09:50:06+00:00"
   },
   "Italy|heli": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 9,
+    "placedUnits": 10,
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/helicopters?v=t&t_c=italy",
     "raw_html": "data/wiki_tree_raw\\Italy_heli_helicopters.html",
-    "updated_at": "2026-10-30T12:04:01+00:00"
+    "updated_at": "2026-11-27T09:50:07+00:00"
   },
   "Italy|bluewater": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 37,
+    "placedUnits": 38,
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ships?v=t&t_c=italy",
     "raw_html": "data/wiki_tree_raw\\Italy_bluewater_ships.html",
-    "updated_at": "2026-10-30T12:04:01+00:00"
+    "updated_at": "2026-11-27T09:50:07+00:00"
   },
   "Italy|coastal": {
     "ok": true,
@@ -347,27 +343,27 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/boats?v=t&t_c=italy",
     "raw_html": "data/wiki_tree_raw\\Italy_coastal_boats.html",
-    "updated_at": "2026-10-30T12:04:02+00:00"
+    "updated_at": "2026-11-27T09:50:08+00:00"
   },
   "France|air": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 112,
+    "placedUnits": 113,
     "groups": 13,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=france",
     "raw_html": "data/wiki_tree_raw\\France_air_aviation.html",
-    "updated_at": "2026-10-30T12:04:03+00:00"
+    "updated_at": "2026-11-27T09:50:09+00:00"
   },
   "France|ground": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 107,
-    "groups": 13,
+    "placedUnits": 108,
+    "groups": 14,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ground?v=t&t_c=france",
     "raw_html": "data/wiki_tree_raw\\France_ground_ground.html",
-    "updated_at": "2026-10-30T12:04:03+00:00"
+    "updated_at": "2026-11-27T09:50:10+00:00"
   },
   "France|heli": {
     "ok": true,
@@ -377,47 +373,47 @@
     "groups": 1,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/helicopters?v=t&t_c=france",
     "raw_html": "data/wiki_tree_raw\\France_heli_helicopters.html",
-    "updated_at": "2026-10-30T12:04:04+00:00"
+    "updated_at": "2026-11-27T09:50:11+00:00"
   },
   "France|bluewater": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 36,
+    "placedUnits": 37,
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ships?v=t&t_c=france",
     "raw_html": "data/wiki_tree_raw\\France_bluewater_ships.html",
-    "updated_at": "2026-10-30T12:04:04+00:00"
+    "updated_at": "2026-11-27T09:50:11+00:00"
   },
   "France|coastal": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 26,
+    "placedUnits": 28,
     "groups": 1,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/boats?v=t&t_c=france",
     "raw_html": "data/wiki_tree_raw\\France_coastal_boats.html",
-    "updated_at": "2026-10-30T12:04:05+00:00"
+    "updated_at": "2026-11-27T09:50:12+00:00"
   },
   "Sweden|air": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 75,
+    "placedUnits": 76,
     "groups": 10,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=sweden",
     "raw_html": "data/wiki_tree_raw\\Sweden_air_aviation.html",
-    "updated_at": "2026-10-30T12:04:06+00:00"
+    "updated_at": "2026-11-27T09:50:13+00:00"
   },
   "Sweden|ground": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 97,
+    "placedUnits": 99,
     "groups": 11,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ground?v=t&t_c=sweden",
     "raw_html": "data/wiki_tree_raw\\Sweden_ground_ground.html",
-    "updated_at": "2026-10-30T12:04:06+00:00"
+    "updated_at": "2026-11-27T09:50:13+00:00"
   },
   "Sweden|heli": {
     "ok": true,
@@ -427,7 +423,7 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/helicopters?v=t&t_c=sweden",
     "raw_html": "data/wiki_tree_raw\\Sweden_heli_helicopters.html",
-    "updated_at": "2026-10-30T12:04:07+00:00"
+    "updated_at": "2026-11-27T09:50:14+00:00"
   },
   "Sweden|bluewater": {
     "ok": false,
@@ -435,9 +431,7 @@
     "safe_table_layout": false,
     "placedUnits": 0,
     "groups": 0,
-    "reason": "Not applicable: nation has no naval tech tree",
-    "raw_html": "data/wiki_tree_raw\\Sweden_bluewater_ships.html",
-    "updated_at": "2026-10-30T12:04:07+00:00"
+    "reason": "Not applicable: no playable naval tech tree"
   },
   "Sweden|coastal": {
     "ok": false,
@@ -445,19 +439,17 @@
     "safe_table_layout": false,
     "placedUnits": 0,
     "groups": 0,
-    "reason": "Not applicable: nation has no naval tech tree",
-    "raw_html": "data/wiki_tree_raw\\Sweden_coastal_boats.html",
-    "updated_at": "2026-10-30T12:04:08+00:00"
+    "reason": "Not applicable: no playable naval tech tree"
   },
   "Israel|air": {
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 49,
+    "placedUnits": 50,
     "groups": 5,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=israel",
     "raw_html": "data/wiki_tree_raw\\Israel_air_aviation.html",
-    "updated_at": "2026-10-30T12:04:09+00:00"
+    "updated_at": "2026-11-27T09:50:16+00:00"
   },
   "Israel|ground": {
     "ok": true,
@@ -467,7 +459,7 @@
     "groups": 13,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ground?v=t&t_c=israel",
     "raw_html": "data/wiki_tree_raw\\Israel_ground_ground.html",
-    "updated_at": "2026-10-30T12:04:09+00:00"
+    "updated_at": "2026-11-27T09:50:17+00:00"
   },
   "Israel|heli": {
     "ok": true,
@@ -477,7 +469,7 @@
     "groups": 0,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/helicopters?v=t&t_c=israel",
     "raw_html": "data/wiki_tree_raw\\Israel_heli_helicopters.html",
-    "updated_at": "2026-10-30T12:04:10+00:00"
+    "updated_at": "2026-11-27T09:50:17+00:00"
   },
   "Israel|bluewater": {
     "ok": false,
@@ -485,9 +477,7 @@
     "safe_table_layout": false,
     "placedUnits": 0,
     "groups": 0,
-    "reason": "Not applicable: nation has no naval tech tree",
-    "raw_html": "data/wiki_tree_raw\\Israel_bluewater_ships.html",
-    "updated_at": "2026-10-30T12:04:11+00:00"
+    "reason": "Not applicable: no playable naval tech tree"
   },
   "Israel|coastal": {
     "ok": false,
@@ -495,8 +485,6 @@
     "safe_table_layout": false,
     "placedUnits": 0,
     "groups": 0,
-    "reason": "Not applicable: nation has no naval tech tree",
-    "raw_html": "data/wiki_tree_raw\\Israel_coastal_boats.html",
-    "updated_at": "2026-10-30T12:04:11+00:00"
+    "reason": "Not applicable: no playable naval tech tree"
   }
 }

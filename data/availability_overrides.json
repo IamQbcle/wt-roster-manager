@@ -1041,6 +1041,26 @@
       "en": "Temporary October 2026 Havoc Mk.I promotion; treated as unavailable after the promotion.",
       "ru": "Временная октябрьская акция Havoc Mk.I 2026; после акции считается недоступным.",
       "source": "v3.90 curated audit"
+    },
+    "us_pce_842_class": {
+      "availability": "unavailable",
+      "en": "Coastal Defender event reward, 2026-11-18",
+      "ru": "Coastal Defender event reward, 2026-11-18"
+    },
+    "f2a-1_nvidia": {
+      "availability": "unavailable",
+      "en": "GeForce NOW promotion reward, 2026-11-26",
+      "ru": "GeForce NOW promotion reward, 2026-11-26"
+    },
+    "us_m3a1_stuart_nvidia": {
+      "availability": "unavailable",
+      "en": "GeForce NOW promotion reward, 2026-11-26",
+      "ru": "GeForce NOW promotion reward, 2026-11-26"
+    },
+    "nf_5a_netherlands": {
+      "availability": "available",
+      "en": "Permanent Golden Eagles sale since 2026-11-20",
+      "ru": "Permanent Golden Eagles sale since 2026-11-20"
     }
   }
 }

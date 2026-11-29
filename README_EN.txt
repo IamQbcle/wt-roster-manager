@@ -158,12 +158,17 @@ How to use it:
 
 Imported friend profiles are read-only and do not merge into your main save.
 
+Dynamic battle ratings
+----------------------
+
+Vehicles with weapon-dependent BR options display their available ratings in the roster and trees. In a saved lineup, select the desired configuration using radio buttons in the crew card. Filters and auto-pick take available options into account. Choices are saved per slot, not per vehicle; ownership and crew training stay shared. The app does not set weapons in the game. The reviewed catalogue is retained by the updater; new options are not automatically discovered yet.
+
 Changes
 -------
 
 The “Changes” tab shows what changed after a database update: BR, rank, class, tree placement, added vehicles or missing vehicles.
 
-Only BR changes are treated as actionable: for them the app shows ownership, affected lineups and the reviewed checkbox. Rank, availability, added vehicles and other changes remain purely informational.
+BR and BR-option changes, plus newly added researchable vehicles that fit saved lineups, can be actionable. The app shows affected lineups and review checkboxes. Other rank, availability and tree changes remain informational.
 For a whole update block, you can mark all BR changes as reviewed or mark BR changes for unowned vehicles as reviewed in one action. Reviewed BR changes move below unreviewed ones, so the remaining lineup checks stay at the top.
 
 Updating data

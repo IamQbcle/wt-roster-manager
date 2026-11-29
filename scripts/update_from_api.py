@@ -5546,10 +5546,14 @@ def _vehicle_by_id_v300(items: Any) -> dict[str, dict[str, Any]]:
 
 def _br_map_v300(v: dict[str, Any]) -> dict[str, Any]:
     b = v.get("br", {})
-    if isinstance(b, dict):
-        keys = ("ab", "rb") if v.get("class") in {"coastal", "bluewater"} else ("ab", "rb", "sb")
-        return {k: b.get(k) for k in keys if b.get(k) not in (None, "")}
-    return {"ab": b} if b not in (None, "") else {}
+    if not isinstance(b, dict): return {"ab": b} if b not in (None, "") else {}
+    keys = ("ab", "rb") if v.get("class") in {"coastal", "bluewater"} else ("ab", "rb", "sb") if v.get("class") == "ground" else ("ab", "rb", "sb", "ground_rb", "ground_sb", "naval_ab", "naval_rb")
+    result = {}
+    for k in keys:
+        vals = {o.get("br", {}).get(k) for o in v.get("br_variants", [])}
+        vals.add(b.get(k)); vals = sorted(x for x in vals if isinstance(x, (int, float)))
+        if vals: result[k] = vals if len(vals)>1 else vals[0]
+    return result
 
 def _layout_index_v300(layout: Any) -> dict[str, dict[str, Any]]:
     data = layout.get("items") if isinstance(layout, dict) and isinstance(layout.get("items"), dict) else layout
@@ -5598,6 +5602,7 @@ def _diff_snapshots_v300(old_vehicles: Any, new_vehicles: Any, old_layout: Any, 
         a, b = oldv[vid], newv[vid]
         field_map = [("rank","rank"),("class","class"),("role","role"),("status","status"),("nation","nation")]
         for fld, typ in field_map:
+            if fld == "role" and a.get("roleEn") and a.get("roleEn") == b.get("roleEn"): continue
             if _neq_v300(a.get(fld), b.get(fld)):
                 out.append(_make_change_v300(vid, typ, a.get(fld), b.get(fld)))
         if _neq_v300(_br_map_v300(a), _br_map_v300(b)):
@@ -5659,6 +5664,16 @@ def update_patch_history_v300() -> None:
     # candidate report separate until a new patch version has been confirmed.
     if not version or version in known_patches:
         pending = DATA_DIR / "pending_patch_changes.json"
+        previous_pending = _json_load_v300(pending, {})
+        merged = {(c.get('unit_id'), c.get('change_type')): c for c in previous_pending.get('vehicle_changes', []) if isinstance(c, dict)} if isinstance(previous_pending, dict) else {}
+        for c in changes:
+            key = (c.get('unit_id'), c.get('change_type'))
+            prev = merged.get(key)
+            if prev and prev.get('new') == c.get('old'):
+                c = {**c, 'old': prev.get('old')}
+            if c.get('old') == c.get('new'): merged.pop(key, None)
+            else: merged[key] = c
+        changes = list(merged.values())
         _json_write_v300(pending, {
             "schema": "wt-roster-pending-patch-v390",
             "current_verified_version": history.get("current_version", ""),
@@ -5666,7 +5681,7 @@ def update_patch_history_v300() -> None:
             "reason": "unverified-version" if not version else "already-recorded-version",
             "vehicle_changes": changes,
         })
-        print(f"v3.91 patch history: {len(changes)} candidate changes; not recorded as a game patch. See data/pending_patch_changes.json.")
+        print(f"v3.92 patch history: {len(changes)} candidate changes; not recorded as a game patch. See data/pending_patch_changes.json.")
         return
     # A real new version was supplied explicitly (WT_GAME_VERSION or
     # data/game_version.txt). Only now can we create a new history block.
@@ -5690,7 +5705,7 @@ def update_patch_history_v300() -> None:
     _json_write_v300(snap_dir / "vehicles_snapshot.json", vehicles_now)
     _json_write_v300(snap_dir / "tech_tree_layout_snapshot.json", layout_now)
     (DATA_DIR / "pending_patch_changes.json").unlink(missing_ok=True)
-    print(f"v3.91 patch history: recorded {len(changes)} changes for verified game version {version}.")
+    print(f"v3.92 patch history: recorded {len(changes)} changes for verified game version {version}.")
 
 
 # --- v3.00 network hardening: adaptive API page size for fragile routes ---
@@ -6025,10 +6040,8 @@ def _diff_snapshots_v300(old_vehicles: Any, new_vehicles: Any, old_layout: Any, 
         a, b = oldv[vid], newv[vid]
         if _neq_v300(a.get("availability"), b.get("availability")):
             out.append(_make_change_v300(vid, "availability", a.get("availability"), b.get("availability")))
-        if _neq_v300(a.get("market_available"), b.get("market_available")):
+        if isinstance(a.get("market_available"), bool) and isinstance(b.get("market_available"), bool) and _neq_v300(a.get("market_available"), b.get("market_available")):
             out.append(_make_change_v300(vid, "market_status", a.get("market_available"), b.get("market_available")))
-        if _neq_v300(a.get("availability_reason"), b.get("availability_reason")):
-            out.append(_make_change_v300(vid, "availability", a.get("availability_reason"), b.get("availability_reason")))
     return out
 # --- v3.45 availability and prefix-rule refinements ---
 AVAILABILITY_OVERRIDES_V336.update({
@@ -6282,7 +6295,6 @@ NAVAL_RB_OVERRIDES_CURRENT = {
     # Public WT Vehicles API has no dedicated Naval RB aircraft field.
     # Keep only the current values that the app needs for Naval RB lineup planning.
     "j_22m1a": 9.3,
-    "yak_130_early": 9.3,
     "f3h-2": 9.3,
     "b_66b": 9.3,
     "yak-28b": 9.3,
@@ -6731,6 +6743,11 @@ IMAGE_CURATED_V390 = {
 }
 
 STATUS_CURATED_V390 = {
+    'us_pce_842_class': 'Акционная',
+    'f2a-1_nvidia': 'Акционная',
+    'us_m3a1_stuart_nvidia': 'Акционная',
+    'nf_5a_netherlands': 'Премиум',
+
     "uk_frigate_river": "Маркет",              # HMS Spey; API marketplace flag is incomplete
     "ussr_valentine_mk_9": "Акционная",
     "fw-190a-8_france": "Акционная",           # NC.900
@@ -6750,6 +6767,11 @@ STATUS_CURATED_V390 = {
 }
 
 AVAILABILITY_CURATED_V390 = {
+    'us_pce_842_class': ('unavailable', 'Reviewed 2026-11-27 acquisition method'),
+    'f2a-1_nvidia': ('unavailable', 'Reviewed 2026-11-27 acquisition method'),
+    'us_m3a1_stuart_nvidia': ('unavailable', 'Reviewed 2026-11-27 acquisition method'),
+    'nf_5a_netherlands': ('available', 'Reviewed 2026-11-27 acquisition method'),
+
     "uk_frigate_river": ("available", "Current acquisition method: War Thunder Market."),
     "buccaneer_s1": ("available", "Current acquisition method: War Thunder Market."),
     "fr_trident_class_glaive_p671": ("available", "Current acquisition method: War Thunder Market."),
@@ -6775,6 +6797,11 @@ AVAILABILITY_CURATED_V390 = {
 }
 
 TREE_PLACEMENT_CURATED_V390 = {
+    'us_pce_842_class': ('right', 'reviewed-2026-11-27'),
+    'f2a-1_nvidia': ('right', 'reviewed-2026-11-27'),
+    'us_m3a1_stuart_nvidia': ('right', 'reviewed-2026-11-27'),
+    'nf_5a_netherlands': ('right', 'reviewed-2026-11-27'),
+
     "uk_frigate_river": ("right", "v3.90-curated-market"),
     "buccaneer_s1": ("right", "v3.90-curated-market"),
     "fr_trident_class_glaive_p671": ("right", "v3.90-curated-market"),
@@ -7021,73 +7048,6 @@ def write_lightweight_vehicles(rows: list[dict[str, Any]], image_map: dict[str, 
         p.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"Naval BR schema: removed inapplicable mode fields from {cleaned} vessels.")
 
-# --- TEMPORARY: live server BR corrections of 2026-10-30 --------------------
-# DELETE THIS ENTIRE BLOCK on the NEXT updater revision after confirming that
-# WT Vehicles API has caught up. Official source:
-# https://warthunder.com/ru/game/changelog/current/3200
-# Do NOT edit raw API downloads: keep them as evidence of upstream data.
-# Each (stale_api_value, confirmed_live_value) is mode-specific. Apply only
-# while API is known stale. If upstream matches live, do nothing automatically.
-# If upstream provides a third value, trust it and warn instead of forcing
-# a historical override on a new patch.
-TEMPORARY_LIVE_BR_2026_10_30 = {
-    "f_16a_block_20_mlu": {"sb": (14.0, 13.7)},
-    "hawk_t1a_early": {"ab": (7.7, 7.3), "rb": (7.7, 7.3), "sb": (7.7, 7.3)},
-    "hawk_t1a": {"ab": (7.7, 7.3), "rb": (7.7, 7.3), "sb": (7.7, 7.3)},
-    "n1k2_j": {"ground_rb": (6.7, 6.3)},
-    "n1k2_jko": {"ground_rb": (6.7, 6.3)},
-    "spitfire_mk18e": {"ground_rb": (6.7, 6.3)},
-    "yak-3u": {"ground_rb": (6.7, 6.3)},
-}
-
-_old_write_lightweight_vehicles_live_br_2026_10_30 = write_lightweight_vehicles
-def write_lightweight_vehicles(rows: list[dict[str, Any]], image_map: dict[str, str]) -> None:
-    _old_write_lightweight_vehicles_live_br_2026_10_30(rows, image_map)
-    raw_by_id = {row_identifier(r): r for r in rows if row_identifier(r)}
-    path = DATA_DIR / "vehicles.json"
-    vehicles = json.loads(path.read_text(encoding="utf-8"))
-    count = 0
-    up_to_date = 0
-    warnings = []
-    found = set()
-    for item in vehicles:
-        vid = item.get("id") if isinstance(item, dict) else None
-        if vid not in TEMPORARY_LIVE_BR_2026_10_30:
-            continue
-        found.add(vid)
-        raw_row = raw_by_id.get(vid)
-        if not raw_row:
-            warnings.append(f"{vid}: missing from API download; temporary BR correction skipped")
-            continue
-        api_br = br_values(raw_row)
-        display_br = item.get("br")
-        if not isinstance(display_br, dict):
-            warnings.append(f"{vid}: no BR map in final vehicle; skipped")
-            continue
-        for mode, (stale, live) in TEMPORARY_LIVE_BR_2026_10_30[vid].items():
-            api = api_br.get(mode)
-            if api is None:
-                warnings.append(f"{vid} {mode}: API field missing; skipped")
-            elif abs(float(api) - live) < 0.001:
-                # API caught up: do not override it.
-                up_to_date += 1
-            elif abs(float(api) - stale) < 0.001:
-                # Apply only the known stale -> live transition.
-                if display_br.get(mode) != live:
-                    display_br[mode] = live
-                    count += 1
-            else:
-                warnings.append(f"{vid} {mode}: API BR {api} differs from known stale {stale}; not overriding")
-    for vid in TEMPORARY_LIVE_BR_2026_10_30.keys() - found:
-        warnings.append(f"{vid}: absent from final vehicles; skipped")
-    if count:
-        path.write_text(json.dumps(vehicles, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Temporary 2026-10-30 live BR corrections: applied {count} fields; API already current for {up_to_date} fields.")
-    for warning in warnings:
-        print("WARNING: temporary BR correction:", warning)
-# --- END TEMPORARY LIVE BR BLOCK: REMOVE IN NEXT ITERATION -------------------
-
-
 # --- 2.61 Eagle's Shadow supplementary units and live Wiki tree corrections ---
 # This small final normalization pass is intentionally downstream of the existing
 # v3.90 pipeline. Supplemental entries are removed from the manual layer as soon
@@ -7266,6 +7226,8 @@ def write_lightweight_vehicles(rows: list[dict[str, Any]], image_map: dict[str, 
         print(f"Eagle's Shadow curated: {inserted} API-missing vehicles supplemented; USS Newport News name corrected.")
     except Exception as e:
         print("WARNING: Eagle's Shadow curated supplement failed:",e)
+    from br_variants import apply_catalogue
+    apply_catalogue(DATA_DIR)
 
 _old_parse_wiki_tree_order_eagles_261 = parse_wiki_tree_order
 def parse_wiki_tree_order(rows: list[dict[str, Any]]) -> dict[str, list[str]]:

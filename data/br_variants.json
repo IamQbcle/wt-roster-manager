@@ -1,0 +1,2417 @@
+{
+  "schema": "wt-roster-br-variants-v1",
+  "updated": "2026-11-28",
+  "items": {
+    "ah_60_iaf": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/ah_60_iaf",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 11.3,
+            "rb": 11.3,
+            "sb": 10.7,
+            "ground_rb": 11.3,
+            "ground_sb": 10.7
+          }
+        },
+        {
+          "id": "spike-er",
+          "label_ru": "Spike ER",
+          "label_en": "Spike ER",
+          "br": {
+            "ab": 13,
+            "rb": 13,
+            "sb": 12.3,
+            "ground_rb": 13,
+            "ground_sb": 12.3
+          }
+        },
+        {
+          "id": "spike-er-mitl",
+          "label_ru": "Spike ER (MITL)",
+          "label_en": "Spike ER (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 13,
+            "ground_rb": 13.7,
+            "ground_sb": 13
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 10.7,
+        "rb": 13.0,
+        "sb": 10.7,
+        "ground_rb": 13.0,
+        "ground_sb": 10.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/ah_60_iaf",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "ah_64d_i_saraph": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/ah_64d_i_saraph",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13,
+            "rb": 13,
+            "sb": 10.7,
+            "ground_rb": 13,
+            "ground_sb": 10.7
+          }
+        },
+        {
+          "id": "spike-nlos-mitl",
+          "label_ru": "Spike NLOS (MITL)",
+          "label_en": "Spike NLOS (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 11.3,
+            "ground_rb": 13.7,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 10.7,
+        "rb": 13.0,
+        "sb": 10.7,
+        "ground_rb": 13.0,
+        "ground_sb": 10.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/ah_64d_i_saraph",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "tiger_had_france": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/tiger_had_france",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 10.7,
+            "rb": 10.7,
+            "sb": 10.7,
+            "ground_rb": 10.7,
+            "ground_sb": 10.7
+          }
+        },
+        {
+          "id": "agm-114k",
+          "label_ru": "AGM-114K",
+          "label_en": "AGM-114K",
+          "br": {
+            "ab": 11.3,
+            "rb": 11.3,
+            "sb": 11.3,
+            "ground_rb": 11.3,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 10.7,
+        "rb": 11.3,
+        "sb": 10.7,
+        "ground_rb": 11.3,
+        "ground_sb": 10.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/tiger_had_france",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "tiger_hac_france": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/tiger_hac_france",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 10.7,
+            "rb": 10.7,
+            "sb": 10.7,
+            "ground_rb": 10.7,
+            "ground_sb": 10.7
+          }
+        },
+        {
+          "id": "trigat-lr",
+          "label_ru": "TRIGAT-LR",
+          "label_en": "TRIGAT-LR",
+          "br": {
+            "ab": 13,
+            "rb": 13,
+            "sb": 13,
+            "ground_rb": 13,
+            "ground_sb": 13
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 11.0,
+        "rb": 13.0,
+        "sb": 11.7,
+        "ground_rb": 13.0,
+        "ground_sb": 11.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/tiger_hac_france",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "tiger_had_block2_france": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/tiger_had_block2_france",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13,
+            "rb": 13,
+            "sb": 11.7,
+            "ground_rb": 13,
+            "ground_sb": 11.7
+          }
+        },
+        {
+          "id": "spike-er-mitl",
+          "label_ru": "Spike ER (MITL)",
+          "label_en": "Spike ER (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 12.3,
+            "ground_rb": 13.7,
+            "ground_sb": 12.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 11.0,
+        "rb": 13.0,
+        "sb": 11.7,
+        "ground_rb": 13.0,
+        "ground_sb": 11.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/tiger_had_block2_france",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "ah_64e": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/ah_64e",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13.3,
+            "rb": 13.3,
+            "sb": 11,
+            "ground_rb": 13.3,
+            "ground_sb": 11
+          }
+        },
+        {
+          "id": "spike-nlos-mitl",
+          "label_ru": "Spike NLOS (MITL)",
+          "label_en": "Spike NLOS (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 11.3,
+            "ground_rb": 13.7,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 11.0,
+        "rb": 13.3,
+        "sb": 11.0,
+        "ground_rb": 13.3,
+        "ground_sb": 11.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/ah_64e",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "ah_64e_britain": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/ah_64e_britain",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13.3,
+            "rb": 13.3,
+            "sb": 11,
+            "ground_rb": 13.3,
+            "ground_sb": 11
+          }
+        },
+        {
+          "id": "spike-nlos-mitl",
+          "label_ru": "Spike NLOS (MITL)",
+          "label_en": "Spike NLOS (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 11.3,
+            "ground_rb": 13.7,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 11.0,
+        "rb": 13.3,
+        "sb": 11.0,
+        "ground_rb": 13.3,
+        "ground_sb": 11.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/ah_64e_britain",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "ah_64e_china": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/ah_64e_china",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13.3,
+            "rb": 13.3,
+            "sb": 11,
+            "ground_rb": 13.3,
+            "ground_sb": 11
+          }
+        },
+        {
+          "id": "spike-nlos-mitl",
+          "label_ru": "Spike NLOS (MITL)",
+          "label_en": "Spike NLOS (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 11.3,
+            "ground_rb": 13.7,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 11.0,
+        "rb": 13.3,
+        "sb": 11.0,
+        "ground_rb": 13.3,
+        "ground_sb": 11.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/ah_64e_china",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "ah_64e_indonesia": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/ah_64e_indonesia",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13.3,
+            "rb": 13.3,
+            "sb": 11,
+            "ground_rb": 13.3,
+            "ground_sb": 11
+          }
+        },
+        {
+          "id": "spike-nlos-mitl",
+          "label_ru": "Spike NLOS (MITL)",
+          "label_en": "Spike NLOS (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 11.3,
+            "ground_rb": 13.7,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 11.0,
+        "rb": 13.3,
+        "sb": 11.0,
+        "ground_rb": 13.3,
+        "ground_sb": 11.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/ah_64e_indonesia",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "ah_64e_netherlands": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/ah_64e_netherlands",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13.3,
+            "rb": 13.3,
+            "sb": 11,
+            "ground_rb": 13.3,
+            "ground_sb": 11
+          }
+        },
+        {
+          "id": "spike-nlos-mitl",
+          "label_ru": "Spike NLOS (MITL)",
+          "label_en": "Spike NLOS (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 11.3,
+            "ground_rb": 13.7,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 11.0,
+        "rb": 13.3,
+        "sb": 11.0,
+        "ground_rb": 13.3,
+        "ground_sb": 11.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/ah_64e_netherlands",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "a_129_a": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/a_129_a",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 10.3,
+            "rb": 10.3,
+            "sb": 9.7,
+            "ground_rb": 10.3,
+            "ground_sb": 9.7
+          }
+        },
+        {
+          "id": "agm-114b",
+          "label_ru": "AGM-114B",
+          "label_en": "AGM-114B",
+          "br": {
+            "ab": 11,
+            "rb": 11,
+            "sb": 10.3,
+            "ground_rb": 11,
+            "ground_sb": 10.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 9.7,
+        "rb": 11.0,
+        "sb": 9.7,
+        "ground_rb": 11.0,
+        "ground_sb": 9.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/a_129_a",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "a_129_cbt": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/a_129_cbt",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 10.3,
+            "rb": 10.3,
+            "sb": 9.7,
+            "ground_rb": 10.3,
+            "ground_sb": 9.7
+          }
+        },
+        {
+          "id": "hellfire",
+          "label_ru": "Hellfire",
+          "label_en": "Hellfire",
+          "br": {
+            "ab": 11.3,
+            "rb": 11.3,
+            "sb": 10.7,
+            "ground_rb": 11.3,
+            "ground_sb": 10.7
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 9.7,
+        "rb": 11.3,
+        "sb": 9.7,
+        "ground_rb": 11.3,
+        "ground_sb": 9.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/a_129_cbt",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "a_129_d": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/a_129_d",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 11.3,
+            "rb": 11.3,
+            "sb": 11.3,
+            "ground_rb": 11.3,
+            "ground_sb": 11.3
+          }
+        },
+        {
+          "id": "spike-er",
+          "label_ru": "Spike ER",
+          "label_en": "Spike ER",
+          "br": {
+            "ab": 13,
+            "rb": 13,
+            "sb": 13,
+            "ground_rb": 13,
+            "ground_sb": 13
+          }
+        },
+        {
+          "id": "spike-er-mitl",
+          "label_ru": "Spike ER (MITL)",
+          "label_en": "Spike ER (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 13.7,
+            "ground_rb": 13.7,
+            "ground_sb": 13.7
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 11.0,
+        "rb": 13.0,
+        "sb": 11.7,
+        "ground_rb": 13.0,
+        "ground_sb": 11.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/a_129_d",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "z_9w": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/z_9w",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 9.7,
+            "rb": 9.7,
+            "sb": 9.7,
+            "ground_rb": 9.7,
+            "ground_sb": 9.7
+          }
+        },
+        {
+          "id": "ty-90",
+          "label_ru": "TY-90",
+          "label_en": "TY-90",
+          "br": {
+            "ab": 10.7,
+            "rb": 10.7,
+            "sb": 10.7,
+            "ground_rb": 10.7,
+            "ground_sb": 10.7
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 9.3,
+        "rb": 10.7,
+        "sb": 9.3,
+        "ground_rb": 10.7,
+        "ground_sb": 9.3
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/z_9w",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "z_9wa": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/z_9wa",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 10.3,
+            "rb": 10.3,
+            "sb": 10.3,
+            "ground_rb": 10.3,
+            "ground_sb": 10.3
+          }
+        },
+        {
+          "id": "ty-90",
+          "label_ru": "TY-90",
+          "label_en": "TY-90",
+          "br": {
+            "ab": 11,
+            "rb": 11,
+            "sb": 11,
+            "ground_rb": 11,
+            "ground_sb": 11
+          }
+        },
+        {
+          "id": "akd-9",
+          "label_ru": "AKD-9",
+          "label_en": "AKD-9",
+          "br": {
+            "ab": 11.3,
+            "rb": 11.3,
+            "sb": 11.3,
+            "ground_rb": 11.3,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 9.7,
+        "rb": 11.3,
+        "sb": 9.7,
+        "ground_rb": 11.3,
+        "ground_sb": 9.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/z_9wa",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "ah_1w": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/ah_1w",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 10.3,
+            "rb": 10.3,
+            "sb": 10.3,
+            "ground_rb": 10.3,
+            "ground_sb": 10.3
+          }
+        },
+        {
+          "id": "advanced",
+          "label_ru": "AGM-114B / AIM-9L / APKWS",
+          "label_en": "AGM-114B / AIM-9L / APKWS",
+          "br": {
+            "ab": 11,
+            "rb": 11,
+            "sb": 11,
+            "ground_rb": 11,
+            "ground_sb": 11
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 10.0,
+        "rb": 11.0,
+        "sb": 10.7,
+        "ground_rb": 11.0,
+        "ground_sb": 10.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/ah_1w",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "ah_1w_china": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/ah_1w_china",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 10.3,
+            "rb": 10.3,
+            "sb": 10.3,
+            "ground_rb": 10.3,
+            "ground_sb": 10.3
+          }
+        },
+        {
+          "id": "advanced",
+          "label_ru": "AGM-114B / AIM-9L / APKWS",
+          "label_en": "AGM-114B / AIM-9L / APKWS",
+          "br": {
+            "ab": 11,
+            "rb": 11,
+            "sb": 11,
+            "ground_rb": 11,
+            "ground_sb": 11
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 10.0,
+        "rb": 11.0,
+        "sb": 10.7,
+        "ground_rb": 11.0,
+        "ground_sb": 10.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/ah_1w_china",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "z_19": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/z_19",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 11,
+            "rb": 11,
+            "sb": 11,
+            "ground_rb": 11,
+            "ground_sb": 11
+          }
+        },
+        {
+          "id": "ty-90",
+          "label_ru": "TY-90",
+          "label_en": "TY-90",
+          "br": {
+            "ab": 12.3,
+            "rb": 12.3,
+            "sb": 12.3,
+            "ground_rb": 12.3,
+            "ground_sb": 12.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 10.3,
+        "rb": 12.3,
+        "sb": 10.3,
+        "ground_rb": 12.3,
+        "ground_sb": 10.3
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/z_19",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "z_19e": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/z_19e",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 11,
+            "rb": 11,
+            "sb": 11,
+            "ground_rb": 11,
+            "ground_sb": 11
+          }
+        },
+        {
+          "id": "ty-90",
+          "label_ru": "TY-90",
+          "label_en": "TY-90",
+          "br": {
+            "ab": 12.3,
+            "rb": 12.3,
+            "sb": 12.3,
+            "ground_rb": 12.3,
+            "ground_sb": 12.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 10.3,
+        "rb": 12.3,
+        "sb": 10.3,
+        "ground_rb": 12.3,
+        "ground_sb": 10.3
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/z_19e",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "z_10me": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/z_10me",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13.3,
+            "rb": 13.3,
+            "sb": 11,
+            "ground_rb": 13.3,
+            "ground_sb": 11
+          }
+        },
+        {
+          "id": "cm-502kg-mitl",
+          "label_ru": "CM-502KG (MITL)",
+          "label_en": "CM-502KG (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 11.3,
+            "ground_rb": 13.7,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 11.0,
+        "rb": 13.3,
+        "sb": 11.0,
+        "ground_rb": 13.3,
+        "ground_sb": 11.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/z_10me",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "lynx_ah_mk1": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/lynx_ah_mk1",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 10.3,
+            "rb": 10.3,
+            "sb": 10.3,
+            "ground_rb": 10.3,
+            "ground_sb": 10.3
+          }
+        },
+        {
+          "id": "atas",
+          "label_ru": "ATAS",
+          "label_en": "ATAS",
+          "br": {
+            "ab": 10.7,
+            "rb": 10.7,
+            "sb": 10.7,
+            "ground_rb": 10.7,
+            "ground_sb": 10.7
+          }
+        },
+        {
+          "id": "agm-114b",
+          "label_ru": "AGM-114B",
+          "label_en": "AGM-114B",
+          "br": {
+            "ab": 11.3,
+            "rb": 11.3,
+            "sb": 11.3,
+            "ground_rb": 11.3,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 9.7,
+        "rb": 11.3,
+        "sb": 10.0,
+        "ground_rb": 11.3,
+        "ground_sb": 10.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/lynx_ah_mk1",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "g_lynx": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/g_lynx",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 10.3,
+            "rb": 10.3,
+            "sb": 10.3,
+            "ground_rb": 10.3,
+            "ground_sb": 10.3
+          }
+        },
+        {
+          "id": "atas",
+          "label_ru": "ATAS",
+          "label_en": "ATAS",
+          "br": {
+            "ab": 10.7,
+            "rb": 10.7,
+            "sb": 10.7,
+            "ground_rb": 10.7,
+            "ground_sb": 10.7
+          }
+        },
+        {
+          "id": "agm-114b",
+          "label_ru": "AGM-114B",
+          "label_en": "AGM-114B",
+          "br": {
+            "ab": 11.3,
+            "rb": 11.3,
+            "sb": 11.3,
+            "ground_rb": 11.3,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 9.7,
+        "rb": 11.3,
+        "sb": 10.0,
+        "ground_rb": 11.3,
+        "ground_sb": 10.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/g_lynx",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "aw_159": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/aw_159",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 12,
+            "rb": 12,
+            "sb": 12,
+            "ground_rb": 12,
+            "ground_sb": 12
+          }
+        },
+        {
+          "id": "spike-nlos",
+          "label_ru": "Spike NLOS",
+          "label_en": "Spike NLOS",
+          "br": {
+            "ab": 12.7,
+            "rb": 12.7,
+            "sb": 12.7,
+            "ground_rb": 12.7,
+            "ground_sb": 12.7
+          }
+        },
+        {
+          "id": "spike-nlos-mitl",
+          "label_ru": "Spike NLOS (MITL)",
+          "label_en": "Spike NLOS (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 13.7,
+            "ground_rb": 13.7,
+            "ground_sb": 13.7
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 10.7,
+        "rb": 12.7,
+        "sb": 10.7,
+        "ground_rb": 12.7,
+        "ground_sb": 10.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/aw_159",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "mi_35p": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/mi_35p",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 11.3,
+            "rb": 11.3,
+            "sb": 11.3,
+            "ground_rb": 11.3,
+            "ground_sb": 11.3
+          }
+        },
+        {
+          "id": "vikhr",
+          "label_ru": "9K127 Vikhr",
+          "label_en": "9K127 Vikhr",
+          "br": {
+            "ab": 12,
+            "rb": 12,
+            "sb": 12,
+            "ground_rb": 12,
+            "ground_sb": 12
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 11.0,
+        "rb": 12.0,
+        "sb": 10.7,
+        "ground_rb": 12.0,
+        "ground_sb": 10.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/mi_35p",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "mi_28nm": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/mi_28nm",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13.3,
+            "rb": 13.3,
+            "sb": 11,
+            "ground_rb": 13.3,
+            "ground_sb": 11
+          }
+        },
+        {
+          "id": "lmur-mitl",
+          "label_ru": "LMUR (MITL)",
+          "label_en": "LMUR (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 11.3,
+            "ground_rb": 13.7,
+            "ground_sb": 11.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 11.0,
+        "rb": 13.3,
+        "sb": 11.0,
+        "ground_rb": 13.3,
+        "ground_sb": 11.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/mi_28nm",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "h145m": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/h145m",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13,
+            "rb": 13,
+            "sb": 12.7,
+            "ground_rb": 13,
+            "ground_sb": 12.7
+          }
+        },
+        {
+          "id": "spike-er-mitl",
+          "label_ru": "Spike ER (MITL)",
+          "label_en": "Spike ER (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 13.3,
+            "ground_rb": 13.7,
+            "ground_sb": 13.3
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 10.0,
+        "rb": 13.0,
+        "sb": 12.7,
+        "ground_rb": 13.0,
+        "ground_sb": 12.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/h145m",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "tiger_uht": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/tiger_uht",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 10.7,
+            "rb": 10.7,
+            "sb": 10.3,
+            "ground_rb": 10.7,
+            "ground_sb": 10.3
+          }
+        },
+        {
+          "id": "pars-3-lr",
+          "label_ru": "PARS 3 LR",
+          "label_en": "PARS 3 LR",
+          "br": {
+            "ab": 13,
+            "rb": 13,
+            "sb": 12.7,
+            "ground_rb": 13,
+            "ground_sb": 12.7
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 10.0,
+        "rb": 13.0,
+        "sb": 10.7,
+        "ground_rb": 13.0,
+        "ground_sb": 10.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/tiger_uht",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "j_22m1a": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/j_22m1a",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 9,
+            "rb": 9,
+            "sb": 9,
+            "ground_rb": 9.3,
+            "ground_sb": 9.3,
+            "naval_ab": 9.3,
+            "naval_rb": 9.3
+          }
+        },
+        {
+          "id": "guided-1",
+          "label_ru": "FAB-250 PGB / GROM / E-24-A1",
+          "label_en": "FAB-250 PGB / GROM / E-24-A1",
+          "br": {
+            "ab": 10.3,
+            "rb": 10.3,
+            "sb": 10.3,
+            "ground_rb": 10.7,
+            "ground_sb": 10.7,
+            "naval_ab": 10.7,
+            "naval_rb": 10.7
+          }
+        },
+        {
+          "id": "guided-2",
+          "label_ru": "BPB3-240 / GROM-B / AGM-65B",
+          "label_en": "BPB3-240 / GROM-B / AGM-65B",
+          "br": {
+            "ab": 11,
+            "rb": 11,
+            "sb": 11,
+            "ground_rb": 11.3,
+            "ground_sb": 11.3,
+            "naval_ab": 11.3,
+            "naval_rb": 11.3
+          }
+        },
+        {
+          "id": "kosava",
+          "label_ru": "Kosava 3 TM",
+          "label_en": "Kosava 3 TM",
+          "br": {
+            "ab": 11.3,
+            "rb": 11.3,
+            "sb": 11.3,
+            "ground_rb": 11.7,
+            "ground_sb": 11.7,
+            "naval_ab": 11.7,
+            "naval_rb": 11.7
+          }
+        }
+      ],
+      "base_corrections": {
+        "ground_sb": {
+          "old": 9.0,
+          "new": 9.3
+        },
+        "naval_ab": {
+          "old": null,
+          "new": 9.3
+        }
+      },
+      "previous_br": {
+        "ab": 9.0,
+        "rb": 9.0,
+        "sb": 9.0,
+        "ground_rb": 11.7,
+        "ground_sb": 9.0,
+        "naval_rb": 9.3
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/j_22m1a",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "su_25sm3": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/su_25sm3",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 11.7,
+            "rb": 10.7,
+            "sb": 11.7,
+            "ground_rb": 12,
+            "ground_sb": 11.7,
+            "naval_ab": 11.7,
+            "naval_rb": 10.7
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "kh-38",
+          "label_ru": "Kh-38",
+          "label_en": "Kh-38",
+          "br": {
+            "ab": 12.7,
+            "rb": 11.7,
+            "sb": 12.7,
+            "ground_rb": 13,
+            "ground_sb": 12.7,
+            "naval_ab": 12.7,
+            "naval_rb": 11.7
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        }
+      ],
+      "base_corrections": {
+        "naval_ab": {
+          "old": null,
+          "new": 11.7
+        },
+        "naval_rb": {
+          "old": null,
+          "new": 10.7
+        }
+      },
+      "previous_br": {
+        "ab": 12.3,
+        "rb": 11.7,
+        "sb": 11.7,
+        "ground_rb": 13.0,
+        "ground_sb": 11.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/su_25sm3",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "mig-21_bison": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/mig-21_bison",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 12.3,
+            "rb": 12.3,
+            "sb": 12.3,
+            "ground_rb": 11.7,
+            "ground_sb": 11.7,
+            "naval_ab": 12.3,
+            "naval_rb": 12.3
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "rvv-ae",
+          "label_ru": "RVV-AE",
+          "label_en": "RVV-AE",
+          "br": {
+            "ab": 13.3,
+            "rb": 13.3,
+            "sb": 13.3,
+            "ground_rb": 12.7,
+            "ground_sb": 12.7,
+            "naval_ab": 13.3,
+            "naval_rb": 13.3
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        }
+      ],
+      "base_corrections": {
+        "ground_sb": {
+          "old": 12.3,
+          "new": 11.7
+        },
+        "naval_ab": {
+          "old": null,
+          "new": 12.3
+        },
+        "naval_rb": {
+          "old": null,
+          "new": 12.3
+        }
+      },
+      "previous_br": {
+        "ab": 12.3,
+        "rb": 12.3,
+        "sb": 12.3,
+        "ground_rb": 11.7,
+        "ground_sb": 12.3
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/mig-21_bison",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "yak_141": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/yak_141",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 12.7,
+            "rb": 12.7,
+            "sb": 12.7,
+            "ground_rb": 11.7,
+            "ground_sb": 11.7,
+            "naval_ab": 12.7,
+            "naval_rb": 12.7
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "r-77",
+          "label_ru": "R-77",
+          "label_en": "R-77",
+          "br": {
+            "ab": 13.3,
+            "rb": 13.3,
+            "sb": 13.3,
+            "ground_rb": 12.3,
+            "ground_sb": 12.3,
+            "naval_ab": 13.3,
+            "naval_rb": 13.3
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        }
+      ],
+      "base_corrections": {
+        "ground_sb": {
+          "old": 12.7,
+          "new": 11.7
+        },
+        "naval_ab": {
+          "old": null,
+          "new": 12.7
+        },
+        "naval_rb": {
+          "old": null,
+          "new": 12.7
+        }
+      },
+      "previous_br": {
+        "ab": 12.7,
+        "rb": 12.7,
+        "sb": 12.7,
+        "ground_rb": 11.7,
+        "ground_sb": 12.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/yak_141",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "su_25tm": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/su_25tm",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 12,
+            "rb": 11.3,
+            "sb": 11.7,
+            "ground_rb": 11.7,
+            "ground_sb": 11.7,
+            "naval_ab": 12.0,
+            "naval_rb": 11.3
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "r-27-arm",
+          "label_ru": "R-27 / ARM",
+          "label_en": "R-27 / ARM",
+          "br": {
+            "ab": 12.3,
+            "rb": 11.7,
+            "sb": 12,
+            "ground_rb": 12,
+            "ground_sb": 12,
+            "naval_ab": 12.3,
+            "naval_rb": 11.7
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "r-77",
+          "label_ru": "R-77",
+          "label_en": "R-77",
+          "br": {
+            "ab": 13.3,
+            "rb": 12.7,
+            "sb": 13,
+            "ground_rb": 13,
+            "ground_sb": 13,
+            "naval_ab": 13.3,
+            "naval_rb": 12.7
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        }
+      ],
+      "base_corrections": {
+        "naval_ab": {
+          "old": null,
+          "new": 12.0
+        },
+        "naval_rb": {
+          "old": null,
+          "new": 11.3
+        }
+      },
+      "previous_br": {
+        "ab": 12.0,
+        "rb": 11.3,
+        "sb": 11.7,
+        "ground_rb": 12.0,
+        "ground_sb": 11.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/su_25tm",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "saab_jas39a": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/saab_jas39a",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13,
+            "rb": 13,
+            "sb": 13,
+            "ground_rb": 12.3,
+            "ground_sb": 12,
+            "naval_ab": 13.0,
+            "naval_rb": 13.0
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "aim-120",
+          "label_ru": "RB 99 (AIM-120)",
+          "label_en": "RB 99 (AIM-120)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 13.7,
+            "ground_rb": 13,
+            "ground_sb": 12.7,
+            "naval_ab": 13.7,
+            "naval_rb": 13.7
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        }
+      ],
+      "base_corrections": {
+        "ground_sb": {
+          "old": 13.0,
+          "new": 12.0
+        },
+        "naval_ab": {
+          "old": null,
+          "new": 13.0
+        },
+        "naval_rb": {
+          "old": null,
+          "new": 13.0
+        }
+      },
+      "previous_br": {
+        "ab": 13.0,
+        "rb": 13.0,
+        "sb": 13.0,
+        "ground_rb": 12.3,
+        "ground_sb": 13.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/saab_jas39a",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "f3h-2": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/f3h-2",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 9,
+            "rb": 9,
+            "sb": 9,
+            "ground_rb": 8.3,
+            "ground_sb": 8.3,
+            "naval_ab": 9.3,
+            "naval_rb": 9.3
+          }
+        },
+        {
+          "id": "aim-7",
+          "label_ru": "AIM-7C",
+          "label_en": "AIM-7C",
+          "br": {
+            "ab": 9.3,
+            "rb": 9.3,
+            "sb": 9.3,
+            "ground_rb": 8.7,
+            "ground_sb": 8.7,
+            "naval_ab": 9.7,
+            "naval_rb": 9.7
+          }
+        }
+      ],
+      "base_corrections": {
+        "ground_sb": {
+          "old": 9.0,
+          "new": 8.3
+        },
+        "naval_ab": {
+          "old": null,
+          "new": 9.3
+        }
+      },
+      "previous_br": {
+        "ab": 9.3,
+        "rb": 9.3,
+        "sb": 9.3,
+        "ground_rb": 8.7,
+        "ground_sb": 9.3,
+        "naval_rb": 9.3
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/f3h-2",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "a_10a_early": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/a_10a_early",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 8.7,
+            "rb": 9,
+            "sb": 9.3,
+            "ground_rb": 9.7,
+            "ground_sb": 9.7,
+            "naval_ab": 8.7,
+            "naval_rb": 9.0
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "advanced",
+          "label_ru": "AIM-9L / AGM-65 / GBU-8",
+          "label_en": "AIM-9L / AGM-65 / GBU-8",
+          "br": {
+            "ab": 10,
+            "rb": 10.3,
+            "sb": 10.7,
+            "ground_rb": 11,
+            "ground_sb": 11,
+            "naval_ab": 10.0,
+            "naval_rb": 10.3
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        }
+      ],
+      "base_corrections": {
+        "ground_sb": {
+          "old": 9.3,
+          "new": 9.7
+        },
+        "naval_ab": {
+          "old": null,
+          "new": 8.7
+        },
+        "naval_rb": {
+          "old": null,
+          "new": 9.0
+        }
+      },
+      "previous_br": {
+        "ab": 10.0,
+        "rb": 10.3,
+        "sb": 10.7,
+        "ground_rb": 11.0,
+        "ground_sb": 10.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/a_10a_early",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "saab_f35_wdns": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/saab_f35_wdns",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 9.7,
+            "rb": 9.7,
+            "sb": 9.7,
+            "ground_rb": 9.3,
+            "ground_sb": 9.3,
+            "naval_ab": 9.7,
+            "naval_rb": 9.7
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "aim-9n",
+          "label_ru": "AIM-9N",
+          "label_en": "AIM-9N",
+          "br": {
+            "ab": 10.3,
+            "rb": 10.3,
+            "sb": 10.3,
+            "ground_rb": 10,
+            "ground_sb": 10,
+            "naval_ab": 10.3,
+            "naval_rb": 10.3
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        }
+      ],
+      "base_corrections": {
+        "ground_sb": {
+          "old": 9.7,
+          "new": 9.3
+        },
+        "naval_ab": {
+          "old": null,
+          "new": 9.7
+        },
+        "naval_rb": {
+          "old": null,
+          "new": 9.7
+        }
+      },
+      "previous_br": {
+        "ab": 10.3,
+        "rb": 10.3,
+        "sb": 10.3,
+        "ground_rb": 10.0,
+        "ground_sb": 10.3
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/saab_f35_wdns",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "buccaneer_s2b": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/buccaneer_s2b",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 9.7,
+            "rb": 9.7,
+            "sb": 9.7,
+            "ground_rb": 11,
+            "ground_sb": 11,
+            "naval_ab": 9.7,
+            "naval_rb": 9.7
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "advanced",
+          "label_ru": "AIM-9L / AJ.168 Martel / ARM",
+          "label_en": "AIM-9L / AJ.168 Martel / ARM",
+          "br": {
+            "ab": 10.3,
+            "rb": 10.3,
+            "sb": 10.3,
+            "ground_rb": 11.7,
+            "ground_sb": 11.7,
+            "naval_ab": 10.3,
+            "naval_rb": 10.3
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        }
+      ],
+      "base_corrections": {
+        "ground_sb": {
+          "old": 9.7,
+          "new": 11.0
+        },
+        "naval_ab": {
+          "old": null,
+          "new": 9.7
+        },
+        "naval_rb": {
+          "old": null,
+          "new": 9.7
+        }
+      },
+      "previous_br": {
+        "ab": 10.7,
+        "rb": 10.7,
+        "sb": 10.7,
+        "ground_rb": 11.7,
+        "ground_sb": 10.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/buccaneer_s2b",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "f-5e_switzerland": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/f-5e_switzerland",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 11.3,
+            "rb": 11,
+            "sb": 11.3,
+            "ground_rb": 11.7,
+            "ground_sb": 11.3,
+            "naval_ab": 11.3,
+            "naval_rb": 11.0
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "flz-63-90",
+          "label_ru": "Flz Lwf 63/90",
+          "label_en": "Flz Lwf 63/90",
+          "br": {
+            "ab": 11.7,
+            "rb": 11.3,
+            "sb": 11.7,
+            "ground_rb": 12,
+            "ground_sb": 11.7,
+            "naval_ab": 11.7,
+            "naval_rb": 11.3
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "agm-65dg",
+          "label_ru": "AGM-65D/G",
+          "label_en": "AGM-65D/G",
+          "br": {
+            "ab": 12,
+            "rb": 11.7,
+            "sb": 12,
+            "ground_rb": 12.3,
+            "ground_sb": 12,
+            "naval_ab": 12.0,
+            "naval_rb": 11.7
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        }
+      ],
+      "base_corrections": {
+        "naval_ab": {
+          "old": null,
+          "new": 11.3
+        },
+        "naval_rb": {
+          "old": null,
+          "new": 11.0
+        }
+      },
+      "previous_br": {
+        "ab": 11.3,
+        "rb": 11.0,
+        "sb": 11.3,
+        "ground_rb": 11.7,
+        "ground_sb": 11.3
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/f-5e_switzerland",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "f_2a_adtw": {
+      "date": "2026-11-11",
+      "source": "https://warthunder.com/en/game/changelog/current/1915",
+      "wiki": "https://wiki.warthunder.com/unit/f_2a_adtw",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13,
+            "rb": 13,
+            "sb": 13,
+            "ground_rb": 12,
+            "ground_sb": 12,
+            "naval_ab": 13.0,
+            "naval_rb": 13.0
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "jdam",
+          "label_ru": "J/AAQ-2 / JDAM",
+          "label_en": "J/AAQ-2 / JDAM",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 13.7,
+            "ground_rb": 12.7,
+            "ground_sb": 12.7,
+            "naval_ab": 13.7,
+            "naval_rb": 13.7
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "aam-4",
+          "label_ru": "AAM-4",
+          "label_en": "AAM-4",
+          "br": {
+            "ab": 14,
+            "rb": 14,
+            "sb": 14,
+            "ground_rb": 13,
+            "ground_sb": 13,
+            "naval_ab": 14.0,
+            "naval_rb": 14.0
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        }
+      ],
+      "base_corrections": {
+        "ground_sb": {
+          "old": 13.0,
+          "new": 12.0
+        },
+        "naval_ab": {
+          "old": null,
+          "new": 13.0
+        },
+        "naval_rb": {
+          "old": null,
+          "new": 13.0
+        }
+      },
+      "previous_br": {
+        "ab": 13.0,
+        "rb": 13.0,
+        "sb": 13.0,
+        "ground_rb": 12.7,
+        "ground_sb": 13.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/f_2a_adtw",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "yak_130_early": {
+      "date": "2026-11-19",
+      "source": "https://forum.warthunder.com/t/server-update-19-11-2026/366049",
+      "wiki": "https://wiki.warthunder.com/unit/yak_130_early",
+      "basis": "Official server patch 19 Nov; datamine .31 (all modes) and .32 (Air AB correction).",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 9.3,
+            "rb": 9.0,
+            "sb": 9.0,
+            "ground_rb": 9.0,
+            "ground_sb": 9.0,
+            "naval_rb": 9.0,
+            "naval_ab": 9.0
+          }
+        },
+        {
+          "id": "kab-500kr",
+          "label_ru": "КАБ-500Кр / KAB-500Kr",
+          "label_en": "КАБ-500Кр / KAB-500Kr",
+          "br": {
+            "ab": 10.7,
+            "rb": 10.3,
+            "ground_rb": 10.3,
+            "naval_ab": 10.3,
+            "naval_rb": 10.3,
+            "sb": 10.3,
+            "ground_sb": 10.3
+          }
+        }
+      ],
+      "base_corrections": {
+        "ab": {
+          "old": 9.7,
+          "new": 9.3
+        },
+        "ground_rb": {
+          "old": 10.3,
+          "new": 9.0
+        },
+        "naval_rb": {
+          "old": 9.3,
+          "new": 9.0
+        },
+        "naval_ab": {
+          "old": null,
+          "new": 9.0
+        },
+        "ground_sb": {
+          "old": 9.7,
+          "new": 9.0
+        }
+      },
+      "previous_br": {
+        "ab": 9.7,
+        "rb": 9.0,
+        "sb": 9.0,
+        "ground_rb": 10.3,
+        "ground_sb": 9.7,
+        "naval_rb": 9.3
+      },
+      "reference_sources": [
+        "https://forum.warthunder.com/t/server-update-19-11-2026/366049/1",
+        "https://gist.github.com/gszabi99/505ed43b4c41004f20387e2fa250c4d1",
+        "https://gist.github.com/gszabi99/1f115ee6681456491d67175a14fda1ae"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.32"
+    },
+    "saab_jas39_pre_serie": {
+      "date": "2026-11-11",
+      "source": "https://wiki.warthunder.com/unit/saab_jas39_pre_serie",
+      "wiki": "https://wiki.warthunder.com/unit/saab_jas39_pre_serie",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13,
+            "rb": 13,
+            "sb": 13,
+            "ground_rb": 12.3,
+            "ground_sb": 12,
+            "naval_ab": 13.0,
+            "naval_rb": 13.0
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        },
+        {
+          "id": "aim-120",
+          "label_ru": "RB 99 (AIM-120)",
+          "label_en": "RB 99 (AIM-120)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 13.7,
+            "ground_rb": 13,
+            "ground_sb": 12.7,
+            "naval_ab": 13.7,
+            "naval_rb": 13.7
+          },
+          "naval_basis": "Official Wiki naval base + verified addMrank steps (not a separate observed in-client rating)"
+        }
+      ],
+      "base_corrections": {
+        "ground_sb": {
+          "old": 13.0,
+          "new": 12
+        },
+        "naval_ab": {
+          "old": null,
+          "new": 13.0
+        },
+        "naval_rb": {
+          "old": null,
+          "new": 13.0
+        }
+      },
+      "previous_br": {
+        "ab": 13.0,
+        "rb": 13.0,
+        "sb": 13.0,
+        "ground_rb": 12.3,
+        "ground_sb": 13.0
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/saab_jas39_pre_serie",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    },
+    "aw_249_pre_serie": {
+      "date": "2026-11-11",
+      "source": "https://wiki.warthunder.com/unit/aw_249_pre_serie",
+      "wiki": "https://wiki.warthunder.com/unit/aw_249_pre_serie",
+      "basis": "Japanese game-data table 2.61.0.17 cross-referenced against official Wiki collection and published patch notes; naval values without explicit rows use official Wiki naval base and confirmed discrete BR increment.",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 13.3,
+            "rb": 13.3,
+            "sb": 11.7,
+            "ground_rb": 13.3,
+            "ground_sb": 11.7
+          }
+        },
+        {
+          "id": "spike-er",
+          "label_ru": "Spike ER / Spike ER (MITL)",
+          "label_en": "Spike ER / Spike ER (MITL)",
+          "br": {
+            "ab": 13.7,
+            "rb": 13.7,
+            "sb": 12,
+            "ground_rb": 13.7,
+            "ground_sb": 12
+          }
+        }
+      ],
+      "base_corrections": {},
+      "previous_br": {
+        "ab": 13.3,
+        "rb": 13.3,
+        "sb": 11.7,
+        "ground_rb": 13.3,
+        "ground_sb": 11.7
+      },
+      "reference_sources": [
+        "https://wiki.warthunder.com/unit/aw_249_pre_serie",
+        "https://wikiwiki.jp/warthunder/Sandbox/経済欄可変BR対応",
+        "https://wiki.warthunder.com/collections/feature/dynamic_br",
+        "https://warthunder.com/en/game/changelog/current/1915"
+      ],
+      "reviewed_on": "2026-11-28",
+      "reference_version": "2.61.0.17"
+    }
+  }
+}

@@ -2,31 +2,31 @@
   "logic_version": "v2.45",
   "pages": {
     "aviation": {
-      "reason": "HTTP 200 lines=3254 via requests url=https://wiki.warthunder.com/aviation?v=t",
-      "lines": 3254,
+      "reason": "HTTP 200 lines=3292 via requests url=https://wiki.warthunder.com/aviation?v=t",
+      "lines": 3292,
       "blocks": 10
     },
     "ground": {
-      "reason": "HTTP 200 lines=2791 via requests url=https://wiki.warthunder.com/ground?v=t",
-      "lines": 2791,
+      "reason": "HTTP 200 lines=2808 via requests url=https://wiki.warthunder.com/ground?v=t",
+      "lines": 2808,
       "blocks": 10
     },
     "helicopters": {
-      "reason": "HTTP 200 lines=629 via requests url=https://wiki.warthunder.com/helicopters?v=t",
-      "lines": 629,
+      "reason": "HTTP 200 lines=634 via requests url=https://wiki.warthunder.com/helicopters?v=t",
+      "lines": 634,
       "blocks": 10
     },
     "ships": {
-      "reason": "HTTP 200 lines=1118 via requests url=https://wiki.warthunder.com/ships?v=t",
-      "lines": 1118,
+      "reason": "HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?v=t",
+      "lines": 1131,
       "blocks": 7
     },
     "boats": {
-      "reason": "HTTP 200 lines=913 via requests url=https://wiki.warthunder.com/boats?v=t",
-      "lines": 913,
+      "reason": "HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?v=t",
+      "lines": 924,
       "blocks": 7
     }
   },
   "oldWikiSpecialCount": 0,
-  "updated_at": "2026-10-30T12:03:20+00:00"
+  "updated_at": "2026-11-27T09:49:10+00:00"
 }

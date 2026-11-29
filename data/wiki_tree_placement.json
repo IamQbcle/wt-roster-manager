@@ -217,6 +217,15 @@
       "source": "api/status+raw-api-status",
       "page": "aviation"
     },
+    "f2a-1_nvidia": {
+      "placement": "right",
+      "rank": "I",
+      "nation": "USA",
+      "class": "air",
+      "visibleName": "F2A-1 TD",
+      "source": "reviewed-2026-11-27",
+      "page": "aviation"
+    },
     "p-400": {
       "placement": "left",
       "rank": "II",
@@ -785,7 +794,7 @@
       "visibleName": "",
       "source": "unit-override-right-v263",
       "page": "fallback",
-      "status": "Акционная"
+      "status": "Маркет"
     },
     "fr_1_fireball": {
       "placement": "right",
@@ -1743,6 +1752,15 @@
       "source": "api/status+raw-api-status",
       "page": "aviation"
     },
+    "fa_18d_late": {
+      "placement": "right",
+      "rank": "VIII",
+      "nation": "USA",
+      "class": "air",
+      "visibleName": "F/A-18D",
+      "source": "api/status+raw-api-status",
+      "page": "aviation"
+    },
     "f_16c_block_52_aesa": {
       "placement": "left",
       "rank": "IX",
@@ -1770,12 +1788,21 @@
       "source": "wiki-tree-left",
       "page": "aviation"
     },
-    "bf-109b_2": {
+    "f_15ex": {
+      "placement": "left",
+      "rank": "IX",
+      "nation": "USA",
+      "class": "air",
+      "visibleName": "F-15EX",
+      "source": "wiki-tree-left",
+      "page": "aviation"
+    },
+    "fokker_d7": {
       "placement": "left",
       "rank": "I",
       "nation": "Germany",
       "class": "air",
-      "visibleName": "Bf 109 B-1",
+      "visibleName": "Fokker D.VII",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -1851,12 +1878,12 @@
       "source": "wiki-tree-left",
       "page": "aviation"
     },
-    "bf-109c_1": {
+    "bf-109b_2": {
       "placement": "left",
       "rank": "I",
       "nation": "Germany",
       "class": "air",
-      "visibleName": "Bf 109 C-1",
+      "visibleName": "Bf 109 B-1",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -1929,6 +1956,15 @@
       "nation": "Germany",
       "class": "air",
       "visibleName": "BV 138 C-1",
+      "source": "wiki-tree-left",
+      "page": "aviation"
+    },
+    "bf-109c_1": {
+      "placement": "left",
+      "rank": "I",
+      "nation": "Germany",
+      "class": "air",
+      "visibleName": "Bf 109 C-1",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -4250,7 +4286,7 @@
       "rank": "III",
       "nation": "USSR",
       "class": "air",
-      "visibleName": "Tu-2 (5)",
+      "visibleName": "Tu-2 (6)",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -4710,6 +4746,15 @@
       "nation": "USSR",
       "class": "air",
       "visibleName": "MiG-21F-13",
+      "source": "wiki-tree-left",
+      "page": "aviation"
+    },
+    "su_15tm": {
+      "placement": "left",
+      "rank": "VI",
+      "nation": "USSR",
+      "class": "air",
+      "visibleName": "Su-15TM",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -5179,6 +5224,15 @@
       "nation": "Britain",
       "class": "air",
       "visibleName": "Sea Gladiator Mk I",
+      "source": "wiki-tree-left",
+      "page": "aviation"
+    },
+    "fulmar_mk2": {
+      "placement": "left",
+      "rank": "I",
+      "nation": "Britain",
+      "class": "air",
+      "visibleName": "Fulmar Mk.II",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -7000,13 +7054,13 @@
       "source": "wiki-tree-left",
       "page": "aviation"
     },
-    "p1y1_mod11": {
+    "firefly_mk1_thailand": {
       "placement": "left",
       "rank": "III",
       "nation": "Japan",
       "class": "air",
-      "visibleName": "P1Y1 mod. 11",
-      "source": "wiki-tree-left",
+      "visibleName": "Firefly F Mk I",
+      "source": "wiki-tree-marker+raw-api-ordinary-guard",
       "page": "aviation"
     },
     "ki-49_2b": {
@@ -7063,12 +7117,12 @@
       "source": "wiki-tree-left",
       "page": "aviation"
     },
-    "b7a2": {
+    "p1y1_mod11": {
       "placement": "left",
       "rank": "III",
       "nation": "Japan",
       "class": "air",
-      "visibleName": "B7A2",
+      "visibleName": "P1Y1 mod. 11",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -7099,12 +7153,12 @@
       "source": "wiki-tree-left",
       "page": "aviation"
     },
-    "ki_93_1_ko": {
+    "b7a2": {
       "placement": "left",
       "rank": "III",
       "nation": "Japan",
       "class": "air",
-      "visibleName": "Ki-93-I Ko",
+      "visibleName": "B7A2",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -7123,6 +7177,15 @@
       "nation": "Japan",
       "class": "air",
       "visibleName": "Ki-67-I Otsu",
+      "source": "wiki-tree-left",
+      "page": "aviation"
+    },
+    "ki_93_1_ko": {
+      "placement": "left",
+      "rank": "III",
+      "nation": "Japan",
+      "class": "air",
+      "visibleName": "Ki-93-I Ko",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -7213,6 +7276,15 @@
       "nation": "Japan",
       "class": "air",
       "visibleName": "J7W1",
+      "source": "wiki-tree-left",
+      "page": "aviation"
+    },
+    "b_33_indonesia": {
+      "placement": "left",
+      "rank": "IV",
+      "nation": "Japan",
+      "class": "air",
+      "visibleName": "B-33",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -8330,6 +8402,15 @@
       "class": "air",
       "visibleName": "F-6C",
       "source": "api/status+wiki-tree-marker+raw-api-status",
+      "page": "aviation"
+    },
+    "q_5d": {
+      "placement": "right",
+      "rank": "VI",
+      "nation": "China",
+      "class": "air",
+      "visibleName": "Q-5D",
+      "source": "api/status+raw-api-status",
       "page": "aviation"
     },
     "f-104g_china": {
@@ -9565,24 +9646,6 @@
       "source": "wiki-tree-left",
       "page": "aviation"
     },
-    "d_500": {
-      "placement": "left",
-      "rank": "I",
-      "nation": "France",
-      "class": "air",
-      "visibleName": "D.500",
-      "source": "wiki-tree-left",
-      "page": "aviation"
-    },
-    "d_501": {
-      "placement": "left",
-      "rank": "I",
-      "nation": "France",
-      "class": "air",
-      "visibleName": "D.501",
-      "source": "wiki-tree-left",
-      "page": "aviation"
-    },
     "v_156_f": {
       "placement": "left",
       "rank": "I",
@@ -9619,21 +9682,21 @@
       "source": "wiki-tree-left",
       "page": "aviation"
     },
-    "h-75a-1_france": {
+    "d_500": {
       "placement": "left",
       "rank": "I",
       "nation": "France",
       "class": "air",
-      "visibleName": "H-75A-1",
+      "visibleName": "D.500",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
-    "h-75a-4_france": {
+    "d_501": {
       "placement": "left",
       "rank": "I",
       "nation": "France",
       "class": "air",
-      "visibleName": "H-75A-4",
+      "visibleName": "D.501",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -9679,6 +9742,24 @@
       "nation": "France",
       "class": "air",
       "visibleName": "M.S.406C1",
+      "source": "wiki-tree-left",
+      "page": "aviation"
+    },
+    "h-75a-1_france": {
+      "placement": "left",
+      "rank": "I",
+      "nation": "France",
+      "class": "air",
+      "visibleName": "H-75A-1",
+      "source": "wiki-tree-left",
+      "page": "aviation"
+    },
+    "h-75a-4_france": {
+      "placement": "left",
+      "rank": "I",
+      "nation": "France",
+      "class": "air",
+      "visibleName": "H-75A-4",
       "source": "wiki-tree-left",
       "page": "aviation"
     },
@@ -10399,7 +10480,7 @@
       "nation": "France",
       "class": "air",
       "visibleName": "NF-5A",
-      "source": "api/status+raw-api-status",
+      "source": "reviewed-2026-11-27",
       "page": "aviation"
     },
     "jaguar_e": {
@@ -11176,6 +11257,15 @@
       "source": "api/status+raw-api-status",
       "page": "aviation"
     },
+    "saab_jas39_pre_serie": {
+      "placement": "right",
+      "rank": "VIII",
+      "nation": "Sweden",
+      "class": "air",
+      "visibleName": "JAS39-5",
+      "source": "api/status+raw-api-status",
+      "page": "aviation"
+    },
     "saab_jas39d": {
       "placement": "right",
       "rank": "VIII",
@@ -11617,6 +11707,15 @@
       "source": "api/status+raw-api-status",
       "page": "aviation"
     },
+    "f_15ia": {
+      "placement": "left",
+      "rank": "IX",
+      "nation": "Israel",
+      "class": "air",
+      "visibleName": "F-15IA Ra’am II",
+      "source": "wiki-tree-left",
+      "page": "aviation"
+    },
     "rafale_eg_greece": {
       "placement": "left",
       "rank": "IX",
@@ -11759,6 +11858,15 @@
       "class": "ground",
       "visibleName": "M3A1 (USMC)",
       "source": "api/status+raw-api-status",
+      "page": "ground"
+    },
+    "us_m3a1_stuart_nvidia": {
+      "placement": "right",
+      "rank": "I",
+      "nation": "USA",
+      "class": "ground",
+      "visibleName": "M3A1 TD",
+      "source": "reviewed-2026-11-27",
       "page": "ground"
     },
     "us_m5a1_stuart": {
@@ -12699,6 +12807,15 @@
       "source": "api/status+raw-api-status",
       "page": "ground"
     },
+    "us_stingray_2": {
+      "placement": "right",
+      "rank": "VI",
+      "nation": "USA",
+      "class": "ground",
+      "visibleName": "Stingray II",
+      "source": "api/status+raw-api-status",
+      "page": "ground"
+    },
     "us_m1128_mgs": {
       "placement": "left",
       "rank": "VII",
@@ -13407,8 +13524,8 @@
       "rank": "II",
       "nation": "Germany",
       "class": "ground",
-      "visibleName": "M44/55",
-      "source": "wiki-tree-left",
+      "visibleName": "M44",
+      "source": "wiki-tree-marker+raw-api-ordinary-guard",
       "page": "ground"
     },
     "germ_m55": {
@@ -14457,13 +14574,13 @@
       "source": "api/status+raw-api-status",
       "page": "ground"
     },
-    "germ_embt": {
+    "germ_leopard_2a5_pso": {
       "placement": "left",
       "rank": "VIII",
       "nation": "Germany",
       "class": "ground",
-      "visibleName": "EMBT",
-      "source": "wiki-tree-marker+raw-api-ordinary-guard",
+      "visibleName": "Leopard 2 PSO",
+      "source": "wiki-tree-left",
       "page": "ground"
     },
     "germ_leopard_2a5": {
@@ -14493,12 +14610,21 @@
       "source": "wiki-tree-left",
       "page": "ground"
     },
-    "germ_leopard_2a5_pso": {
+    "germ_embt": {
       "placement": "left",
       "rank": "VIII",
       "nation": "Germany",
       "class": "ground",
-      "visibleName": "Leopard 2 PSO",
+      "visibleName": "EMBT",
+      "source": "wiki-tree-marker+raw-api-ordinary-guard",
+      "page": "ground"
+    },
+    "germ_leopard_2a7v": {
+      "placement": "left",
+      "rank": "VIII",
+      "nation": "Germany",
+      "class": "ground",
+      "visibleName": "Leopard 2A7V",
       "source": "wiki-tree-left",
       "page": "ground"
     },
@@ -14520,12 +14646,12 @@
       "source": "wiki-tree-left",
       "page": "ground"
     },
-    "germ_leopard_2a7v": {
+    "germ_leopard_2a8": {
       "placement": "left",
       "rank": "VIII",
       "nation": "Germany",
       "class": "ground",
-      "visibleName": "Leopard 2A7V",
+      "visibleName": "Leopard 2A8",
       "source": "wiki-tree-left",
       "page": "ground"
     },
@@ -16007,12 +16133,12 @@
       "source": "wiki-tree-left",
       "page": "ground"
     },
-    "ussr_bmpt": {
+    "ussr_btr_90_2004": {
       "placement": "left",
       "rank": "VII",
       "nation": "USSR",
       "class": "ground",
-      "visibleName": "BMPT",
+      "visibleName": "BTR-90",
       "source": "wiki-tree-left",
       "page": "ground"
     },
@@ -16050,6 +16176,15 @@
       "class": "ground",
       "visibleName": "T-80U",
       "source": "wiki-tree-marker+raw-api-ordinary-guard",
+      "page": "ground"
+    },
+    "ussr_bmpt": {
+      "placement": "left",
+      "rank": "VII",
+      "nation": "USSR",
+      "class": "ground",
+      "visibleName": "BMPT",
+      "source": "wiki-tree-left",
       "page": "ground"
     },
     "ussr_t_72b3_2011": {
@@ -16544,6 +16679,15 @@
       "nation": "Britain",
       "class": "ground",
       "visibleName": "Matilda Hedgehog",
+      "source": "api/status+raw-api-status",
+      "page": "ground"
+    },
+    "uk_m4a5_ram_2": {
+      "placement": "right",
+      "rank": "II",
+      "nation": "Britain",
+      "class": "ground",
+      "visibleName": "Ram II",
       "source": "api/status+raw-api-status",
       "page": "ground"
     },
@@ -17256,6 +17400,15 @@
       "nation": "Britain",
       "class": "ground",
       "visibleName": "FV4030/3",
+      "source": "api/status+raw-api-status",
+      "page": "ground"
+    },
+    "uk_olifant_optimering": {
+      "placement": "right",
+      "rank": "VI",
+      "nation": "Britain",
+      "class": "ground",
+      "visibleName": "Optimering",
       "source": "api/status+raw-api-status",
       "page": "ground"
     },
@@ -18061,6 +18214,15 @@
       "source": "wiki-tree-left",
       "page": "ground"
     },
+    "jp_bmp_3f": {
+      "placement": "left",
+      "rank": "VI",
+      "nation": "Japan",
+      "class": "ground",
+      "visibleName": "BMP-3F",
+      "source": "wiki-tree-left",
+      "page": "ground"
+    },
     "jp_m60a3_tts": {
       "placement": "left",
       "rank": "VI",
@@ -18858,7 +19020,16 @@
       "rank": "VI",
       "nation": "China",
       "class": "ground",
-      "visibleName": "CM34",
+      "visibleName": "CM34/ZBD04",
+      "source": "wiki-tree-left",
+      "page": "ground"
+    },
+    "cn_zbd_04": {
+      "placement": "left",
+      "rank": "VI",
+      "nation": "China",
+      "class": "ground",
+      "visibleName": "ZBD04",
       "source": "wiki-tree-left",
       "page": "ground"
     },
@@ -19195,6 +19366,15 @@
       "source": "wiki-tree-left",
       "page": "ground"
     },
+    "it_v_4_straussler": {
+      "placement": "left",
+      "rank": "I",
+      "nation": "Italy",
+      "class": "ground",
+      "visibleName": "V-4/40",
+      "source": "wiki-tree-left",
+      "page": "ground"
+    },
     "it_as_42_47": {
       "placement": "left",
       "rank": "I",
@@ -19336,6 +19516,15 @@
       "nation": "Italy",
       "class": "ground",
       "visibleName": "P40",
+      "source": "wiki-tree-left",
+      "page": "ground"
+    },
+    "it_lancia_flak38": {
+      "placement": "left",
+      "rank": "II",
+      "nation": "Italy",
+      "class": "ground",
+      "visibleName": "Lancia 3Ro (Flak.)",
       "source": "wiki-tree-left",
       "page": "ground"
     },
@@ -20802,7 +20991,16 @@
       "rank": "VI",
       "nation": "France",
       "class": "ground",
-      "visibleName": "AMX-30 S DCA",
+      "visibleName": "AMX-30 S DCA/Cheetah PRTL",
+      "source": "wiki-tree-left",
+      "page": "ground"
+    },
+    "fr_prtl": {
+      "placement": "left",
+      "rank": "VI",
+      "nation": "France",
+      "class": "ground",
+      "visibleName": "Cheetah PRTL",
       "source": "wiki-tree-left",
       "page": "ground"
     },
@@ -21164,6 +21362,15 @@
       "nation": "Sweden",
       "class": "ground",
       "visibleName": "Pbil m/40",
+      "source": "api/status+raw-api-status",
+      "page": "ground"
+    },
+    "sw_pv_m39": {
+      "placement": "right",
+      "rank": "I",
+      "nation": "Sweden",
+      "class": "ground",
+      "visibleName": "Pbil m/39",
       "source": "api/status+raw-api-status",
       "page": "ground"
     },
@@ -21884,6 +22091,15 @@
       "nation": "Sweden",
       "class": "ground",
       "visibleName": "NOMADS",
+      "source": "wiki-tree-left",
+      "page": "ground"
+    },
+    "sw_leopard_2a8no": {
+      "placement": "left",
+      "rank": "VIII",
+      "nation": "Sweden",
+      "class": "ground",
+      "visibleName": "Leopard 2A8NO",
       "source": "wiki-tree-left",
       "page": "ground"
     },
@@ -23183,6 +23399,15 @@
       "source": "wiki-tree-left",
       "page": "helicopters"
     },
+    "aw_249_pre_serie": {
+      "placement": "left",
+      "rank": "VII",
+      "nation": "Italy",
+      "class": "heli",
+      "visibleName": "AW249 Fenice",
+      "source": "wiki-tree-left",
+      "page": "helicopters"
+    },
     "h_34_france": {
       "placement": "left",
       "rank": "V",
@@ -23468,6 +23693,15 @@
       "nation": "USA",
       "class": "bluewater",
       "visibleName": "USS Gridley",
+      "source": "wiki-tree-left",
+      "page": "ships"
+    },
+    "us_erie_class": {
+      "placement": "left",
+      "rank": "II",
+      "nation": "USA",
+      "class": "bluewater",
+      "visibleName": "Erie",
       "source": "wiki-tree-left",
       "page": "ships"
     },
@@ -24326,6 +24560,15 @@
       "source": "wiki-tree-left",
       "page": "ships"
     },
+    "germ_battleship_pr_h39": {
+      "placement": "left",
+      "rank": "VII",
+      "nation": "Germany",
+      "class": "bluewater",
+      "visibleName": "H-39",
+      "source": "wiki-tree-left",
+      "page": "ships"
+    },
     "ussr_destroyer_frunze": {
       "placement": "left",
       "rank": "I",
@@ -24368,6 +24611,15 @@
       "nation": "USSR",
       "class": "bluewater",
       "visibleName": "Kerch",
+      "source": "api/status+raw-api-status",
+      "page": "ships"
+    },
+    "ussr_destroyer_vifor_class_lyogkiy": {
+      "placement": "right",
+      "rank": "I",
+      "nation": "USSR",
+      "class": "bluewater",
+      "visibleName": "Lyogkiy",
       "source": "api/status+raw-api-status",
       "page": "ships"
     },
@@ -24612,6 +24864,15 @@
       "nation": "USSR",
       "class": "bluewater",
       "visibleName": "Parizhskaya Kommuna",
+      "source": "wiki-tree-left",
+      "page": "ships"
+    },
+    "ussr_battleship_imperator_nikolai_pervyi": {
+      "placement": "left",
+      "rank": "V",
+      "nation": "USSR",
+      "class": "bluewater",
+      "visibleName": "Nikolay Perviy",
       "source": "wiki-tree-left",
       "page": "ships"
     },
@@ -24903,12 +25164,12 @@
       "source": "wiki-tree-left",
       "page": "ships"
     },
-    "uk_cruiser_enterprise_d52": {
+    "uk_cruiser_danae_class": {
       "placement": "left",
       "rank": "III",
       "nation": "Britain",
       "class": "bluewater",
-      "visibleName": "HMS Enterprise",
+      "visibleName": "HMS Danae",
       "source": "wiki-tree-left",
       "page": "ships"
     },
@@ -24918,6 +25179,15 @@
       "nation": "Britain",
       "class": "bluewater",
       "visibleName": "HMS Arethusa",
+      "source": "wiki-tree-left",
+      "page": "ships"
+    },
+    "uk_cruiser_enterprise_d52": {
+      "placement": "left",
+      "rank": "III",
+      "nation": "Britain",
+      "class": "bluewater",
+      "visibleName": "HMS Enterprise",
       "source": "wiki-tree-left",
       "page": "ships"
     },
@@ -25197,6 +25467,15 @@
       "nation": "Britain",
       "class": "bluewater",
       "visibleName": "HMS Barham",
+      "source": "api/status+raw-api-status",
+      "page": "ships"
+    },
+    "uk_battleship_duke_of_york": {
+      "placement": "right",
+      "rank": "VI",
+      "nation": "Britain",
+      "class": "bluewater",
+      "visibleName": "HMS Duke of York",
       "source": "api/status+raw-api-status",
       "page": "ships"
     },
@@ -25533,12 +25812,12 @@
       "source": "api/status+raw-api-status",
       "page": "ships"
     },
-    "jp_cruiser_tone": {
+    "jp_cruiser_takao": {
       "placement": "left",
       "rank": "V",
       "nation": "Japan",
       "class": "bluewater",
-      "visibleName": "IJN Tone",
+      "visibleName": "IJN Takao",
       "source": "wiki-tree-left",
       "page": "ships"
     },
@@ -25557,6 +25836,15 @@
       "nation": "Japan",
       "class": "bluewater",
       "visibleName": "IJN Settsu",
+      "source": "wiki-tree-left",
+      "page": "ships"
+    },
+    "jp_cruiser_tone": {
+      "placement": "left",
+      "rank": "V",
+      "nation": "Japan",
+      "class": "bluewater",
+      "visibleName": "IJN Tone",
       "source": "wiki-tree-left",
       "page": "ships"
     },
@@ -25963,6 +26251,15 @@
       "class": "coastal",
       "visibleName": "PT-811",
       "source": "api/status+raw-api-status",
+      "page": "boats"
+    },
+    "us_pce_842_class": {
+      "placement": "right",
+      "rank": "IV",
+      "nation": "USA",
+      "class": "coastal",
+      "visibleName": "PCE-842",
+      "source": "reviewed-2026-11-27",
       "page": "boats"
     },
     "us_ashville_class_douglas": {
@@ -27473,11 +27770,30 @@
       "page": "fallback",
       "status": "Акционная"
     },
+    "a6m5_zero_china": {
+      "rank": "I",
+      "nation": "China",
+      "class": "air",
+      "visibleName": "A6m5-ZERO-CHINA",
+      "page": "raw-api",
+      "placement": "right",
+      "source": "raw-api-status"
+    },
     "bf-109c_1_promo": {
       "rank": "I",
       "nation": "Germany",
       "class": "air",
       "visibleName": "BF-109c-1-PROMO",
+      "page": "raw-api",
+      "placement": "right",
+      "source": "unit-override-right-v263",
+      "status": "Акционная"
+    },
+    "bf-109e-3_tl": {
+      "rank": "I",
+      "nation": "Germany",
+      "class": "air",
+      "visibleName": "BF-109e-3-TL",
       "page": "raw-api",
       "placement": "right",
       "source": "unit-override-right-v263",
@@ -27609,6 +27925,15 @@
       "placement": "right",
       "source": "raw-api-status"
     },
+    "fr_l990_monitor": {
+      "rank": "I",
+      "nation": "France",
+      "class": "coastal",
+      "visibleName": "L990-MONITOR",
+      "page": "raw-api",
+      "placement": "right",
+      "source": "raw-api-status"
+    },
     "fr_marne_class_aisne": {
       "rank": "I",
       "nation": "France",
@@ -27668,6 +27993,24 @@
       "nation": "Germany",
       "class": "ground",
       "visibleName": "LEOPARD-A1a1-120",
+      "page": "raw-api",
+      "placement": "right",
+      "source": "raw-api-status"
+    },
+    "germ_pzkpfw_35t_romania_mare": {
+      "rank": "I",
+      "nation": "Germany",
+      "class": "ground",
+      "visibleName": "PZKPFW-35T-ROMANIA-MARE",
+      "page": "raw-api",
+      "placement": "right",
+      "source": "raw-api-status"
+    },
+    "germ_sub_type_7": {
+      "rank": "I",
+      "nation": "Germany",
+      "class": "bluewater",
+      "visibleName": "SUB-TYPE-7",
       "page": "raw-api",
       "placement": "right",
       "source": "raw-api-status"
@@ -27843,6 +28186,15 @@
       "placement": "right",
       "source": "raw-api-status"
     },
+    "ju_88g_1_mistel": {
+      "rank": "I",
+      "nation": "Germany",
+      "class": "air",
+      "visibleName": "JU-88G-1-MISTEL",
+      "page": "raw-api",
+      "placement": "right",
+      "source": "raw-api-status"
+    },
     "p-47m-1-re_boxted": {
       "rank": "I",
       "nation": "USA",
@@ -27949,15 +28301,6 @@
       "nation": "Britain",
       "class": "ground",
       "visibleName": "M1a1-AIM-ABRAMS",
-      "page": "raw-api",
-      "placement": "right",
-      "source": "raw-api-status"
-    },
-    "uk_m4a5_ram_2": {
-      "rank": "I",
-      "nation": "Britain",
-      "class": "ground",
-      "visibleName": "M4a5-RAM-2",
       "page": "raw-api",
       "placement": "right",
       "source": "raw-api-status"

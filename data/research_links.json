@@ -1,6 +1,6 @@
 {
   "logic_version": "v2.62-status-tree-unit-supplements",
-  "updated_at": "2026-10-30T12:03:27+00:00",
+  "updated_at": "2026-11-27T09:49:23+00:00",
   "links": {
     "a6m2_mod11": [
       "a6m2_n_zero",
@@ -8621,6 +8621,82 @@
     "mirage_f1cg_greece": [
       "a_7h_greece",
       "f_4e_aup_greece"
+    ],
+    "cn_zbd_04": [
+      "cn_cm_34"
+    ],
+    "fr_vc1": [
+      "fr_type40k_vedette",
+      "fr_adroit_class"
+    ],
+    "fr_prtl": [
+      "fr_amx_30_dca"
+    ],
+    "f_15ia": [
+      "f_15i_raam"
+    ],
+    "germ_battleship_pr_h39": [
+      "germ_battleship_bismarck"
+    ],
+    "fulmar_mk2": [
+      "blenheim_mkiv"
+    ],
+    "f_15ex": [
+      "f_15e"
+    ],
+    "jp_bmp_3f": [
+      "jp_type_87_rcv",
+      "jp_icv_ifv_prototype"
+    ],
+    "it_v_4_straussler": [
+      "it_39m_csaba"
+    ],
+    "jp_cruiser_takao": [
+      "jp_cruiser_haguro",
+      "jp_cruiser_tone"
+    ],
+    "aw_249_pre_serie": [
+      "a_129_d"
+    ],
+    "it_lancia_flak38": [
+      "it_fiat_cm52",
+      "it_m15_42_contraereo"
+    ],
+    "b_33_indonesia": [
+      "ki_93_1_ko"
+    ],
+    "firefly_mk1_thailand": [
+      "d4y3",
+      "p1y1_mod11"
+    ],
+    "sw_leopard_2a8no": [
+      "sw_strv_122b_plus"
+    ],
+    "su_15tm": [
+      "su-7b",
+      "su_17m2"
+    ],
+    "germ_leopard_2a8": [
+      "germ_leopard_2a7v"
+    ],
+    "uk_cruiser_danae_class": [
+      "uk_minelayer_abdiel_class_abdiel",
+      "uk_cruiser_enterprise_d52"
+    ],
+    "ussr_btr_90_2004": [
+      "ussr_object_775",
+      "ussr_bmpt"
+    ],
+    "fr_destroyer_le_hardi_class_le_hardi": [
+      "fr_destroyer_mogador_class_mogador",
+      "fr_cruiser_suffren_class_colbert"
+    ],
+    "us_erie_class": [
+      "us_destroyer_sumner"
+    ],
+    "ussr_battleship_imperator_nikolai_pervyi": [
+      "ussr_battleship_imperatritsa_mariya",
+      "ussr_battlecruiser_izmail"
     ]
   },
   "note": "Parsed from Wiki unit Research order / Порядок исследования where available. Group/folder thumbnails can use assets/vehicles/slots/<group_id>.png or static.encyclopedia.warthunder.com/slots/<group_id>.png."

@@ -1,6 +1,6 @@
 {
   "logic_version": "v3.90-wiki-table-plus-curated-specials",
-  "updated_at": "2026-10-30T12:04:11+00:00",
+  "updated_at": "2026-11-27T09:50:18+00:00",
   "items": {
     "USA|air": {
       "source": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=usa",
@@ -245,6 +245,15 @@
               "icon": "https://static.encyclopedia.warthunder.com/slots/b_10b.png",
               "label": "B-10B",
               "row": 2,
+              "col": 1
+            },
+            {
+              "type": "unit",
+              "id": "f2a-1_nvidia",
+              "req": "",
+              "icon": "https://static.encyclopedia.warthunder.com/slots/f2a-1_nvidia.png",
+              "label": "F2A-1 TD",
+              "row": 3,
               "col": 1
             }
           ]
@@ -1869,9 +1878,8 @@
               "req": "",
               "icon": "https://static.encyclopedia.warthunder.com/slots/fa_18d_late.png",
               "label": "F/A-18D",
-              "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-              "col": 0,
-              "row": 3
+              "row": 2,
+              "col": 1
             }
           ]
         },
@@ -1897,16 +1905,6 @@
                 "label": "F-15C Golden Eagle",
                 "row": 0,
                 "col": 1
-              },
-              {
-                "type": "unit",
-                "id": "f_15ex",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/f_15ex.png",
-                "label": "F-15EX",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 1,
-                "row": 1
               }
             ],
             [
@@ -1921,7 +1919,17 @@
               }
             ],
             [],
-            []
+            [
+              {
+                "type": "unit",
+                "id": "f_15ex",
+                "req": "f_15e",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/f_15ex.png",
+                "label": "F-15EX",
+                "row": 0,
+                "col": 4
+              }
+            ]
           ],
           "right": []
         }
@@ -2089,6 +2097,15 @@
               "icon": "https://static.encyclopedia.warthunder.com/slots/us_m3a1_stuart_usmc.png",
               "label": "M3A1 (USMC)",
               "row": 2,
+              "col": 0
+            },
+            {
+              "type": "unit",
+              "id": "us_m3a1_stuart_nvidia",
+              "req": "",
+              "icon": "https://static.encyclopedia.warthunder.com/slots/us_m3a1_stuart_nvidia.png",
+              "label": "M3A1 TD",
+              "row": 3,
               "col": 0
             }
           ]
@@ -3108,9 +3125,8 @@
               "req": "",
               "icon": "https://static.encyclopedia.warthunder.com/slots/us_stingray_2.png",
               "label": "Stingray II",
-              "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-              "col": 0,
-              "row": 4
+              "row": 4,
+              "col": 0
             }
           ]
         },
@@ -3806,16 +3822,6 @@
                 "label": "USS Fletcher",
                 "row": 1,
                 "col": 0
-              },
-              {
-                "type": "unit",
-                "id": "us_erie_class",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/us_erie_class.png",
-                "label": "Erie",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 0,
-                "row": 2
               }
             ],
             [
@@ -3847,7 +3853,17 @@
                 "col": 1
               }
             ],
-            [],
+            [
+              {
+                "type": "unit",
+                "id": "us_erie_class",
+                "req": "",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/us_erie_class.png",
+                "label": "Erie",
+                "row": 0,
+                "col": 2
+              }
+            ],
             [],
             []
           ],
@@ -3918,7 +3934,7 @@
               {
                 "type": "unit",
                 "id": "us_destroyer_sumner",
-                "req": "",
+                "req": "us_erie_class",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/us_destroyer_sumner.png",
                 "label": "USS Sumner",
                 "row": 0,
@@ -4672,6 +4688,15 @@
             },
             {
               "type": "unit",
+              "id": "us_pce_842_class",
+              "req": "",
+              "icon": "https://static.encyclopedia.warthunder.com/slots/us_pce_842_class.png",
+              "label": "PCE-842",
+              "row": 0,
+              "col": 1
+            },
+            {
+              "type": "unit",
               "id": "us_ashville_class_douglas",
               "req": "",
               "icon": "https://static.encyclopedia.warthunder.com/slots/us_ashville_class_douglas.png",
@@ -4801,11 +4826,20 @@
             [
               {
                 "type": "unit",
+                "id": "fokker_d7",
+                "req": "",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/fokker_d7.png",
+                "label": "Fokker D.VII",
+                "row": 0,
+                "col": 0
+              },
+              {
+                "type": "unit",
                 "id": "bf-109b_2",
                 "req": "",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/bf-109b_2.png",
                 "label": "Bf 109 B-1",
-                "row": 0,
+                "row": 1,
                 "col": 0
               },
               {
@@ -4814,7 +4848,7 @@
                 "req": "bf-109b_2",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/bf-109c_1.png",
                 "label": "Bf 109 C-1",
-                "row": 1,
+                "row": 2,
                 "col": 0
               }
             ],
@@ -5096,16 +5130,6 @@
               "req": "",
               "row": 4,
               "col": 0
-            },
-            {
-              "type": "unit",
-              "id": "fokker_d7",
-              "req": "",
-              "icon": "https://static.encyclopedia.warthunder.com/slots/fokker_d7.png",
-              "label": "Fokker D.VII",
-              "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-              "col": 0,
-              "row": 5
             }
           ]
         },
@@ -5358,6 +5382,15 @@
               "label": "Fw 189 C",
               "row": 0,
               "col": 1
+            },
+            {
+              "type": "unit",
+              "id": "bf-109e-3_tl",
+              "req": "",
+              "icon": "https://static.encyclopedia.warthunder.com/slots/bf-109e-3_tl.png",
+              "label": "◆Bf 109 E-3",
+              "row": 1,
+              "col": 0
             },
             {
               "type": "unit",
@@ -8222,18 +8255,17 @@
                 "req": "germ_leopard_2_group",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/germ_leopard_2a7v.png",
                 "label": "Leopard 2A7V",
-                "row": 2,
+                "row": 1,
                 "col": 2
               },
               {
                 "type": "unit",
                 "id": "germ_leopard_2a8",
-                "req": "",
+                "req": "germ_leopard_2a7v",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/germ_leopard_2a8.png",
                 "label": "Leopard 2A8",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 2,
-                "row": 3
+                "row": 2,
+                "col": 2
               }
             ],
             [
@@ -9010,12 +9042,11 @@
               {
                 "type": "unit",
                 "id": "germ_battleship_pr_h39",
-                "req": "",
+                "req": "germ_battleship_bismarck",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/germ_battleship_pr_h39.png",
                 "label": "H-39",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 0,
-                "row": 1
+                "row": 1,
+                "col": 0
               }
             ],
             [],
@@ -10419,7 +10450,7 @@
               "id": "tu-2_early",
               "req": "",
               "icon": "https://static.encyclopedia.warthunder.com/slots/tu-2_early.png",
-              "label": "Ту-2 (5)",
+              "label": "Ту-2 (6)",
               "row": 6,
               "col": 1
             }
@@ -10915,16 +10946,6 @@
                 "req": "mig-17",
                 "row": 1,
                 "col": 1
-              },
-              {
-                "type": "unit",
-                "id": "su_15tm",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/su_15tm.png",
-                "label": "Су-15ТМ",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 1,
-                "row": 2
               }
             ],
             [
@@ -10944,6 +10965,15 @@
                 },
                 "req": "la_200_group",
                 "row": 0,
+                "col": 2
+              },
+              {
+                "type": "unit",
+                "id": "su_15tm",
+                "req": "su-7_group",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/su_15tm.png",
+                "label": "Су-15ТМ",
+                "row": 1,
                 "col": 2
               }
             ],
@@ -11099,7 +11129,7 @@
               {
                 "type": "unit",
                 "id": "su_17m2",
-                "req": "su-7_group",
+                "req": "su_15tm",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/su_17m2.png",
                 "label": "Су-17М2",
                 "row": 0,
@@ -11595,6 +11625,15 @@
               "label": "▂T-III",
               "row": 4,
               "col": 0
+            },
+            {
+              "type": "unit",
+              "id": "ussr_bt_7_m_816",
+              "req": "",
+              "icon": "https://static.encyclopedia.warthunder.com/slots/ussr_bt_7_m_816.png",
+              "label": "◆БТ-7М",
+              "row": 4,
+              "col": 1
             }
           ]
         },
@@ -11753,7 +11792,7 @@
                   "ussr_btr_152a",
                   "ussr_zis_43"
                 ],
-                "icon": "https://static.encyclopedia.warthunder.com/slots/ussr_btr_152a.png",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/ussr_btr_zis_group.png",
                 "memberIcons": {
                   "ussr_btr_152a": "https://static.encyclopedia.warthunder.com/slots/ussr_btr_152a.png",
                   "ussr_zis_43": "https://static.encyclopedia.warthunder.com/slots/ussr_zis_43.png"
@@ -12945,26 +12984,25 @@
                 "label": "2С25М",
                 "row": 0,
                 "col": 2
-              },
-              {
-                "type": "unit",
-                "id": "ussr_btr_90_2004",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/ussr_btr_90_2004.png",
-                "label": "БТР-90",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 2,
-                "row": 1
               }
             ],
             [
               {
                 "type": "unit",
-                "id": "ussr_bmpt",
+                "id": "ussr_btr_90_2004",
                 "req": "ussr_775_157_group",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/ussr_btr_90_2004.png",
+                "label": "БТР-90",
+                "row": 0,
+                "col": 3
+              },
+              {
+                "type": "unit",
+                "id": "ussr_bmpt",
+                "req": "ussr_btr_90_2004",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/ussr_bmpt.png",
                 "label": "БМПТ",
-                "row": 0,
+                "row": 1,
                 "col": 3
               }
             ],
@@ -13537,9 +13575,8 @@
               "req": "",
               "icon": "https://static.encyclopedia.warthunder.com/slots/ussr_destroyer_vifor_class_lyogkiy.png",
               "label": "Лёгкий",
-              "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-              "col": 0,
-              "row": 1
+              "row": 1,
+              "col": 0
             }
           ]
         },
@@ -13834,22 +13871,21 @@
               },
               {
                 "type": "unit",
-                "id": "ussr_battlecruiser_izmail",
+                "id": "ussr_battleship_imperator_nikolai_pervyi",
                 "req": "ussr_battleship_imperatritsa_mariya",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/ussr_battlecruiser_izmail.png",
-                "label": "Измаил",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/ussr_battleship_imperator_nikolai_pervyi.png",
+                "label": "Николай Первый",
                 "row": 1,
                 "col": 1
               },
               {
                 "type": "unit",
-                "id": "ussr_battleship_imperator_nikolai_pervyi",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/ussr_battleship_imperator_nikolai_pervyi.png",
-                "label": "Николай Первый",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 1,
-                "row": 2
+                "id": "ussr_battlecruiser_izmail",
+                "req": "ussr_battleship_imperator_nikolai_pervyi",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/ussr_battlecruiser_izmail.png",
+                "label": "Измаил",
+                "row": 2,
+                "col": 1
               }
             ],
             [],
@@ -14620,16 +14656,6 @@
                 "label": "Sea Gladiator Mk.I",
                 "row": 2,
                 "col": 2
-              },
-              {
-                "type": "unit",
-                "id": "fulmar_mk2",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/fulmar_mk2.png",
-                "label": "Fulmar Mk.II",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 2,
-                "row": 3
               }
             ],
             [
@@ -14658,6 +14684,15 @@
                 },
                 "req": "v_156_b1",
                 "row": 1,
+                "col": 3
+              },
+              {
+                "type": "unit",
+                "id": "fulmar_mk2",
+                "req": "blenheim_group",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/fulmar_mk2.png",
+                "label": "Fulmar Mk.II",
+                "row": 2,
                 "col": 3
               }
             ],
@@ -14741,7 +14776,7 @@
               "type": "unit",
               "id": "spad_13",
               "req": "",
-              "icon": "https://static.encyclopedia.warthunder.com/slots/spad_13.png",
+              "icon": "assets/vehicles/slots/spad_13.png",
               "label": "SPAD S.XIII",
               "source": "eagles-shadow-provisional-branch-until-wiki-sync",
               "col": 0,
@@ -16557,7 +16592,7 @@
                   "uk_a30_challenger",
                   "uk_a_34_comet"
                 ],
-                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_a30_challenger.png",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_comet_group.png",
                 "memberIcons": {
                   "uk_a30_challenger": "https://static.encyclopedia.warthunder.com/slots/uk_a30_challenger.png",
                   "uk_a_34_comet": "https://static.encyclopedia.warthunder.com/slots/uk_a_34_comet.png"
@@ -16577,7 +16612,7 @@
                   "uk_a_22b_mk_3_churchill_1942",
                   "uk_churchill_na75"
                 ],
-                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_a_22b_mk_3_churchill_1942.png",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_churchill_group.png",
                 "memberIcons": {
                   "uk_a_22b_mk_3_churchill_1942": "https://static.encyclopedia.warthunder.com/slots/uk_a_22b_mk_3_churchill_1942.png",
                   "uk_churchill_na75": "https://static.encyclopedia.warthunder.com/slots/uk_churchill_na75.png"
@@ -16626,7 +16661,7 @@
                   "uk_ystervark_spaa",
                   "uk_crusader_aa_mk_2"
                 ],
-                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_ystervark_spaa.png",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_ystervark_crusader_group.png",
                 "memberIcons": {
                   "uk_ystervark_spaa": "https://static.encyclopedia.warthunder.com/slots/uk_ystervark_spaa.png",
                   "uk_crusader_aa_mk_2": "https://static.encyclopedia.warthunder.com/slots/uk_crusader_aa_mk_2.png"
@@ -16880,7 +16915,7 @@
                   "uk_ratel_90",
                   "uk_ratel_20"
                 ],
-                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_ratel_90.png",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_ratel_group.png",
                 "memberIcons": {
                   "uk_ratel_90": "https://static.encyclopedia.warthunder.com/slots/uk_ratel_90.png",
                   "uk_ratel_20": "https://static.encyclopedia.warthunder.com/slots/uk_ratel_20.png"
@@ -16960,7 +16995,7 @@
                   "uk_fv221_caernarvon",
                   "uk_conqueror_mk_2"
                 ],
-                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_fv221_caernarvon.png",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_caernarvon_conqueror_group.png",
                 "memberIcons": {
                   "uk_fv221_caernarvon": "https://static.encyclopedia.warthunder.com/slots/uk_fv221_caernarvon.png",
                   "uk_conqueror_mk_2": "https://static.encyclopedia.warthunder.com/slots/uk_conqueror_mk_2.png"
@@ -17133,7 +17168,7 @@
                   "uk_fv510_isv",
                   "uk_ratel_zt3"
                 ],
-                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_fv510_isv.png",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_fv510_zt3_group.png",
                 "memberIcons": {
                   "uk_fv510_isv": "https://static.encyclopedia.warthunder.com/slots/uk_fv510_isv.png",
                   "uk_ratel_zt3": "https://static.encyclopedia.warthunder.com/slots/uk_ratel_zt3.png"
@@ -17162,7 +17197,7 @@
                   "uk_chieftain_marksman",
                   "uk_rooikat_za_35"
                 ],
-                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_chieftain_marksman.png",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_marksman_za_group.png",
                 "memberIcons": {
                   "uk_chieftain_marksman": "https://static.encyclopedia.warthunder.com/slots/uk_chieftain_marksman.png",
                   "uk_rooikat_za_35": "https://static.encyclopedia.warthunder.com/slots/uk_rooikat_za_35.png"
@@ -17289,10 +17324,9 @@
               "id": "uk_olifant_optimering",
               "req": "",
               "icon": "https://static.encyclopedia.warthunder.com/slots/uk_olifant_optimering.png",
-              "label": "Olifant Mk.1B Optimering (ЮАР)",
-              "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-              "col": 0,
-              "row": 3
+              "label": "Optimering",
+              "row": 3,
+              "col": 0
             }
           ]
         },
@@ -17308,7 +17342,7 @@
                   "uk_challenger_1",
                   "uk_challenger_mk_3"
                 ],
-                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_1.png",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_group.png",
                 "memberIcons": {
                   "uk_challenger_1": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_1.png",
                   "uk_challenger_mk_3": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_mk_3.png"
@@ -17327,7 +17361,7 @@
                   "uk_challenger_2_dorchester",
                   "uk_challenger_2_tes"
                 ],
-                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_ii.png",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_2_group.png",
                 "memberIcons": {
                   "uk_challenger_II": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_ii.png",
                   "uk_challenger_2_dorchester": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_2_dorchester.png",
@@ -17516,7 +17550,7 @@
                   "uk_challenger_2_bn",
                   "uk_challenger_2e"
                 ],
-                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_2_bn.png",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_bn_e_group.png",
                 "memberIcons": {
                   "uk_challenger_2_bn": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_2_bn.png",
                   "uk_challenger_2e": "https://static.encyclopedia.warthunder.com/slots/uk_challenger_2e.png"
@@ -18017,11 +18051,20 @@
             [
               {
                 "type": "unit",
-                "id": "uk_cruiser_enterprise_d52",
+                "id": "uk_cruiser_danae_class",
                 "req": "uk_minelayer_abdiel_class_abdiel",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_cruiser_danae_class.png",
+                "label": "HMS Danae",
+                "row": 0,
+                "col": 2
+              },
+              {
+                "type": "unit",
+                "id": "uk_cruiser_enterprise_d52",
+                "req": "uk_cruiser_danae_class",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/uk_cruiser_enterprise_d52.png",
                 "label": "HMS Enterprise",
-                "row": 0,
+                "row": 1,
                 "col": 2
               },
               {
@@ -18030,18 +18073,8 @@
                 "req": "uk_cruiser_enterprise_d52",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/uk_cruiser_hawkins.png",
                 "label": "HMS Hawkins",
-                "row": 1,
+                "row": 2,
                 "col": 2
-              },
-              {
-                "type": "unit",
-                "id": "uk_cruiser_danae_class",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/uk_cruiser_danae_class.png",
-                "label": "HMS Danae",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 2,
-                "row": 2
               }
             ],
             [],
@@ -18355,22 +18388,21 @@
             },
             {
               "type": "unit",
+              "id": "uk_battleship_duke_of_york",
+              "req": "",
+              "icon": "https://static.encyclopedia.warthunder.com/slots/uk_battleship_duke_of_york.png",
+              "label": "HMS Duke of York",
+              "row": 0,
+              "col": 1
+            },
+            {
+              "type": "unit",
               "id": "uk_battleship_nelson",
               "req": "",
               "icon": "https://static.encyclopedia.warthunder.com/slots/uk_battleship_nelson.png",
               "label": "HMS Nelson",
               "row": 1,
               "col": 0
-            },
-            {
-              "type": "unit",
-              "id": "uk_battleship_duke_of_york",
-              "req": "",
-              "icon": "https://static.encyclopedia.warthunder.com/slots/uk_battleship_duke_of_york.png",
-              "label": "HMS Duke of York",
-              "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-              "col": 0,
-              "row": 2
             }
           ]
         },
@@ -19466,11 +19498,20 @@
             [
               {
                 "type": "unit",
-                "id": "p1y1_mod11",
+                "id": "firefly_mk1_thailand",
                 "req": "d4y3",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/firefly_mk1_thailand.png",
+                "label": "▄Firefly F.Mk.I",
+                "row": 0,
+                "col": 3
+              },
+              {
+                "type": "unit",
+                "id": "p1y1_mod11",
+                "req": "firefly_mk1_thailand",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/p1y1_mod11.png",
                 "label": "P1Y1 mod. 11",
-                "row": 0,
+                "row": 1,
                 "col": 3
               },
               {
@@ -19479,7 +19520,7 @@
                 "req": "p1y1_mod11",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/b7a2.png",
                 "label": "B7A2",
-                "row": 1,
+                "row": 2,
                 "col": 3
               },
               {
@@ -19488,18 +19529,8 @@
                 "req": "b7a2",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/ki_93_1_ko.png",
                 "label": "Ki-93-I Ko",
-                "row": 2,
+                "row": 3,
                 "col": 3
-              },
-              {
-                "type": "unit",
-                "id": "firefly_mk1_thailand",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/firefly_mk1_thailand.png",
-                "label": "Firefly F Mk I (Таиланд)",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 3,
-                "row": 3
               }
             ],
             [
@@ -19738,12 +19769,11 @@
               {
                 "type": "unit",
                 "id": "b_33_indonesia",
-                "req": "",
+                "req": "ki_93_1_ko",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/b_33_indonesia.png",
-                "label": "B-33 (Индонезия)",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 3,
-                "row": 0
+                "label": "◥B-33",
+                "row": 0,
+                "col": 3
               }
             ],
             [
@@ -20892,12 +20922,11 @@
               {
                 "type": "unit",
                 "id": "jp_bmp_3f",
-                "req": "",
+                "req": "jp_type_87_89_group",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/jp_bmp_3f.png",
                 "label": "BMP-3F",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 0,
-                "row": 1
+                "row": 1,
+                "col": 0
               }
             ],
             [
@@ -20999,7 +21028,7 @@
               {
                 "type": "unit",
                 "id": "jp_icv_ifv_prototype",
-                "req": "jp_type_87_89_group",
+                "req": "jp_bmp_3f",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/jp_icv_ifv_prototype.png",
                 "label": "Type 24 ICV (P)",
                 "row": 0,
@@ -21753,22 +21782,21 @@
             [
               {
                 "type": "unit",
-                "id": "jp_cruiser_tone",
+                "id": "jp_cruiser_takao",
                 "req": "jp_cruiser_haguro",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/jp_cruiser_tone.png",
-                "label": "IJN Tone",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/jp_cruiser_takao.png",
+                "label": "IJN Takao",
                 "row": 0,
                 "col": 0
               },
               {
                 "type": "unit",
-                "id": "jp_cruiser_takao",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/jp_cruiser_takao.png",
-                "label": "IJN Takao",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 0,
-                "row": 1
+                "id": "jp_cruiser_tone",
+                "req": "jp_cruiser_takao",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/jp_cruiser_tone.png",
+                "label": "IJN Tone",
+                "row": 1,
+                "col": 0
               }
             ],
             [
@@ -23084,9 +23112,8 @@
               "req": "",
               "icon": "https://static.encyclopedia.warthunder.com/slots/q_5d.png",
               "label": "Q-5D",
-              "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-              "col": 0,
-              "row": 2
+              "row": 1,
+              "col": 1
             }
           ]
         },
@@ -24072,23 +24099,22 @@
                 "col": 3
               },
               {
-                "type": "unit",
-                "id": "cn_cm_34",
+                "type": "group",
+                "id": "cn_cm_zbd_group",
+                "label": "CM34/ZBD04",
+                "name": "CM34/ZBD04",
+                "ids": [
+                  "cn_cm_34",
+                  "cn_zbd_04"
+                ],
+                "icon": "https://static.encyclopedia.warthunder.com/slots/cn_ptl_aft_group.png",
+                "memberIcons": {
+                  "cn_cm_34": "https://static.encyclopedia.warthunder.com/slots/cn_cm_34.png",
+                  "cn_zbd_04": "https://static.encyclopedia.warthunder.com/slots/cn_zbd_04.png"
+                },
                 "req": "cn_ptl_aft_group",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/cn_cm_34.png",
-                "label": "CM34",
                 "row": 2,
                 "col": 3
-              },
-              {
-                "type": "unit",
-                "id": "cn_zbd_04",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/cn_zbd_04.png",
-                "label": "ZBD04",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 3,
-                "row": 3
               }
             ],
             []
@@ -24207,7 +24233,7 @@
               {
                 "type": "unit",
                 "id": "cn_ztl_11",
-                "req": "cn_cm_34",
+                "req": "cn_cm_zbd_group",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/cn_ztl_11.png",
                 "label": "ZLT11",
                 "row": 0,
@@ -24621,20 +24647,6 @@
           "right": []
         }
       }
-    },
-    "China|bluewater": {
-      "source": "HTTP 200 via requests url=https://wiki.warthunder.ru/ships?v=t&t_c=china",
-      "parser": "Not applicable: nation has no naval tree",
-      "safe_dom_geometry": false,
-      "safe_table_layout": false,
-      "ranks": {}
-    },
-    "China|coastal": {
-      "source": "HTTP 200 via requests url=https://wiki.warthunder.ru/boats?v=t&t_c=china",
-      "parser": "Not applicable: nation has no naval tree",
-      "safe_dom_geometry": false,
-      "safe_table_layout": false,
-      "ranks": {}
     },
     "Italy|air": {
       "source": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=italy",
@@ -25808,16 +25820,6 @@
                 "label": "AS 42/47",
                 "row": 2,
                 "col": 0
-              },
-              {
-                "type": "unit",
-                "id": "it_v_4_straussler",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/it_v_4_straussler.png",
-                "label": "V-4/40",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 0,
-                "row": 3
               }
             ],
             [
@@ -25907,6 +25909,15 @@
                 "label": "Csaba",
                 "row": 0,
                 "col": 4
+              },
+              {
+                "type": "unit",
+                "id": "it_v_4_straussler",
+                "req": "it_39m_csaba",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/it_v_4_straussler.png",
+                "label": "V-4/40",
+                "row": 1,
+                "col": 4
               }
             ]
           ],
@@ -25995,7 +26006,7 @@
               {
                 "type": "unit",
                 "id": "it_fiat_cm52",
-                "req": "",
+                "req": "it_as_42_metropolitana",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/it_fiat_cm52.png",
                 "label": "CM52",
                 "row": 0,
@@ -26004,12 +26015,11 @@
               {
                 "type": "unit",
                 "id": "it_lancia_flak38",
-                "req": "",
+                "req": "it_fiat_cm52",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/it_lancia_flak38.png",
                 "label": "Lancia 3Ro (Flak.)",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 2,
-                "row": 1
+                "row": 1,
+                "col": 2
               }
             ],
             [
@@ -26158,7 +26168,7 @@
               {
                 "type": "unit",
                 "id": "it_m15_42_contraereo",
-                "req": "it_fiat_cm52",
+                "req": "it_lancia_flak38",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/it_m15_42_contraereo.png",
                 "label": "M42 Contraereo",
                 "row": 0,
@@ -27058,12 +27068,11 @@
               {
                 "type": "unit",
                 "id": "aw_249_pre_serie",
-                "req": "",
+                "req": "a_129_d",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/aw_249_pre_serie.png",
                 "label": "AW249 Fenice",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 0,
-                "row": 2
+                "row": 2,
+                "col": 0
               }
             ],
             [],
@@ -27349,16 +27358,6 @@
                 "label": "RN Eugenio di Savoia",
                 "row": 1,
                 "col": 0
-              },
-              {
-                "type": "unit",
-                "id": "it_destroyer_audace",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/it_destroyer_audace.png",
-                "label": "Audace",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 0,
-                "row": 2
               }
             ],
             [
@@ -27381,7 +27380,17 @@
                 "col": 1
               }
             ],
-            [],
+            [
+              {
+                "type": "unit",
+                "id": "it_destroyer_audace",
+                "req": "",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/it_destroyer_audace.png",
+                "label": "Audace",
+                "row": 0,
+                "col": 2
+              }
+            ],
             [],
             []
           ],
@@ -27968,6 +27977,15 @@
             ],
             [
               {
+                "type": "unit",
+                "id": "spad_13",
+                "req": "",
+                "icon": "https://static.encyclopedia.warthunder.com/slots/spad_13.png",
+                "label": "SPAD S.XIII",
+                "row": 0,
+                "col": 1
+              },
+              {
                 "type": "group",
                 "id": "d_500_group",
                 "label": "D.500",
@@ -27982,7 +28000,7 @@
                   "d_501": "https://static.encyclopedia.warthunder.com/slots/d_501.png"
                 },
                 "req": "",
-                "row": 0,
+                "row": 1,
                 "col": 1
               },
               {
@@ -28000,7 +28018,7 @@
                   "h-75a-4_france": "https://static.encyclopedia.warthunder.com/slots/h-75a-4_france.png"
                 },
                 "req": "d_500_group",
-                "row": 1,
+                "row": 2,
                 "col": 1
               }
             ],
@@ -29900,32 +29918,31 @@
             ],
             [
               {
-                "type": "unit",
-                "id": "fr_amx_30_dca",
+                "type": "group",
+                "id": "fr_dca_prtl_group",
+                "label": "DCA/PRTL",
+                "name": "DCA/PRTL",
+                "ids": [
+                  "fr_amx_30_dca",
+                  "fr_prtl"
+                ],
+                "icon": "https://static.encyclopedia.warthunder.com/slots/fr_m44_55_group.png",
+                "memberIcons": {
+                  "fr_amx_30_dca": "https://static.encyclopedia.warthunder.com/slots/fr_amx_30_dca.png",
+                  "fr_prtl": "https://static.encyclopedia.warthunder.com/slots/fr_prtl.png"
+                },
                 "req": "fr_amx_10p",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/fr_amx_30_dca.png",
-                "label": "AMX-30 S DCA",
                 "row": 0,
                 "col": 3
               },
               {
                 "type": "unit",
                 "id": "fr_vab_santal",
-                "req": "fr_amx_30_dca",
+                "req": "fr_dca_prtl_group",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/fr_vab_santal.png",
                 "label": "SANTAL",
                 "row": 1,
                 "col": 3
-              },
-              {
-                "type": "unit",
-                "id": "fr_prtl",
-                "req": "",
-                "icon": "https://static.encyclopedia.warthunder.com/slots/fr_prtl.png",
-                "label": "Cheetah PRTL",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 3,
-                "row": 2
               }
             ],
             [
@@ -30569,12 +30586,11 @@
               {
                 "type": "unit",
                 "id": "fr_destroyer_le_hardi_class_le_hardi",
-                "req": "",
+                "req": "fr_destroyer_mogador_class_mogador",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/fr_destroyer_le_hardi_class_le_hardi.png",
                 "label": "Le Hardi",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 0,
-                "row": 2
+                "row": 2,
+                "col": 0
               }
             ],
             [
@@ -30628,7 +30644,7 @@
               {
                 "type": "unit",
                 "id": "fr_cruiser_suffren_class_colbert",
-                "req": "fr_destroyer_mogador_class_mogador",
+                "req": "fr_destroyer_le_hardi_class_le_hardi",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/fr_cruiser_suffren_class_colbert.png",
                 "label": "Colbert",
                 "row": 0,
@@ -30947,12 +30963,11 @@
               {
                 "type": "unit",
                 "id": "fr_vc1",
-                "req": "",
+                "req": "fr_type40k_vedette",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/fr_vc1.png",
                 "label": "VC-1",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 0,
-                "row": 1
+                "row": 1,
+                "col": 0
               }
             ],
             [
@@ -30986,9 +31001,8 @@
               "req": "",
               "icon": "https://static.encyclopedia.warthunder.com/slots/fr_l990_monitor.png",
               "label": "L-990",
-              "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-              "col": 0,
-              "row": 0
+              "row": 0,
+              "col": 0
             }
           ]
         },
@@ -30998,7 +31012,7 @@
               {
                 "type": "unit",
                 "id": "fr_adroit_class",
-                "req": "fr_type40k_vedette",
+                "req": "fr_vc1",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/fr_adroit_class.png",
                 "label": "L'Intrépide",
                 "row": 0,
@@ -31976,22 +31990,21 @@
             },
             {
               "type": "unit",
-              "id": "saab_jas39d",
+              "id": "saab_jas39_pre_serie",
               "req": "",
-              "icon": "https://static.encyclopedia.warthunder.com/slots/saab_jas39d.png",
-              "label": "JAS39D",
+              "icon": "https://static.encyclopedia.warthunder.com/slots/saab_jas39_pre_serie.png",
+              "label": "JAS39-5",
               "row": 1,
               "col": 0
             },
             {
               "type": "unit",
-              "id": "saab_jas39_pre_serie",
+              "id": "saab_jas39d",
               "req": "",
-              "icon": "https://static.encyclopedia.warthunder.com/slots/saab_jas39_pre_serie.png",
-              "label": "JAS39-5",
-              "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-              "col": 0,
-              "row": 2
+              "icon": "https://static.encyclopedia.warthunder.com/slots/saab_jas39d.png",
+              "label": "JAS39D",
+              "row": 2,
+              "col": 0
             }
           ]
         },
@@ -32160,9 +32173,8 @@
               "req": "",
               "icon": "https://static.encyclopedia.warthunder.com/slots/sw_pv_m39.png",
               "label": "Pbil m/39",
-              "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-              "col": 0,
-              "row": 2
+              "row": 2,
+              "col": 1
             }
           ]
         },
@@ -32953,12 +32965,11 @@
               {
                 "type": "unit",
                 "id": "sw_leopard_2a8no",
-                "req": "",
+                "req": "sw_strv_122b_plus",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/sw_leopard_2a8no.png",
                 "label": "Leopard 2A8NO",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 1,
-                "row": 2
+                "row": 2,
+                "col": 1
               }
             ],
             [
@@ -33210,20 +33221,6 @@
           "right": []
         }
       }
-    },
-    "Sweden|bluewater": {
-      "source": "HTTP 200 via requests url=https://wiki.warthunder.ru/ships?v=t&t_c=sweden",
-      "parser": "Not applicable: nation has no naval tree",
-      "safe_dom_geometry": false,
-      "safe_table_layout": false,
-      "ranks": {}
-    },
-    "Sweden|coastal": {
-      "source": "HTTP 200 via requests url=https://wiki.warthunder.ru/boats?v=t&t_c=sweden",
-      "parser": "Not applicable: nation has no naval tree",
-      "safe_dom_geometry": false,
-      "safe_table_layout": false,
-      "ranks": {}
     },
     "Israel|air": {
       "source": "HTTP 200 via requests url=https://wiki.warthunder.ru/aviation?v=t&t_c=israel",
@@ -33770,19 +33767,18 @@
         "IX": {
           "leftCols": [
             [],
+            [],
             [
               {
                 "type": "unit",
                 "id": "f_15ia",
-                "req": "",
+                "req": "f_15i_raam",
                 "icon": "https://static.encyclopedia.warthunder.com/slots/f_15ia.png",
                 "label": "F-15IA Ra’am II",
-                "source": "eagles-shadow-provisional-branch-until-wiki-sync",
-                "col": 1,
-                "row": 0
+                "row": 0,
+                "col": 2
               }
             ],
-            [],
             [
               {
                 "type": "unit",
@@ -34602,20 +34598,6 @@
           "right": []
         }
       }
-    },
-    "Israel|bluewater": {
-      "source": "HTTP 200 via requests url=https://wiki.warthunder.ru/ships?v=t&t_c=israel",
-      "parser": "Not applicable: nation has no naval tree",
-      "safe_dom_geometry": false,
-      "safe_table_layout": false,
-      "ranks": {}
-    },
-    "Israel|coastal": {
-      "source": "HTTP 200 via requests url=https://wiki.warthunder.ru/boats?v=t&t_c=israel",
-      "parser": "Not applicable: nation has no naval tree",
-      "safe_dom_geometry": false,
-      "safe_table_layout": false,
-      "ranks": {}
     }
   }
 }

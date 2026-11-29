@@ -2,6 +2,158 @@
   "current_version": "2.61 Eagle's Shadow (curated, unverified client build)",
   "patches": [
     {
+      "version": "promo-nvidia-2026-11-26",
+      "date": "2026-11-26",
+      "title_i18n": {
+        "ru": "Акция NVIDIA",
+        "en": "NVIDIA promotion"
+      },
+      "source_url": "https://wiki.warthunder.com/unit/f2a-1_nvidia",
+      "vehicle_changes": [
+        {
+          "unit_id": "f2a-1_nvidia",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present",
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "us_m3a1_stuart_nvidia",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present",
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        }
+      ]
+    },
+    {
+      "version": "2.61.0.38-pce-842-2026-11-24",
+      "date": "2026-11-24",
+      "title_i18n": {
+        "ru": "PCE-842 — изменение БР (датамайн)",
+        "en": "PCE-842 — BR change (datamine)"
+      },
+      "source_url": "https://gist.github.com/gszabi99/e924287321b71ee0acf678cfa5346a9a",
+      "vehicle_changes": [
+        {
+          "unit_id": "us_pce_842_class",
+          "change_type": "br",
+          "old": {
+            "ab": 4.0,
+            "rb": 4.0
+          },
+          "new": {
+            "ab": 3.0,
+            "rb": 3.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        }
+      ]
+    },
+    {
+      "version": "nf-5a-return-2026-11-20",
+      "date": "2026-11-20",
+      "title_i18n": {
+        "ru": "NF-5A — постоянное возвращение",
+        "en": "NF-5A — permanent return"
+      },
+      "source_url": "https://warthunder.com/en/news/10341-shop-the-nf-5a-returns-for-the-anniversary-of-the-f-5a-21s-victory-in-the-ifa-competition-en",
+      "vehicle_changes": [
+        {
+          "unit_id": "nf_5a_netherlands",
+          "change_type": "status",
+          "old": "Пакетная",
+          "new": "Премиум",
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        }
+      ]
+    },
+    {
+      "version": "server-br-2026-11-19",
+      "date": "2026-11-19",
+      "title_i18n": {
+        "ru": "Серверное обновление — Як-130",
+        "en": "Server update — Yak-130"
+      },
+      "source_url": "https://forum.warthunder.com/t/server-update-19-11-2026/366049",
+      "vehicle_changes": [
+        {
+          "unit_id": "yak_130_early",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7,
+            "ground_rb": 10.3,
+            "naval_rb": 9.3,
+            "rb": 9.0,
+            "sb": 9.0,
+            "ground_sb": 9.7,
+            "naval_ab": 9.3
+          },
+          "new": {
+            "ab": [
+              9.3,
+              10.7
+            ],
+            "rb": [
+              9.0,
+              10.3
+            ],
+            "sb": [
+              9.0,
+              10.3
+            ],
+            "ground_rb": [
+              9.0,
+              10.3
+            ],
+            "ground_sb": [
+              9.0,
+              10.3
+            ],
+            "naval_rb": [
+              9.0,
+              10.3
+            ],
+            "naval_ab": [
+              9.0,
+              10.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        }
+      ]
+    },
+    {
+      "version": "coastal-defender-2026-11-18",
+      "date": "2026-11-18",
+      "title_i18n": {
+        "ru": "Coastal Defender — PCE-842",
+        "en": "Coastal Defender — PCE-842"
+      },
+      "source_url": "https://warthunder.com/en/news/10335-event-get-pce-842-in-the-coastal-defender-event-en",
+      "vehicle_changes": [
+        {
+          "unit_id": "us_pce_842_class",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present",
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        }
+      ]
+    },
+    {
       "version": "2.61-eagles-shadow-2026-11-11",
       "date": "2026-11-11",
       "title_i18n": {
@@ -10,8 +162,8 @@
       },
       "source_url": "https://warthunder.com/en/game/changelog/current/1915",
       "notes_i18n": {
-        "ru": "34 машины по коллекции официальной Wiki 2.61. Новые модели добавлены вручную, пока Vehicles API не синхронизировался. Переменные БР вооружения ещё не поддерживаются; данные менеджера требуют проверки.",
-        "en": "34 vehicles from the official Wiki 2.61 update collection, curated until the Vehicles API catches up. Weapon-dependent BR variants are not modeled yet; the database still requires verification."
+        "ru": "34 ранее добавленные машины, изменения БР после синхронизации API, включая общее правило АБ=РБ для вертолётов; варианты БР вооружения добавлены по официальному журналу. Часть значений для других режимов рассчитана по шагу БР и требует проверки.",
+        "en": "34 previously added vehicles, BR changes after API synchronization including helicopter AB=RB, and custom BR options from the official changelog. Some other-mode values are derived from BR steps and require review."
       },
       "vehicle_changes": [
         {
@@ -354,7 +506,29 @@
             "ru": "AW249 Fenice",
             "en": "AW249 Fenice"
           },
-          "patch_version": "2.61-eagles-shadow-2026-11-11"
+          "patch_version": "2.61-eagles-shadow-2026-11-11",
+          "br_options": {
+            "ab": [
+              13.3,
+              13.7
+            ],
+            "rb": [
+              13.3,
+              13.7
+            ],
+            "sb": [
+              11.7,
+              12
+            ],
+            "ground_rb": [
+              13.3,
+              13.7
+            ],
+            "ground_sb": [
+              11.7,
+              12
+            ]
+          }
         },
         {
           "unit_id": "it_destroyer_audace",
@@ -506,7 +680,37 @@
             "ru": "JAS39-5",
             "en": "JAS39-5"
           },
-          "patch_version": "2.61-eagles-shadow-2026-11-11"
+          "patch_version": "2.61-eagles-shadow-2026-11-11",
+          "br_options": {
+            "ab": [
+              13,
+              13.7
+            ],
+            "rb": [
+              13,
+              13.7
+            ],
+            "sb": [
+              13,
+              13.7
+            ],
+            "ground_rb": [
+              12.3,
+              13
+            ],
+            "ground_sb": [
+              12,
+              12.7
+            ],
+            "naval_ab": [
+              13.0,
+              13.7
+            ],
+            "naval_rb": [
+              13.0,
+              13.7
+            ]
+          }
         },
         {
           "unit_id": "us_stingray_2",
@@ -659,6 +863,2444 @@
             "en": "Lyogkiy"
           },
           "patch_version": "2.61-eagles-shadow-2026-11-11"
+        },
+        {
+          "unit_id": "a_109_eoa2",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 9.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "a_10a_early",
+          "change_type": "br",
+          "old": {
+            "ab": 10.0,
+            "ground_rb": 11.0,
+            "ground_sb": 10.7,
+            "rb": 10.3,
+            "sb": 10.7
+          },
+          "new": {
+            "ab": [
+              8.7,
+              10
+            ],
+            "rb": [
+              9,
+              10.3
+            ],
+            "sb": [
+              9.3,
+              10.7
+            ],
+            "ground_rb": [
+              9.7,
+              11
+            ],
+            "ground_sb": [
+              9.7,
+              11
+            ],
+            "naval_ab": [
+              8.7,
+              10.0
+            ],
+            "naval_rb": [
+              9.0,
+              10.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "a_129_a",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7,
+            "ground_rb": 11.0,
+            "ground_sb": 9.7,
+            "rb": 11.0,
+            "sb": 9.7
+          },
+          "new": {
+            "ab": [
+              10.3,
+              11
+            ],
+            "rb": [
+              10.3,
+              11
+            ],
+            "sb": [
+              9.7,
+              10.3
+            ],
+            "ground_rb": [
+              10.3,
+              11
+            ],
+            "ground_sb": [
+              9.7,
+              10.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "a_129_cbt",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7,
+            "ground_rb": 11.3,
+            "ground_sb": 9.7,
+            "rb": 11.3,
+            "sb": 9.7
+          },
+          "new": {
+            "ab": [
+              10.3,
+              11.3
+            ],
+            "rb": [
+              10.3,
+              11.3
+            ],
+            "sb": [
+              9.7,
+              10.7
+            ],
+            "ground_rb": [
+              10.3,
+              11.3
+            ],
+            "ground_sb": [
+              9.7,
+              10.7
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "a_129_d",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0,
+            "ground_rb": 13.0,
+            "ground_sb": 11.7,
+            "rb": 13.0,
+            "sb": 11.7
+          },
+          "new": {
+            "ab": [
+              11.3,
+              13,
+              13.7
+            ],
+            "rb": [
+              11.3,
+              13,
+              13.7
+            ],
+            "sb": [
+              11.3,
+              13,
+              13.7
+            ],
+            "ground_rb": [
+              11.3,
+              13,
+              13.7
+            ],
+            "ground_sb": [
+              11.3,
+              13,
+              13.7
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_1f",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7
+          },
+          "new": {
+            "ab": 10.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_1f_iaf",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7
+          },
+          "new": {
+            "ab": 10.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_1g",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 7.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_1g_iaf",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 7.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_1q_iaf",
+          "change_type": "br",
+          "old": {
+            "ab": 9.0
+          },
+          "new": {
+            "ab": 9.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_1s",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7
+          },
+          "new": {
+            "ab": 10.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_1s_late",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7
+          },
+          "new": {
+            "ab": 10.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_1w",
+          "change_type": "br",
+          "old": {
+            "ab": 10.0,
+            "ground_rb": 11.0,
+            "ground_sb": 10.7,
+            "rb": 11.0,
+            "sb": 10.7
+          },
+          "new": {
+            "ab": [
+              10.3,
+              11
+            ],
+            "rb": [
+              10.3,
+              11
+            ],
+            "sb": [
+              10.3,
+              11
+            ],
+            "ground_rb": [
+              10.3,
+              11
+            ],
+            "ground_sb": [
+              10.3,
+              11
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_1w_china",
+          "change_type": "br",
+          "old": {
+            "ab": 10.0,
+            "ground_rb": 11.0,
+            "ground_sb": 10.7,
+            "rb": 11.0,
+            "sb": 10.7
+          },
+          "new": {
+            "ab": [
+              10.3,
+              11
+            ],
+            "rb": [
+              10.3,
+              11
+            ],
+            "sb": [
+              10.3,
+              11
+            ],
+            "ground_rb": [
+              10.3,
+              11
+            ],
+            "ground_sb": [
+              10.3,
+              11
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_1z",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3
+          },
+          "new": {
+            "ab": 12.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_2_rooivalk",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 12.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_56a",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7
+          },
+          "new": {
+            "ab": 10.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_60_iaf",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7,
+            "ground_rb": 13.0,
+            "ground_sb": 10.7,
+            "rb": 13.0,
+            "sb": 10.7
+          },
+          "new": {
+            "ab": [
+              11.3,
+              13,
+              13.7
+            ],
+            "rb": [
+              11.3,
+              13,
+              13.7
+            ],
+            "sb": [
+              10.7,
+              12.3,
+              13
+            ],
+            "ground_rb": [
+              11.3,
+              13,
+              13.7
+            ],
+            "ground_sb": [
+              10.7,
+              12.3,
+              13
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64a",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64a_greece_usa",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64a_iaf",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64a_peten",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64a_peten_iaf",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64d",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 12.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64d_i_saraph",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7,
+            "ground_rb": 13.0,
+            "ground_sb": 10.7,
+            "rb": 13.0,
+            "sb": 10.7
+          },
+          "new": {
+            "ab": [
+              13,
+              13.7
+            ],
+            "rb": [
+              13,
+              13.7
+            ],
+            "sb": [
+              10.7,
+              11.3
+            ],
+            "ground_rb": [
+              13,
+              13.7
+            ],
+            "ground_sb": [
+              10.7,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64d_japan",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64d_lightweight_japan",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64d_netherlands",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64e",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0,
+            "ground_rb": 13.3,
+            "ground_sb": 11.0,
+            "rb": 13.3,
+            "sb": 11.0
+          },
+          "new": {
+            "ab": [
+              13.3,
+              13.7
+            ],
+            "rb": [
+              13.3,
+              13.7
+            ],
+            "sb": [
+              11,
+              11.3
+            ],
+            "ground_rb": [
+              13.3,
+              13.7
+            ],
+            "ground_sb": [
+              11,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64e_britain",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0,
+            "ground_rb": 13.3,
+            "ground_sb": 11.0,
+            "rb": 13.3,
+            "sb": 11.0
+          },
+          "new": {
+            "ab": [
+              13.3,
+              13.7
+            ],
+            "rb": [
+              13.3,
+              13.7
+            ],
+            "sb": [
+              11,
+              11.3
+            ],
+            "ground_rb": [
+              13.3,
+              13.7
+            ],
+            "ground_sb": [
+              11,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64e_china",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0,
+            "ground_rb": 13.3,
+            "ground_sb": 11.0,
+            "rb": 13.3,
+            "sb": 11.0
+          },
+          "new": {
+            "ab": [
+              13.3,
+              13.7
+            ],
+            "rb": [
+              13.3,
+              13.7
+            ],
+            "sb": [
+              11,
+              11.3
+            ],
+            "ground_rb": [
+              13.3,
+              13.7
+            ],
+            "ground_sb": [
+              11,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64e_indonesia",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0,
+            "ground_rb": 13.3,
+            "ground_sb": 11.0,
+            "rb": 13.3,
+            "sb": 11.0
+          },
+          "new": {
+            "ab": [
+              13.3,
+              13.7
+            ],
+            "rb": [
+              13.3,
+              13.7
+            ],
+            "sb": [
+              11,
+              11.3
+            ],
+            "ground_rb": [
+              13.3,
+              13.7
+            ],
+            "ground_sb": [
+              11,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_64e_netherlands",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0,
+            "ground_rb": 13.3,
+            "ground_sb": 11.0,
+            "rb": 13.3,
+            "sb": 11.0
+          },
+          "new": {
+            "ab": [
+              13.3,
+              13.7
+            ],
+            "rb": [
+              13.3,
+              13.7
+            ],
+            "sb": [
+              11,
+              11.3
+            ],
+            "ground_rb": [
+              13.3,
+              13.7
+            ],
+            "ground_sb": [
+              11,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_6m",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7
+          },
+          "new": {
+            "ab": 10.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ah_mk1",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 12.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ahs",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "aw_159",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7,
+            "ground_rb": 12.7,
+            "ground_sb": 10.7,
+            "rb": 12.7,
+            "sb": 10.7
+          },
+          "new": {
+            "ab": [
+              12,
+              12.7,
+              13.7
+            ],
+            "rb": [
+              12,
+              12.7,
+              13.7
+            ],
+            "sb": [
+              12,
+              12.7,
+              13.7
+            ],
+            "ground_rb": [
+              12,
+              12.7,
+              13.7
+            ],
+            "ground_sb": [
+              12,
+              12.7,
+              13.7
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "buccaneer_s2b",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7,
+            "ground_rb": 11.7,
+            "ground_sb": 10.7,
+            "rb": 10.7,
+            "sb": 10.7
+          },
+          "new": {
+            "ab": [
+              9.7,
+              10.3
+            ],
+            "rb": [
+              9.7,
+              10.3
+            ],
+            "sb": [
+              9.7,
+              10.3
+            ],
+            "ground_rb": [
+              11,
+              11.7
+            ],
+            "ground_sb": [
+              11,
+              11.7
+            ],
+            "naval_ab": [
+              9.7,
+              10.3
+            ],
+            "naval_rb": [
+              9.7,
+              10.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "f-5e_switzerland",
+          "change_type": "br",
+          "old": {
+            "ab": 11.3,
+            "ground_rb": 11.7,
+            "ground_sb": 11.3,
+            "rb": 11.0,
+            "sb": 11.3
+          },
+          "new": {
+            "ab": [
+              11.3,
+              11.7,
+              12
+            ],
+            "rb": [
+              11,
+              11.3,
+              11.7
+            ],
+            "sb": [
+              11.3,
+              11.7,
+              12
+            ],
+            "ground_rb": [
+              11.7,
+              12,
+              12.3
+            ],
+            "ground_sb": [
+              11.3,
+              11.7,
+              12
+            ],
+            "naval_ab": [
+              11.3,
+              11.7,
+              12.0
+            ],
+            "naval_rb": [
+              11.0,
+              11.3,
+              11.7
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "f3h-2",
+          "change_type": "br",
+          "old": {
+            "ab": 9.3,
+            "ground_rb": 8.7,
+            "ground_sb": 9.3,
+            "naval_rb": 9.3,
+            "rb": 9.3,
+            "sb": 9.3
+          },
+          "new": {
+            "ab": [
+              9,
+              9.3
+            ],
+            "rb": [
+              9,
+              9.3
+            ],
+            "sb": [
+              9,
+              9.3
+            ],
+            "ground_rb": [
+              8.3,
+              8.7
+            ],
+            "ground_sb": [
+              8.3,
+              8.7
+            ],
+            "naval_ab": [
+              9.3,
+              9.7
+            ],
+            "naval_rb": [
+              9.3,
+              9.7
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "f_2a_adtw",
+          "change_type": "br",
+          "old": {
+            "ab": 13.0,
+            "ground_rb": 12.7,
+            "ground_sb": 13.0,
+            "rb": 13.0,
+            "sb": 13.0
+          },
+          "new": {
+            "ab": [
+              13,
+              13.7,
+              14
+            ],
+            "rb": [
+              13,
+              13.7,
+              14
+            ],
+            "sb": [
+              13,
+              13.7,
+              14
+            ],
+            "ground_rb": [
+              12,
+              12.7,
+              13
+            ],
+            "ground_sb": [
+              12,
+              12.7,
+              13
+            ],
+            "naval_ab": [
+              13.0,
+              13.7,
+              14.0
+            ],
+            "naval_rb": [
+              13.0,
+              13.7,
+              14.0
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "g_lynx",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7,
+            "ground_rb": 11.3,
+            "ground_sb": 10.0,
+            "rb": 11.3,
+            "sb": 10.0
+          },
+          "new": {
+            "ab": [
+              10.3,
+              10.7,
+              11.3
+            ],
+            "rb": [
+              10.3,
+              10.7,
+              11.3
+            ],
+            "sb": [
+              10.3,
+              10.7,
+              11.3
+            ],
+            "ground_rb": [
+              10.3,
+              10.7,
+              11.3
+            ],
+            "ground_sb": [
+              10.3,
+              10.7,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "h145m",
+          "change_type": "br",
+          "old": {
+            "ab": 10.0,
+            "ground_rb": 13.0,
+            "ground_sb": 12.7,
+            "rb": 13.0,
+            "sb": 12.7
+          },
+          "new": {
+            "ab": [
+              13,
+              13.7
+            ],
+            "rb": [
+              13,
+              13.7
+            ],
+            "sb": [
+              12.7,
+              13.3
+            ],
+            "ground_rb": [
+              13,
+              13.7
+            ],
+            "ground_sb": [
+              12.7,
+              13.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "h_34",
+          "change_type": "br",
+          "old": {
+            "ab": 8.0
+          },
+          "new": {
+            "ab": 8.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "h_34_france",
+          "change_type": "br",
+          "old": {
+            "ab": 8.3
+          },
+          "new": {
+            "ab": 8.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "hkp2",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 9.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "hkp9a_cb3_fc",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7
+          },
+          "new": {
+            "ab": 10.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "iar_316b",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 9.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "j_22m1a",
+          "change_type": "br",
+          "old": {
+            "ab": 9.0,
+            "ground_rb": 11.7,
+            "ground_sb": 9.0,
+            "naval_rb": 9.3,
+            "rb": 9.0,
+            "sb": 9.0
+          },
+          "new": {
+            "ab": [
+              9,
+              10.3,
+              11,
+              11.3
+            ],
+            "rb": [
+              9,
+              10.3,
+              11,
+              11.3
+            ],
+            "sb": [
+              9,
+              10.3,
+              11,
+              11.3
+            ],
+            "ground_rb": [
+              9.3,
+              10.7,
+              11.3,
+              11.7
+            ],
+            "ground_sb": [
+              9.3,
+              10.7,
+              11.3,
+              11.7
+            ],
+            "naval_ab": [
+              9.3,
+              10.7,
+              11.3,
+              11.7
+            ],
+            "naval_rb": [
+              9.3,
+              10.7,
+              11.3,
+              11.7
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ka_29",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7
+          },
+          "new": {
+            "ab": 10.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ka_50",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "ka_52",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0
+          },
+          "new": {
+            "ab": 12.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "lynx_ah_mk1",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7,
+            "ground_rb": 11.3,
+            "ground_sb": 10.0,
+            "rb": 11.3,
+            "sb": 10.0
+          },
+          "new": {
+            "ab": [
+              10.3,
+              10.7,
+              11.3
+            ],
+            "rb": [
+              10.3,
+              10.7,
+              11.3
+            ],
+            "sb": [
+              10.3,
+              10.7,
+              11.3
+            ],
+            "ground_rb": [
+              10.3,
+              10.7,
+              11.3
+            ],
+            "ground_sb": [
+              10.3,
+              10.7,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "md_500_tow_late",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 9.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mh_60l_dap",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 11.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_24a",
+          "change_type": "br",
+          "old": {
+            "ab": 9.3
+          },
+          "new": {
+            "ab": 9.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_24d",
+          "change_type": "br",
+          "old": {
+            "ab": 9.3
+          },
+          "new": {
+            "ab": 9.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_24d_german",
+          "change_type": "br",
+          "old": {
+            "ab": 9.3
+          },
+          "new": {
+            "ab": 9.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_24d_hungary",
+          "change_type": "br",
+          "old": {
+            "ab": 9.3
+          },
+          "new": {
+            "ab": 9.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_28a_sweden",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3
+          },
+          "new": {
+            "ab": 11.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_28n",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 11.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_28nm",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0,
+            "ground_rb": 13.3,
+            "ground_sb": 11.0,
+            "rb": 13.3,
+            "sb": 11.0
+          },
+          "new": {
+            "ab": [
+              13.3,
+              13.7
+            ],
+            "rb": [
+              13.3,
+              13.7
+            ],
+            "sb": [
+              11,
+              11.3
+            ],
+            "ground_rb": [
+              13.3,
+              13.7
+            ],
+            "ground_sb": [
+              11,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_35m",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 11.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_35m_pakistan",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 11.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_35p",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0,
+            "ground_rb": 12.0,
+            "ground_sb": 10.7,
+            "rb": 12.0,
+            "sb": 10.7
+          },
+          "new": {
+            "ab": [
+              11.3,
+              12
+            ],
+            "rb": [
+              11.3,
+              12
+            ],
+            "sb": [
+              11.3,
+              12
+            ],
+            "ground_rb": [
+              11.3,
+              12
+            ],
+            "ground_sb": [
+              11.3,
+              12
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_4av",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 8.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_8amtsh_vn",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 11.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_8tb",
+          "change_type": "br",
+          "old": {
+            "ab": 9.0
+          },
+          "new": {
+            "ab": 8.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mi_8tv",
+          "change_type": "br",
+          "old": {
+            "ab": 9.0
+          },
+          "new": {
+            "ab": 8.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "mig-21_bison",
+          "change_type": "br",
+          "old": {
+            "ab": 12.3,
+            "ground_rb": 11.7,
+            "ground_sb": 12.3,
+            "rb": 12.3,
+            "sb": 12.3
+          },
+          "new": {
+            "ab": [
+              12.3,
+              13.3
+            ],
+            "rb": [
+              12.3,
+              13.3
+            ],
+            "sb": [
+              12.3,
+              13.3
+            ],
+            "ground_rb": [
+              11.7,
+              12.7
+            ],
+            "ground_sb": [
+              11.7,
+              12.7
+            ],
+            "naval_ab": [
+              12.3,
+              13.3
+            ],
+            "naval_rb": [
+              12.3,
+              13.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "oh_58d",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7
+          },
+          "new": {
+            "ab": 11.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "oh_58d_china",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7
+          },
+          "new": {
+            "ab": 11.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "rah_66",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "sa_313b",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 9.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "sa_313b_france",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 9.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "sa_316b",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 9.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "sa_341f",
+          "change_type": "br",
+          "old": {
+            "ab": 9.0
+          },
+          "new": {
+            "ab": 9.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "sa_342l_china",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 9.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "sa_342m",
+          "change_type": "br",
+          "old": {
+            "ab": 9.3
+          },
+          "new": {
+            "ab": 10.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "saab_f35_wdns",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3,
+            "ground_rb": 10.0,
+            "ground_sb": 10.3,
+            "rb": 10.3,
+            "sb": 10.3
+          },
+          "new": {
+            "ab": [
+              9.7,
+              10.3
+            ],
+            "rb": [
+              9.7,
+              10.3
+            ],
+            "sb": [
+              9.7,
+              10.3
+            ],
+            "ground_rb": [
+              9.3,
+              10
+            ],
+            "ground_sb": [
+              9.3,
+              10
+            ],
+            "naval_ab": [
+              9.7,
+              10.3
+            ],
+            "naval_rb": [
+              9.7,
+              10.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "saab_jas39a",
+          "change_type": "br",
+          "old": {
+            "ab": 13.0,
+            "ground_rb": 12.3,
+            "ground_sb": 13.0,
+            "rb": 13.0,
+            "sb": 13.0
+          },
+          "new": {
+            "ab": [
+              13,
+              13.7
+            ],
+            "rb": [
+              13,
+              13.7
+            ],
+            "sb": [
+              13,
+              13.7
+            ],
+            "ground_rb": [
+              12.3,
+              13
+            ],
+            "ground_sb": [
+              12,
+              12.7
+            ],
+            "naval_ab": [
+              13.0,
+              13.7
+            ],
+            "naval_rb": [
+              13.0,
+              13.7
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "scout_ah_mk1",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 9.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "su_25sm3",
+          "change_type": "br",
+          "old": {
+            "ab": 12.3,
+            "ground_rb": 13.0,
+            "ground_sb": 11.7,
+            "rb": 11.7,
+            "sb": 11.7
+          },
+          "new": {
+            "ab": [
+              11.7,
+              12.7
+            ],
+            "rb": [
+              10.7,
+              11.7
+            ],
+            "sb": [
+              11.7,
+              12.7
+            ],
+            "ground_rb": [
+              12,
+              13
+            ],
+            "ground_sb": [
+              11.7,
+              12.7
+            ],
+            "naval_ab": [
+              11.7,
+              12.7
+            ],
+            "naval_rb": [
+              10.7,
+              11.7
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "su_25tm",
+          "change_type": "br",
+          "old": {
+            "ab": 12.0,
+            "ground_rb": 12.0,
+            "ground_sb": 11.7,
+            "rb": 11.3,
+            "sb": 11.7
+          },
+          "new": {
+            "ab": [
+              12,
+              12.3,
+              13.3
+            ],
+            "rb": [
+              11.3,
+              11.7,
+              12.7
+            ],
+            "sb": [
+              11.7,
+              12,
+              13
+            ],
+            "ground_rb": [
+              11.7,
+              12,
+              13
+            ],
+            "ground_sb": [
+              11.7,
+              12,
+              13
+            ],
+            "naval_ab": [
+              12.0,
+              12.3,
+              13.3
+            ],
+            "naval_rb": [
+              11.3,
+              11.7,
+              12.7
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "super_hind_mk3",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3
+          },
+          "new": {
+            "ab": 10.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "t_129_atak",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7
+          },
+          "new": {
+            "ab": 11.0
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "tiger_hac_france",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0,
+            "ground_rb": 13.0,
+            "ground_sb": 11.7,
+            "rb": 13.0,
+            "sb": 11.7
+          },
+          "new": {
+            "ab": [
+              10.7,
+              13
+            ],
+            "rb": [
+              10.7,
+              13
+            ],
+            "sb": [
+              10.7,
+              13
+            ],
+            "ground_rb": [
+              10.7,
+              13
+            ],
+            "ground_sb": [
+              10.7,
+              13
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "tiger_had_block2_france",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0,
+            "ground_rb": 13.0,
+            "ground_sb": 11.7,
+            "rb": 13.0,
+            "sb": 11.7
+          },
+          "new": {
+            "ab": [
+              13,
+              13.7
+            ],
+            "rb": [
+              13,
+              13.7
+            ],
+            "sb": [
+              11.7,
+              12.3
+            ],
+            "ground_rb": [
+              13,
+              13.7
+            ],
+            "ground_sb": [
+              11.7,
+              12.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "tiger_had_france",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7,
+            "ground_rb": 11.3,
+            "ground_sb": 10.7,
+            "rb": 11.3,
+            "sb": 10.7
+          },
+          "new": {
+            "ab": [
+              10.7,
+              11.3
+            ],
+            "rb": [
+              10.7,
+              11.3
+            ],
+            "sb": [
+              10.7,
+              11.3
+            ],
+            "ground_rb": [
+              10.7,
+              11.3
+            ],
+            "ground_sb": [
+              10.7,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "tiger_had_spain",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 11.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "tiger_hap_france",
+          "change_type": "br",
+          "old": {
+            "ab": 10.0
+          },
+          "new": {
+            "ab": 10.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "tiger_uht",
+          "change_type": "br",
+          "old": {
+            "ab": 10.0,
+            "ground_rb": 13.0,
+            "ground_sb": 10.7,
+            "rb": 13.0,
+            "sb": 10.7
+          },
+          "new": {
+            "ab": [
+              10.7,
+              13
+            ],
+            "rb": [
+              10.7,
+              13
+            ],
+            "sb": [
+              10.3,
+              12.7
+            ],
+            "ground_rb": [
+              10.7,
+              13
+            ],
+            "ground_sb": [
+              10.3,
+              12.7
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "uh_1b_japan",
+          "change_type": "br",
+          "old": {
+            "ab": 8.3
+          },
+          "new": {
+            "ab": 7.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "uh_1c",
+          "change_type": "br",
+          "old": {
+            "ab": 9.0
+          },
+          "new": {
+            "ab": 9.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "uh_1c_xm_30",
+          "change_type": "br",
+          "old": {
+            "ab": 9.0
+          },
+          "new": {
+            "ab": 9.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "wasp_has_mk1",
+          "change_type": "br",
+          "old": {
+            "ab": 9.0
+          },
+          "new": {
+            "ab": 9.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "yah_64",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3
+          },
+          "new": {
+            "ab": 11.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "yak_141",
+          "change_type": "br",
+          "old": {
+            "ab": 12.7,
+            "ground_rb": 11.7,
+            "ground_sb": 12.7,
+            "rb": 12.7,
+            "sb": 12.7
+          },
+          "new": {
+            "ab": [
+              12.7,
+              13.3
+            ],
+            "rb": [
+              12.7,
+              13.3
+            ],
+            "sb": [
+              12.7,
+              13.3
+            ],
+            "ground_rb": [
+              11.7,
+              12.3
+            ],
+            "ground_sb": [
+              11.7,
+              12.3
+            ],
+            "naval_ab": [
+              12.7,
+              13.3
+            ],
+            "naval_rb": [
+              12.7,
+              13.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "z_10",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 12.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "z_10a",
+          "change_type": "br",
+          "old": {
+            "ab": 10.7
+          },
+          "new": {
+            "ab": 12.3
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "z_10me",
+          "change_type": "br",
+          "old": {
+            "ab": 11.0,
+            "ground_rb": 13.3,
+            "ground_sb": 11.0,
+            "rb": 13.3,
+            "sb": 11.0
+          },
+          "new": {
+            "ab": [
+              13.3,
+              13.7
+            ],
+            "rb": [
+              13.3,
+              13.7
+            ],
+            "sb": [
+              11,
+              11.3
+            ],
+            "ground_rb": [
+              13.3,
+              13.7
+            ],
+            "ground_sb": [
+              11,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "z_11wa",
+          "change_type": "br",
+          "old": {
+            "ab": 8.7
+          },
+          "new": {
+            "ab": 9.7
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "z_19",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3,
+            "ground_rb": 12.3,
+            "ground_sb": 10.3,
+            "rb": 12.3,
+            "sb": 10.3
+          },
+          "new": {
+            "ab": [
+              11,
+              12.3
+            ],
+            "rb": [
+              11,
+              12.3
+            ],
+            "sb": [
+              11,
+              12.3
+            ],
+            "ground_rb": [
+              11,
+              12.3
+            ],
+            "ground_sb": [
+              11,
+              12.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "z_19e",
+          "change_type": "br",
+          "old": {
+            "ab": 10.3,
+            "ground_rb": 12.3,
+            "ground_sb": 10.3,
+            "rb": 12.3,
+            "sb": 10.3
+          },
+          "new": {
+            "ab": [
+              11,
+              12.3
+            ],
+            "rb": [
+              11,
+              12.3
+            ],
+            "sb": [
+              11,
+              12.3
+            ],
+            "ground_rb": [
+              11,
+              12.3
+            ],
+            "ground_sb": [
+              11,
+              12.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "z_9w",
+          "change_type": "br",
+          "old": {
+            "ab": 9.3,
+            "ground_rb": 10.7,
+            "ground_sb": 9.3,
+            "rb": 10.7,
+            "sb": 9.3
+          },
+          "new": {
+            "ab": [
+              9.7,
+              10.7
+            ],
+            "rb": [
+              9.7,
+              10.7
+            ],
+            "sb": [
+              9.7,
+              10.7
+            ],
+            "ground_rb": [
+              9.7,
+              10.7
+            ],
+            "ground_sb": [
+              9.7,
+              10.7
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
+        },
+        {
+          "unit_id": "z_9wa",
+          "change_type": "br",
+          "old": {
+            "ab": 9.7,
+            "ground_rb": 11.3,
+            "ground_sb": 9.7,
+            "rb": 11.3,
+            "sb": 9.7
+          },
+          "new": {
+            "ab": [
+              10.3,
+              11,
+              11.3
+            ],
+            "rb": [
+              10.3,
+              11,
+              11.3
+            ],
+            "sb": [
+              10.3,
+              11,
+              11.3
+            ],
+            "ground_rb": [
+              10.3,
+              11,
+              11.3
+            ],
+            "ground_sb": [
+              10.3,
+              11,
+              11.3
+            ]
+          },
+          "affected_user": false,
+          "owned": false,
+          "lineups": []
         }
       ]
     },

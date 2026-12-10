@@ -23705,6 +23705,15 @@
               "label": "␗M41A3",
               "row": 0,
               "col": 0
+            },
+            {
+              "type": "unit",
+              "id": "cn_t_34_85_tpo_50",
+              "req": "",
+              "icon": "assets/vehicles/slots/cn_t_34_85_tpo_50.png",
+              "label": "Т-34-85 (ТПО-50)",
+              "row": 0,
+              "col": 1
             }
           ]
         },

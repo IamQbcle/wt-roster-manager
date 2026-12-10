@@ -1383,6 +1383,35 @@ def fetch_wiki_tree_lines(page: str, nation: str | None = None) -> tuple[list[st
     return [], "; ".join(reasons)
 
 
+def _shared_tree_page(page, language, pages):
+    """The Wiki serves all nations' DOM trees on one page per vehicle class."""
+    key = (page, language)
+    if key not in pages:
+        host = "wiki.warthunder.ru" if language == "ru" else "wiki.warthunder.com"
+        url = f"https://{host}/{page}?v=t"
+        print(f"Wiki trees: loading {url}", flush=True)
+        try:
+            # curl enforces a total deadline even if a server dribbles bytes.
+            response = subprocess.run(
+                ["curl", "-fsSL", "--compressed", "--max-time", "12", "-A", "Mozilla/5.0", url],
+                capture_output=True, timeout=15)
+            response.check_returncode()
+            body = response.stdout.decode("utf-8", errors="replace")
+        except FileNotFoundError:
+            try:
+                response = requests.get(url, timeout=(3, 8))
+                response.raise_for_status()
+                body = response.content.decode("utf-8", errors="replace")
+            except requests.RequestException as exc:
+                print(f"Wiki trees: {exc}", flush=True)
+                body = ""
+        except (OSError, subprocess.SubprocessError) as exc:
+            print(f"Wiki trees: {exc}", flush=True)
+            body = ""
+        pages[key] = (body if "data-tree-id" in body else "", url)
+    return pages[key]
+
+
 def parse_wiki_tree_group_icons(rows: list[dict[str, Any]]) -> dict[str, Any]:
     """v2.70: parse folder/group slot icons from Wiki tree pages.
 
@@ -1391,22 +1420,19 @@ def parse_wiki_tree_group_icons(rows: list[dict[str, Any]]) -> dict[str, Any]:
     URLs discovered on the tree page instead of guessing every folder icon by hand.
     """
     out: dict[str, Any] = {"logic_version": "v2.70", "items": {}, "by_slug": {}, "status": {}}
+    previous = _json_load_v300(TREE_GROUP_ICONS_JSON, {})
+    out["by_slug"].update(previous.get("by_slug", {}))
+    pages = {}
     label_re = re.compile(r">\s*([^<>]{2,60}?)\s*<")
     icon_re = re.compile(r"https://static\.encyclopedia\.warthunder\.com/slots/([A-Za-z0-9_\-]+_group)\.png")
     for cls, page in TREE_PAGE.items():
         for nation in NATION_ORDER:
             key = f"{nation}|{cls}"
-            urls = [
-                f"https://wiki.warthunder.com/{page}?t_c={NATION_PARAM.get(nation, nation.lower())}&v=t",
-                f"https://wiki.warthunder.com/{page}?v=t&t_c={NATION_PARAM.get(nation, nation.lower())}",
-            ]
-            found: dict[str, str] = {}
-            reason = ""
-            for url in urls:
-                code, html, how = fetch_text_with_fallback(url)
-                reason += f"{url} -> {how}; "
-                if code != 200 or not html:
-                    continue
+            body, reason = _shared_tree_page(page, "en", pages)
+            tree = _extract_tree_instance_v276(body, nation.lower())
+            found = {}
+            if tree and tree != body:
+                html = tree
                 for m in icon_re.finditer(html):
                     slug = m.group(1)
                     icon_url = f"https://static.encyclopedia.warthunder.com/slots/{slug}.png"
@@ -1423,8 +1449,8 @@ def parse_wiki_tree_group_icons(rows: list[dict[str, Any]]) -> dict[str, Any]:
                     found.setdefault(slug_label, icon_url)
                     for lab in labels[-3:]:
                         found.setdefault(lab, icon_url)
-                if found:
-                    break
+            else:
+                found = previous.get("items", {}).get(key, {})
             out["items"][key] = found
             out["status"][key] = {"count": len(found), "reason": reason.strip(), "updated_at": now_iso()}
     try:
@@ -5123,6 +5149,8 @@ def _parse_wiki_table_layout_v276(html_text: str, nation: str, cls: str, rows: l
         pos = end
         if cls_token == 'wt-tree_r-header':
             mlab = re.search(r"<span[^>]*>\s*([IVX]+)\s*</span>\s*ранг", block, re.I)
+            if not mlab:
+                mlab = re.search(r"Rank\s*<span[^>]*>\s*([IVX]+)\s*</span>", block, re.I)
             if mlab:
                 rank = mlab.group(1).upper()
                 if rank in rank_order:
@@ -5165,22 +5193,33 @@ def build_wiki_tree_layout_v276(rows: list[dict[str, Any]]) -> dict[str, Any]:
     except Exception: pass
     total_ok = 0
     total_seen = 0
+    saved = _json_load_v300(TECH_TREE_LAYOUT_JSON, {}).get("items", {})
+    saved_status = _json_load_v300(TECH_TREE_LAYOUT_STATUS_JSON, {})
+    pages = {}
+    reused = 0
     for nation in NATION_ORDER:
         for cls,page in TREE_PAGE.items():
             key=f'{nation}|{cls}'
             total_seen += 1
-            html_text, reason = _fetch_wiki_tree_html_v272(page,nation)
+            print(f"Wiki layout {total_seen}/50: {key}", flush=True)
+            html_text, reason = _shared_tree_page(page, "ru", pages)
+            tree = _extract_tree_instance_v276(html_text, nation.lower())
+            if not tree or tree == html_text:
+                html_text, reason = _shared_tree_page(page, "en", pages)
+                tree = _extract_tree_instance_v276(html_text, nation.lower())
             raw_path = raw_dir / f'{nation}_{cls}_{page}.html'
-            if html_text:
-                try: raw_path.write_text(html_text, encoding='utf-8')
-                except Exception: pass
-            if not html_text:
-                out['items'][key]={'ranks':{},'safe_dom_geometry':False,'safe_table_layout':False,'error':'fetch failed'}
-                out['status'][key]={'ok':False,'safe_dom_geometry':False,'safe_table_layout':False,'placedUnits':0,'groups':0,'reason':reason,'updated_at':now_iso()}
-                continue
-            parsed = _parse_wiki_table_layout_v276(html_text,nation,cls,rows)
+            parsed = _parse_wiki_table_layout_v276(tree if tree != html_text else "", nation, cls, rows)
             ok = parsed['placedUnits'] >= 1
-            if ok: total_ok += 1
+            if not ok and saved.get(key, {}).get("safe_table_layout"):
+                out["items"][key] = saved[key]
+                out["status"][key] = dict(saved_status.get(key, {}), ok=True,
+                                          reason="Previous valid layout retained; no fresh Wiki tree")
+                reused += 1
+                continue
+            if ok:
+                total_ok += 1
+                try: raw_path.write_text(tree, encoding='utf-8')
+                except OSError: pass
             out['items'][key]={
                 'source':reason,
                 'parser':'v2.83 Wiki table DOM parser: all nations/classes; wt-tree_rank/table/tr/td/group + canonical id lookup',
@@ -5202,7 +5241,7 @@ def build_wiki_tree_layout_v276(rows: list[dict[str, Any]]) -> dict[str, Any]:
         TECH_TREE_LAYOUT_JSON.write_text(json.dumps({'logic_version':'v2.83-wiki-table-parser-all-nations','updated_at':now_iso(),'items':out['items']}, ensure_ascii=False, indent=2), encoding='utf-8')
         TECH_TREE_LAYOUT_STATUS_JSON.write_text(json.dumps(out['status'], ensure_ascii=False, indent=2), encoding='utf-8')
         sample=', '.join(f"{k}={v.get('placedUnits',0)}u/{v.get('groups',0)}g" for k,v in list(out['status'].items())[:10])
-        print(f'Wiki table layout parsed for all nations/classes: {total_ok}/{total_seen} safe trees. Sample: {sample}')
+        print(f'Wiki table layout parsed for all nations/classes: {total_ok} fresh, {reused} retained, {total_seen} checked. Sample: {sample}')
     except Exception as e:
         print('WARNING: could not write v2.83 Wiki table layout files:', e)
     return out
@@ -5681,7 +5720,7 @@ def update_patch_history_v300() -> None:
             "reason": "unverified-version" if not version else "already-recorded-version",
             "vehicle_changes": changes,
         })
-        print(f"v3.92 patch history: {len(changes)} candidate changes; not recorded as a game patch. See data/pending_patch_changes.json.")
+        print(f"v3.93 patch history: {len(changes)} candidate changes; not recorded as a game patch. See data/pending_patch_changes.json.")
         return
     # A real new version was supplied explicitly (WT_GAME_VERSION or
     # data/game_version.txt). Only now can we create a new history block.
@@ -5690,14 +5729,30 @@ def update_patch_history_v300() -> None:
     if not isinstance(note, dict):
         note = {}
     patches = [p for p in history.get("patches", []) if isinstance(p, dict)]
-    patches.insert(0, {
-        "version": version,
-        "date": note.get("date") or datetime.now(timezone.utc).date().isoformat(),
-        "title": note.get("title") or ("Update " + version),
-        "source_url": note.get("source_url") or "",
-        "notes": note.get("text") or note.get("notes") or "",
-        "vehicle_changes": changes,
-    })
+    reviewed_on = datetime.now().date().isoformat()
+    if note.get("kind") == "major":
+        patches.insert(0, {
+            "version": version,
+            "date": note.get("date") or reviewed_on,
+            "title_i18n": note.get("title_i18n") or note.get("title") or version,
+            "source_url": note.get("source_url", ""),
+            "notes_i18n": note.get("notes_i18n") or note.get("text") or note.get("notes", ""),
+            "vehicle_changes": changes,
+        })
+    else:
+        batch_id = "review-" + reviewed_on
+        batch = next((p for p in patches if p.get("version") == batch_id), None)
+        if batch is None:
+            batch = {"version": batch_id, "date": reviewed_on,
+                     "title_i18n": {"ru": "Сводка изменений · " + reviewed_on,
+                                    "en": "Changes reviewed · " + reviewed_on},
+                     "vehicle_changes": []}
+            patches.insert(0, batch)
+        for change in changes:
+            entry = {**change, "source_version": version, "source_date": note.get("date") or reviewed_on,
+                     "source_url": note.get("source_url", "")}
+            if entry not in batch["vehicle_changes"]:
+                batch["vehicle_changes"].append(entry)
     history["current_version"] = version
     history["patches"] = patches[:12]
     _json_write_v300(PATCH_HISTORY_JSON, history)
@@ -5705,7 +5760,7 @@ def update_patch_history_v300() -> None:
     _json_write_v300(snap_dir / "vehicles_snapshot.json", vehicles_now)
     _json_write_v300(snap_dir / "tech_tree_layout_snapshot.json", layout_now)
     (DATA_DIR / "pending_patch_changes.json").unlink(missing_ok=True)
-    print(f"v3.92 patch history: recorded {len(changes)} changes for verified game version {version}.")
+    print(f"v3.93 patch history: recorded {len(changes)} changes for verified game version {version}.")
 
 
 # --- v3.00 network hardening: adaptive API page size for fragile routes ---
@@ -6744,6 +6799,7 @@ IMAGE_CURATED_V390 = {
 
 STATUS_CURATED_V390 = {
     'us_pce_842_class': 'Акционная',
+    'cn_t_34_85_tpo_50': 'Акционная',
     'f2a-1_nvidia': 'Акционная',
     'us_m3a1_stuart_nvidia': 'Акционная',
     'nf_5a_netherlands': 'Премиум',
@@ -6767,7 +6823,8 @@ STATUS_CURATED_V390 = {
 }
 
 AVAILABILITY_CURATED_V390 = {
-    'us_pce_842_class': ('unavailable', 'Reviewed 2026-11-27 acquisition method'),
+    'us_pce_842_class': ('available', 'Tradable Coastal Defender coupon'),
+    'cn_t_34_85_tpo_50': ('available', 'Dragon Tank event reward'),
     'f2a-1_nvidia': ('unavailable', 'Reviewed 2026-11-27 acquisition method'),
     'us_m3a1_stuart_nvidia': ('unavailable', 'Reviewed 2026-11-27 acquisition method'),
     'nf_5a_netherlands': ('available', 'Reviewed 2026-11-27 acquisition method'),
@@ -6821,6 +6878,7 @@ TREE_PLACEMENT_CURATED_V390 = {
 }
 
 SUPPLEMENTAL_WIKI_UNITS_V390 = [
+    {"identifier": "cn_t_34_85_tpo_50", "country": "china", "vehicle_type": "medium_tank", "vehicle_sub_types": [], "era": 3, "arcade_br": 5.7, "realistic_br": 5.7, "simulator_br": 5.7, "realistic_ground_br": 5.7, "simulator_ground_br": 5.7, "event": "dragon_tank", "is_event": 1, "is_premium": 1, "is_pack": 0, "on_marketplace": 0, "visibility": "wiki_supplement"},
     {
         "identifier": "germ_s_700_s_706", "country": "germany", "vehicle_type": "boat",
         "vehicle_sub_types": ["coastal"], "era": 3,
@@ -7056,6 +7114,7 @@ EAGLES_SHADOW_CURATED_JSON = DATA_DIR / "eagles_shadow_curated.json"
 NO_NAVAL_RESEARCH_NATIONS_261 = {"China", "Sweden", "Israel"}
 # Known user-facing Wiki title. Apply before the v2.61 suspicious-title detector runs.
 V243_OFFICIAL_UNIT_OVERRIDES["us_cruiser_des_moines_class_newport_news"] = {"ru": "USS Newport News", "en": "USS Newport News"}
+V243_OFFICIAL_UNIT_OVERRIDES["cn_t_34_85_tpo_50"] = {"ru": "Т-34-85 (ТПО-50)", "en": "T-34-85 (TPO-50)"}
 NEWPORT_ID_261 = "us_cruiser_des_moines_class_newport_news"
 _SKIP_CURATED_IMAGE_DOWNLOAD_V391 = False
 

@@ -77,9 +77,9 @@
       "updated_at": "2026-11-27T09:49:33+00:00"
     },
     "China|ground": {
-      "count": 89,
-      "reason": "HTTP 200 lines=2808 via requests url=https://wiki.warthunder.com/ground?t_c=china&v=t; matched ids=89",
-      "updated_at": "2026-11-27T09:49:33+00:00"
+      "count": 90,
+      "reason": "Wiki tree checked for Dragon Tank",
+      "updated_at": "2026-12-10"
     },
     "Italy|ground": {
       "count": 106,

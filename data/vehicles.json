@@ -72337,8 +72337,9 @@
     "treePlacement": "right",
     "treePlacementSource": "reviewed-2026-11-27",
     "treeRank": "IV",
-    "availability": "unavailable",
-    "availability_reason": "Coastal Defender event reward, 2026-11-18"
+    "availability": "available",
+    "availability_reason": "Tradable Coastal Defender coupon",
+    "market_available": true
   },
   {
     "id": "us_ashville_class_douglas",
@@ -91969,5 +91970,34 @@
     "search": "fokker_d7 Fokker D.VII Fokker D.VII Germany air Fighter Истреб.",
     "manual_supplement_patch": "2.61-eagles-shadow-2026-11-11",
     "availability_reason": "The Great War event: acquisition requires confirmation"
+  },
+  {
+    "id": "cn_t_34_85_tpo_50",
+    "name": "Т-34-85 (ТПО-50)",
+    "nameRu": "Т-34-85 (ТПО-50)",
+    "nameEn": "T-34-85 (TPO-50)",
+    "nation": "China",
+    "class": "ground",
+    "className": "Наземка",
+    "role": "СТ",
+    "roleEn": "Medium tank",
+    "rank": "III",
+    "br": {
+      "ab": 5.7,
+      "rb": 5.7,
+      "sb": 5.7,
+      "ground_rb": 5.7,
+      "ground_sb": 5.7
+    },
+    "status": "Акционная",
+    "source": "War Thunder Wiki / Dragon Tank",
+    "url": "https://wiki.warthunder.com/unit/cn_t_34_85_tpo_50",
+    "local_image": "assets/vehicles/slots/cn_t_34_85_tpo_50.png",
+    "search": "cn_t_34_85_tpo_50 Т-34-85 (ТПО-50) T-34-85 (TPO-50) China medium_tank СТ",
+    "treePlacement": "right",
+    "treePlacementSource": "wiki-tree-right",
+    "treeRank": "III",
+    "availability": "available",
+    "availability_reason": "Dragon Tank event reward"
   }
 ]

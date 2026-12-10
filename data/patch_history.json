@@ -1,14 +1,43 @@
 {
-  "current_version": "2.61 Eagle's Shadow (curated, unverified client build)",
+  "current_version": "2.61.0.67",
   "patches": [
     {
-      "version": "promo-nvidia-2026-11-26",
-      "date": "2026-11-26",
+      "version": "review-2026-12-10",
+      "date": "2026-12-10",
       "title_i18n": {
-        "ru": "Акция NVIDIA",
-        "en": "NVIDIA promotion"
+        "ru": "Сводка за 29 ноября – 10 декабря",
+        "en": "Review for 29 Nov – 10 Dec"
       },
-      "source_url": "https://wiki.warthunder.com/unit/f2a-1_nvidia",
+      "vehicle_changes": [
+        {
+          "unit_id": "cn_t_34_85_tpo_50",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Акционная, available)",
+          "source_url": "https://warthunder.com/en/news/10351-event-get-the-t-34-85-tpo-50-in-the-dragon-tank-event-en",
+          "source_date": "2026-12-02"
+        },
+        {
+          "unit_id": "us_pce_842_class",
+          "change_type": "availability",
+          "old": "unavailable",
+          "new": "available",
+          "source_url": "https://warthunder.com/en/news/10335-event-get-pce-842-in-the-coastal-defender-event-en",
+          "source_date": "2026-11-16"
+        }
+      ],
+      "notes_i18n": {
+        "ru": "ТПО-50 — награда события «Танк-дракон». Улучшенный купон PCE-842 можно продать через шесть дней после создания.",
+        "en": "The TPO-50 is a Dragon Tank event reward. An upgraded PCE-842 coupon can be sold six days after it is created."
+      }
+    },
+    {
+      "version": "review-2026-11-28",
+      "date": "2026-11-28",
+      "title_i18n": {
+        "ru": "Сводка за 12 ноября – 28 ноября",
+        "en": "Review for 12 Nov – 28 Nov"
+      },
       "vehicle_changes": [
         {
           "unit_id": "f2a-1_nvidia",
@@ -17,7 +46,9 @@
           "new": "present",
           "affected_user": false,
           "owned": false,
-          "lineups": []
+          "lineups": [],
+          "source_date": "2026-11-26",
+          "source_url": "https://wiki.warthunder.com/unit/f2a-1_nvidia"
         },
         {
           "unit_id": "us_m3a1_stuart_nvidia",
@@ -26,19 +57,10 @@
           "new": "present",
           "affected_user": false,
           "owned": false,
-          "lineups": []
-        }
-      ]
-    },
-    {
-      "version": "2.61.0.38-pce-842-2026-11-24",
-      "date": "2026-11-24",
-      "title_i18n": {
-        "ru": "PCE-842 — изменение БР (датамайн)",
-        "en": "PCE-842 — BR change (datamine)"
-      },
-      "source_url": "https://gist.github.com/gszabi99/e924287321b71ee0acf678cfa5346a9a",
-      "vehicle_changes": [
+          "lineups": [],
+          "source_date": "2026-11-26",
+          "source_url": "https://wiki.warthunder.com/unit/f2a-1_nvidia"
+        },
         {
           "unit_id": "us_pce_842_class",
           "change_type": "br",
@@ -52,19 +74,10 @@
           },
           "affected_user": false,
           "owned": false,
-          "lineups": []
-        }
-      ]
-    },
-    {
-      "version": "nf-5a-return-2026-11-20",
-      "date": "2026-11-20",
-      "title_i18n": {
-        "ru": "NF-5A — постоянное возвращение",
-        "en": "NF-5A — permanent return"
-      },
-      "source_url": "https://warthunder.com/en/news/10341-shop-the-nf-5a-returns-for-the-anniversary-of-the-f-5a-21s-victory-in-the-ifa-competition-en",
-      "vehicle_changes": [
+          "lineups": [],
+          "source_date": "2026-11-24",
+          "source_url": "https://gist.github.com/gszabi99/e924287321b71ee0acf678cfa5346a9a"
+        },
         {
           "unit_id": "nf_5a_netherlands",
           "change_type": "status",
@@ -72,19 +85,10 @@
           "new": "Премиум",
           "affected_user": false,
           "owned": false,
-          "lineups": []
-        }
-      ]
-    },
-    {
-      "version": "server-br-2026-11-19",
-      "date": "2026-11-19",
-      "title_i18n": {
-        "ru": "Серверное обновление — Як-130",
-        "en": "Server update — Yak-130"
-      },
-      "source_url": "https://forum.warthunder.com/t/server-update-19-11-2026/366049",
-      "vehicle_changes": [
+          "lineups": [],
+          "source_date": "2026-11-20",
+          "source_url": "https://warthunder.com/en/news/10341-shop-the-nf-5a-returns-for-the-anniversary-of-the-f-5a-21s-victory-in-the-ifa-competition-en"
+        },
         {
           "unit_id": "yak_130_early",
           "change_type": "br",
@@ -129,19 +133,10 @@
           },
           "affected_user": false,
           "owned": false,
-          "lineups": []
-        }
-      ]
-    },
-    {
-      "version": "coastal-defender-2026-11-18",
-      "date": "2026-11-18",
-      "title_i18n": {
-        "ru": "Coastal Defender — PCE-842",
-        "en": "Coastal Defender — PCE-842"
-      },
-      "source_url": "https://warthunder.com/en/news/10335-event-get-pce-842-in-the-coastal-defender-event-en",
-      "vehicle_changes": [
+          "lineups": [],
+          "source_date": "2026-11-19",
+          "source_url": "https://forum.warthunder.com/t/server-update-19-11-2026/366049"
+        },
         {
           "unit_id": "us_pce_842_class",
           "change_type": "added",
@@ -149,7 +144,9 @@
           "new": "present",
           "affected_user": false,
           "owned": false,
-          "lineups": []
+          "lineups": [],
+          "source_date": "2026-11-18",
+          "source_url": "https://warthunder.com/en/news/10335-event-get-pce-842-in-the-coastal-defender-event-en"
         }
       ]
     },

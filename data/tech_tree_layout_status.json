@@ -263,11 +263,11 @@
     "ok": true,
     "safe_dom_geometry": true,
     "safe_table_layout": true,
-    "placedUnits": 99,
+    "placedUnits": 100,
     "groups": 15,
     "reason": "HTTP 200 via requests url=https://wiki.warthunder.ru/ground?v=t&t_c=china",
     "raw_html": "data/wiki_tree_raw\\China_ground_ground.html",
-    "updated_at": "2026-11-27T09:50:03+00:00"
+    "updated_at": "2026-12-10"
   },
   "China|heli": {
     "ok": true,

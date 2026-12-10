@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 MODES={'ab','rb','sb','ground_rb','ground_sb','naval_ab','naval_rb'}
 STATUS={
- 'us_pce_842_class':('Акционная','unavailable','Coastal Defender event reward, 2026-11-18'),
+ 'us_pce_842_class':('Акционная','available','Tradable Coastal Defender coupon'),
  'f2a-1_nvidia':('Акционная','unavailable','GeForce NOW promotion reward, 2026-11-26'),
  'us_m3a1_stuart_nvidia':('Акционная','unavailable','GeForce NOW promotion reward, 2026-11-26'),
  'nf_5a_netherlands':('Премиум','available','Permanent Golden Eagles sale since 2026-11-20'),
@@ -60,6 +60,8 @@ def apply_catalogue(data):
     if v.get('br',{}).get(mode)==4.0: v['br'][mode]=3.0
   if vid in STATUS:
    status,av,reason=STATUS[vid];v.update(status=status,availability=av,availability_reason=reason,treePlacement='right',treePlacementSource='reviewed-2026-11-27');v.pop('market_available',None)
+  if vid == 'us_pce_842_class':
+   v['market_available'] = True
   if vid in NAMES:
    n=NAMES[vid];v.update(name=n,nameRu=n,nameEn=n,search=' '.join(dict.fromkeys((v.get('search','')+' '+n).split())))
  write(path,vs)

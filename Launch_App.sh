@@ -23,7 +23,7 @@ if ! kill -0 "$SERVER_PID" 2>/dev/null; then
   exit 1
 fi
 
-URL="http://127.0.0.1:8765/index.html?v=3.92"
+URL="http://127.0.0.1:8765/index.html?v=3.93"
 if command -v xdg-open >/dev/null 2>&1; then
   xdg-open "$URL" >/dev/null 2>&1 || true
 elif command -v open >/dev/null 2>&1; then

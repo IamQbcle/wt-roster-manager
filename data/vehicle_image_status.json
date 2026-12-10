@@ -23233,6 +23233,13 @@
       "reason": "https://static.encyclopedia.warthunder.com/slots/us_pce_842_class.png",
       "logic_version": "v2.62-status-tree-unit-supplements",
       "updated_at": "2026-11-27T09:48:43+00:00"
+    },
+    "cn_t_34_85_tpo_50": {
+      "status": "ok",
+      "path": "assets/vehicles/slots/cn_t_34_85_tpo_50.png",
+      "reason": "already on disk",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-10T08:34:39+00:00"
     }
   }
 }

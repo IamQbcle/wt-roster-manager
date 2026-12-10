@@ -28360,6 +28360,15 @@
       "placement": "right",
       "source": "unit-override-right-v263",
       "status": "Акционная"
+    },
+    "cn_t_34_85_tpo_50": {
+      "placement": "right",
+      "rank": "III",
+      "nation": "China",
+      "visibleName": "Т-34-85 (ТПО-50)",
+      "source": "wiki-tree-marker",
+      "page": "ground",
+      "class": "ground"
     }
   },
   "guards": {

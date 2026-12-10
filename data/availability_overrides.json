@@ -1043,9 +1043,9 @@
       "source": "v3.90 curated audit"
     },
     "us_pce_842_class": {
-      "availability": "unavailable",
-      "en": "Coastal Defender event reward, 2026-11-18",
-      "ru": "Coastal Defender event reward, 2026-11-18"
+      "availability": "available",
+      "ru": "Через Биржу при наличии купонов",
+      "en": "Tradable Coastal Defender coupon"
     },
     "f2a-1_nvidia": {
       "availability": "unavailable",
@@ -1061,6 +1061,11 @@
       "availability": "available",
       "en": "Permanent Golden Eagles sale since 2026-11-20",
       "ru": "Permanent Golden Eagles sale since 2026-11-20"
+    },
+    "cn_t_34_85_tpo_50": {
+      "availability": "available",
+      "ru": "Награда события «Танк-дракон»",
+      "en": "Dragon Tank event reward"
     }
   }
 }

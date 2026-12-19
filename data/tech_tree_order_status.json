@@ -2,254 +2,254 @@
   "logic_version": "v2.62-status-tree-unit-supplements",
   "items": {
     "USA|air": {
-      "count": 194,
-      "reason": "HTTP 200 lines=3292 via requests url=https://wiki.warthunder.com/aviation?t_c=usa&v=t; matched ids=194",
-      "updated_at": "2026-11-27T09:49:30+00:00"
+      "count": 197,
+      "reason": "HTTP 200 lines=3314 via requests url=https://wiki.warthunder.com/aviation?t_c=usa&v=t; matched ids=197",
+      "updated_at": "2026-12-18T14:50:10+00:00"
     },
     "Germany|air": {
-      "count": 173,
-      "reason": "HTTP 200 lines=3292 via requests url=https://wiki.warthunder.com/aviation?t_c=germany&v=t; matched ids=173",
-      "updated_at": "2026-11-27T09:49:30+00:00"
+      "count": 175,
+      "reason": "HTTP 200 lines=3314 via requests url=https://wiki.warthunder.com/aviation?t_c=germany&v=t; matched ids=175",
+      "updated_at": "2026-12-18T14:50:11+00:00"
     },
     "USSR|air": {
-      "count": 165,
-      "reason": "HTTP 200 lines=3292 via requests url=https://wiki.warthunder.com/aviation?t_c=ussr&v=t; matched ids=165",
-      "updated_at": "2026-11-27T09:49:30+00:00"
+      "count": 167,
+      "reason": "HTTP 200 lines=3314 via requests url=https://wiki.warthunder.com/aviation?t_c=ussr&v=t; matched ids=167",
+      "updated_at": "2026-12-18T14:50:12+00:00"
     },
     "Britain|air": {
-      "count": 161,
-      "reason": "HTTP 200 lines=3292 via requests url=https://wiki.warthunder.com/aviation?t_c=britain&v=t; matched ids=161",
-      "updated_at": "2026-11-27T09:49:30+00:00"
+      "count": 164,
+      "reason": "HTTP 200 lines=3314 via requests url=https://wiki.warthunder.com/aviation?t_c=britain&v=t; matched ids=164",
+      "updated_at": "2026-12-18T14:50:13+00:00"
     },
     "Japan|air": {
-      "count": 134,
-      "reason": "HTTP 200 lines=3292 via requests url=https://wiki.warthunder.com/aviation?t_c=japan&v=t; matched ids=134",
-      "updated_at": "2026-11-27T09:49:31+00:00"
+      "count": 136,
+      "reason": "HTTP 200 lines=3314 via requests url=https://wiki.warthunder.com/aviation?t_c=japan&v=t; matched ids=136",
+      "updated_at": "2026-12-18T14:50:14+00:00"
     },
     "China|air": {
-      "count": 83,
-      "reason": "HTTP 200 lines=3292 via requests url=https://wiki.warthunder.com/aviation?t_c=china&v=t; matched ids=83",
-      "updated_at": "2026-11-27T09:49:31+00:00"
+      "count": 85,
+      "reason": "HTTP 200 lines=3314 via requests url=https://wiki.warthunder.com/aviation?t_c=china&v=t; matched ids=85",
+      "updated_at": "2026-12-18T14:50:15+00:00"
     },
     "Italy|air": {
-      "count": 101,
-      "reason": "HTTP 200 lines=3292 via requests url=https://wiki.warthunder.com/aviation?t_c=italy&v=t; matched ids=101",
-      "updated_at": "2026-11-27T09:49:31+00:00"
+      "count": 102,
+      "reason": "HTTP 200 lines=3314 via requests url=https://wiki.warthunder.com/aviation?t_c=italy&v=t; matched ids=102",
+      "updated_at": "2026-12-18T14:50:16+00:00"
     },
     "France|air": {
-      "count": 104,
-      "reason": "HTTP 200 lines=3292 via requests url=https://wiki.warthunder.com/aviation?t_c=france&v=t; matched ids=104",
-      "updated_at": "2026-11-27T09:49:31+00:00"
+      "count": 106,
+      "reason": "HTTP 200 lines=3314 via requests url=https://wiki.warthunder.com/aviation?t_c=france&v=t; matched ids=106",
+      "updated_at": "2026-12-18T14:50:18+00:00"
     },
     "Sweden|air": {
-      "count": 71,
-      "reason": "HTTP 200 lines=3292 via requests url=https://wiki.warthunder.com/aviation?t_c=sweden&v=t; matched ids=71",
-      "updated_at": "2026-11-27T09:49:32+00:00"
+      "count": 72,
+      "reason": "HTTP 200 lines=3314 via requests url=https://wiki.warthunder.com/aviation?t_c=sweden&v=t; matched ids=72",
+      "updated_at": "2026-12-18T14:50:19+00:00"
     },
     "Israel|air": {
-      "count": 44,
-      "reason": "HTTP 200 lines=3292 via requests url=https://wiki.warthunder.com/aviation?t_c=israel&v=t; matched ids=44",
-      "updated_at": "2026-11-27T09:49:32+00:00"
+      "count": 45,
+      "reason": "HTTP 200 lines=3314 via requests url=https://wiki.warthunder.com/aviation?t_c=israel&v=t; matched ids=45",
+      "updated_at": "2026-12-18T14:50:20+00:00"
     },
     "USA|ground": {
-      "count": 148,
-      "reason": "HTTP 200 lines=2808 via requests url=https://wiki.warthunder.com/ground?t_c=usa&v=t; matched ids=148",
-      "updated_at": "2026-11-27T09:49:32+00:00"
+      "count": 149,
+      "reason": "HTTP 200 lines=2816 via requests url=https://wiki.warthunder.com/ground?t_c=usa&v=t; matched ids=149",
+      "updated_at": "2026-12-18T14:50:21+00:00"
     },
     "Germany|ground": {
-      "count": 174,
-      "reason": "HTTP 200 lines=2808 via requests url=https://wiki.warthunder.com/ground?t_c=germany&v=t; matched ids=174",
-      "updated_at": "2026-11-27T09:49:32+00:00"
+      "count": 175,
+      "reason": "HTTP 200 lines=2816 via requests url=https://wiki.warthunder.com/ground?t_c=germany&v=t; matched ids=175",
+      "updated_at": "2026-12-18T14:50:22+00:00"
     },
     "USSR|ground": {
-      "count": 153,
-      "reason": "HTTP 200 lines=2808 via requests url=https://wiki.warthunder.com/ground?t_c=ussr&v=t; matched ids=153",
-      "updated_at": "2026-11-27T09:49:33+00:00"
+      "count": 154,
+      "reason": "HTTP 200 lines=2816 via requests url=https://wiki.warthunder.com/ground?t_c=ussr&v=t; matched ids=154",
+      "updated_at": "2026-12-18T14:50:23+00:00"
     },
     "Britain|ground": {
       "count": 142,
-      "reason": "HTTP 200 lines=2808 via requests url=https://wiki.warthunder.com/ground?t_c=britain&v=t; matched ids=142",
-      "updated_at": "2026-11-27T09:49:33+00:00"
+      "reason": "HTTP 200 lines=2816 via requests url=https://wiki.warthunder.com/ground?t_c=britain&v=t; matched ids=142",
+      "updated_at": "2026-12-18T14:50:24+00:00"
     },
     "Japan|ground": {
-      "count": 81,
-      "reason": "HTTP 200 lines=2808 via requests url=https://wiki.warthunder.com/ground?t_c=japan&v=t; matched ids=81",
-      "updated_at": "2026-11-27T09:49:33+00:00"
+      "count": 82,
+      "reason": "HTTP 200 lines=2816 via requests url=https://wiki.warthunder.com/ground?t_c=japan&v=t; matched ids=82",
+      "updated_at": "2026-12-18T14:50:24+00:00"
     },
     "China|ground": {
-      "count": 90,
-      "reason": "Wiki tree checked for Dragon Tank",
-      "updated_at": "2026-12-10"
+      "count": 91,
+      "reason": "HTTP 200 lines=2816 via requests url=https://wiki.warthunder.com/ground?t_c=china&v=t; matched ids=91",
+      "updated_at": "2026-12-18T14:50:25+00:00"
     },
     "Italy|ground": {
-      "count": 106,
-      "reason": "HTTP 200 lines=2808 via requests url=https://wiki.warthunder.com/ground?t_c=italy&v=t; matched ids=106",
-      "updated_at": "2026-11-27T09:49:33+00:00"
+      "count": 107,
+      "reason": "HTTP 200 lines=2816 via requests url=https://wiki.warthunder.com/ground?t_c=italy&v=t; matched ids=107",
+      "updated_at": "2026-12-18T14:50:25+00:00"
     },
     "France|ground": {
-      "count": 104,
-      "reason": "HTTP 200 lines=2808 via requests url=https://wiki.warthunder.com/ground?t_c=france&v=t; matched ids=104",
-      "updated_at": "2026-11-27T09:49:34+00:00"
+      "count": 105,
+      "reason": "HTTP 200 lines=2816 via requests url=https://wiki.warthunder.com/ground?t_c=france&v=t; matched ids=105",
+      "updated_at": "2026-12-18T14:50:26+00:00"
     },
     "Sweden|ground": {
       "count": 94,
-      "reason": "HTTP 200 lines=2808 via requests url=https://wiki.warthunder.com/ground?t_c=sweden&v=t; matched ids=94",
-      "updated_at": "2026-11-27T09:49:34+00:00"
+      "reason": "HTTP 200 lines=2816 via requests url=https://wiki.warthunder.com/ground?t_c=sweden&v=t; matched ids=94",
+      "updated_at": "2026-12-18T14:50:27+00:00"
     },
     "Israel|ground": {
       "count": 56,
-      "reason": "HTTP 200 lines=2808 via requests url=https://wiki.warthunder.com/ground?t_c=israel&v=t; matched ids=56",
-      "updated_at": "2026-11-27T09:49:34+00:00"
+      "reason": "HTTP 200 lines=2816 via requests url=https://wiki.warthunder.com/ground?t_c=israel&v=t; matched ids=56",
+      "updated_at": "2026-12-18T14:50:28+00:00"
     },
     "USA|heli": {
       "count": 19,
       "reason": "HTTP 200 lines=634 via requests url=https://wiki.warthunder.com/helicopters?t_c=usa&v=t; matched ids=19",
-      "updated_at": "2026-11-27T09:49:34+00:00"
+      "updated_at": "2026-12-18T14:50:29+00:00"
     },
     "Germany|heli": {
       "count": 11,
       "reason": "HTTP 200 lines=634 via requests url=https://wiki.warthunder.com/helicopters?t_c=germany&v=t; matched ids=11",
-      "updated_at": "2026-11-27T09:49:34+00:00"
+      "updated_at": "2026-12-18T14:50:29+00:00"
     },
     "USSR|heli": {
       "count": 15,
       "reason": "HTTP 200 lines=634 via requests url=https://wiki.warthunder.com/helicopters?t_c=ussr&v=t; matched ids=15",
-      "updated_at": "2026-11-27T09:49:35+00:00"
+      "updated_at": "2026-12-18T14:50:29+00:00"
     },
     "Britain|heli": {
       "count": 10,
       "reason": "HTTP 200 lines=634 via requests url=https://wiki.warthunder.com/helicopters?t_c=britain&v=t; matched ids=10",
-      "updated_at": "2026-11-27T09:49:35+00:00"
+      "updated_at": "2026-12-18T14:50:29+00:00"
     },
     "Japan|heli": {
       "count": 7,
       "reason": "HTTP 200 lines=634 via requests url=https://wiki.warthunder.com/helicopters?t_c=japan&v=t; matched ids=7",
-      "updated_at": "2026-11-27T09:49:35+00:00"
+      "updated_at": "2026-12-18T14:50:30+00:00"
     },
     "China|heli": {
       "count": 13,
       "reason": "HTTP 200 lines=634 via requests url=https://wiki.warthunder.com/helicopters?t_c=china&v=t; matched ids=13",
-      "updated_at": "2026-11-27T09:49:35+00:00"
+      "updated_at": "2026-12-18T14:50:30+00:00"
     },
     "Italy|heli": {
       "count": 10,
       "reason": "HTTP 200 lines=634 via requests url=https://wiki.warthunder.com/helicopters?t_c=italy&v=t; matched ids=10",
-      "updated_at": "2026-11-27T09:49:35+00:00"
+      "updated_at": "2026-12-18T14:50:31+00:00"
     },
     "France|heli": {
       "count": 11,
       "reason": "HTTP 200 lines=634 via requests url=https://wiki.warthunder.com/helicopters?t_c=france&v=t; matched ids=11",
-      "updated_at": "2026-11-27T09:49:36+00:00"
+      "updated_at": "2026-12-18T14:50:31+00:00"
     },
     "Sweden|heli": {
       "count": 6,
       "reason": "HTTP 200 lines=634 via requests url=https://wiki.warthunder.com/helicopters?t_c=sweden&v=t; matched ids=6",
-      "updated_at": "2026-11-27T09:49:36+00:00"
+      "updated_at": "2026-12-18T14:50:31+00:00"
     },
     "Israel|heli": {
       "count": 8,
       "reason": "HTTP 200 lines=634 via requests url=https://wiki.warthunder.com/helicopters?t_c=israel&v=t; matched ids=8",
-      "updated_at": "2026-11-27T09:49:36+00:00"
+      "updated_at": "2026-12-18T14:50:31+00:00"
     },
     "USA|bluewater": {
-      "count": 57,
-      "reason": "HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?t_c=usa&v=t; matched ids=57",
-      "updated_at": "2026-11-27T09:49:36+00:00"
+      "count": 62,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:32+00:00"
     },
     "Germany|bluewater": {
-      "count": 0,
-      "reason": "HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?t_c=germany&v=t; matched ids=0; all-page fallback: HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:37+00:00"
+      "count": 51,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:33+00:00"
     },
     "USSR|bluewater": {
-      "count": 0,
-      "reason": "HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?t_c=ussr&v=t; matched ids=0; all-page fallback: HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:37+00:00"
+      "count": 46,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:33+00:00"
     },
     "Britain|bluewater": {
-      "count": 1,
-      "reason": "HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?t_c=britain&v=t; matched ids=1",
-      "updated_at": "2026-11-27T09:49:37+00:00"
+      "count": 60,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:34+00:00"
     },
     "Japan|bluewater": {
-      "count": 0,
-      "reason": "HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?t_c=japan&v=t; matched ids=0; all-page fallback: HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:38+00:00"
+      "count": 56,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:34+00:00"
     },
     "China|bluewater": {
       "count": 0,
-      "reason": "HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?t_c=china&v=t; matched ids=0; all-page fallback: HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:38+00:00"
+      "reason": "HTTP 200 lines=1159 via requests url=https://wiki.warthunder.com/ships?t_c=china&v=t; matched ids=0; all-page fallback: HTTP 200 lines=1159 via requests url=https://wiki.warthunder.com/ships?v=t; matched ids=0",
+      "updated_at": "2026-12-18T14:50:35+00:00"
     },
     "Italy|bluewater": {
-      "count": 1,
-      "reason": "HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?t_c=italy&v=t; matched ids=1",
-      "updated_at": "2026-11-27T09:49:38+00:00"
+      "count": 38,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:35+00:00"
     },
     "France|bluewater": {
-      "count": 1,
-      "reason": "HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?t_c=france&v=t; matched ids=1",
-      "updated_at": "2026-11-27T09:49:38+00:00"
+      "count": 38,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:36+00:00"
     },
     "Sweden|bluewater": {
       "count": 0,
-      "reason": "HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?t_c=sweden&v=t; matched ids=0; all-page fallback: HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:39+00:00"
+      "reason": "HTTP 200 lines=1159 via requests url=https://wiki.warthunder.com/ships?t_c=sweden&v=t; matched ids=0; all-page fallback: HTTP 200 lines=1159 via requests url=https://wiki.warthunder.com/ships?v=t; matched ids=0",
+      "updated_at": "2026-12-18T14:50:36+00:00"
     },
     "Israel|bluewater": {
       "count": 0,
-      "reason": "HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?t_c=israel&v=t; matched ids=0; all-page fallback: HTTP 200 lines=1131 via requests url=https://wiki.warthunder.com/ships?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:39+00:00"
+      "reason": "HTTP 200 lines=1159 via requests url=https://wiki.warthunder.com/ships?t_c=israel&v=t; matched ids=0; all-page fallback: HTTP 200 lines=1159 via requests url=https://wiki.warthunder.com/ships?v=t; matched ids=0",
+      "updated_at": "2026-12-18T14:50:37+00:00"
     },
     "USA|coastal": {
-      "count": 36,
-      "reason": "HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?t_c=usa&v=t; matched ids=36",
-      "updated_at": "2026-11-27T09:49:39+00:00"
+      "count": 37,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:38+00:00"
     },
     "Germany|coastal": {
-      "count": 0,
-      "reason": "HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?t_c=germany&v=t; matched ids=0; all-page fallback: HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:40+00:00"
+      "count": 40,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:38+00:00"
     },
     "USSR|coastal": {
-      "count": 0,
-      "reason": "HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?t_c=ussr&v=t; matched ids=0; all-page fallback: HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:40+00:00"
+      "count": 48,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:39+00:00"
     },
     "Britain|coastal": {
-      "count": 0,
-      "reason": "HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?t_c=britain&v=t; matched ids=0; all-page fallback: HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:40+00:00"
+      "count": 39,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:39+00:00"
     },
     "Japan|coastal": {
-      "count": 0,
-      "reason": "HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?t_c=japan&v=t; matched ids=0; all-page fallback: HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:41+00:00"
+      "count": 33,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:40+00:00"
     },
     "China|coastal": {
       "count": 0,
-      "reason": "HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?t_c=china&v=t; matched ids=0; all-page fallback: HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:41+00:00"
+      "reason": "HTTP 200 lines=929 via requests url=https://wiki.warthunder.com/boats?t_c=china&v=t; matched ids=0; all-page fallback: HTTP 200 lines=929 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
+      "updated_at": "2026-12-18T14:50:41+00:00"
     },
     "Italy|coastal": {
-      "count": 0,
-      "reason": "HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?t_c=italy&v=t; matched ids=0; all-page fallback: HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:41+00:00"
+      "count": 27,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:41+00:00"
     },
     "France|coastal": {
-      "count": 0,
-      "reason": "HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?t_c=france&v=t; matched ids=0; all-page fallback: HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:42+00:00"
+      "count": 28,
+      "reason": "Order from validated Wiki table and reviewed event slots",
+      "updated_at": "2026-12-18T14:50:42+00:00"
     },
     "Sweden|coastal": {
       "count": 0,
-      "reason": "HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?t_c=sweden&v=t; matched ids=0; all-page fallback: HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:42+00:00"
+      "reason": "HTTP 200 lines=929 via requests url=https://wiki.warthunder.com/boats?t_c=sweden&v=t; matched ids=0; all-page fallback: HTTP 200 lines=929 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
+      "updated_at": "2026-12-18T14:50:43+00:00"
     },
     "Israel|coastal": {
       "count": 0,
-      "reason": "HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?t_c=israel&v=t; matched ids=0; all-page fallback: HTTP 200 lines=924 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
-      "updated_at": "2026-11-27T09:49:43+00:00"
+      "reason": "HTTP 200 lines=929 via requests url=https://wiki.warthunder.com/boats?t_c=israel&v=t; matched ids=0; all-page fallback: HTTP 200 lines=929 via requests url=https://wiki.warthunder.com/boats?v=t; matched ids=0",
+      "updated_at": "2026-12-18T14:50:43+00:00"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema": "wt-roster-br-variants-v1",
-  "updated": "2026-11-28",
+  "updated": "2026-12-18",
   "items": {
     "ah_60_iaf": {
       "date": "2026-11-11",
@@ -2412,6 +2412,259 @@
       ],
       "reviewed_on": "2026-11-28",
       "reference_version": "2.61.0.17"
+    },
+    "mig_29_9_12_germany": {
+      "date": "2026-12-16",
+      "source": "https://warthunder.com/en/game/changelog/current/1930",
+      "wiki": "https://wiki.warthunder.com/unit/mig_29_9_12_germany",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 12.3,
+            "rb": 12.3,
+            "sb": 12.0,
+            "ground_rb": 11.3,
+            "ground_sb": 11.3,
+            "naval_ab": 12.3,
+            "naval_rb": 12.3
+          }
+        },
+        {
+          "id": "r-27er",
+          "label_ru": "Р-27ЭР",
+          "label_en": "R-27ER",
+          "br": {
+            "ab": 12.7,
+            "rb": 12.7,
+            "sb": 12.3,
+            "ground_rb": 11.7,
+            "ground_sb": 11.7,
+            "naval_ab": 12.7,
+            "naval_rb": 12.7
+          },
+          "derived_modes": [
+            "naval_ab",
+            "naval_rb"
+          ]
+        }
+      ],
+      "basis": "Spectre 35 custom Battle Ratings. Naval increments inferred from air BR steps.",
+      "previous_br": {
+        "ab": 12.7,
+        "rb": 12.7,
+        "sb": 12.3,
+        "ground_rb": 11.7,
+        "ground_sb": 12.3
+      }
+    },
+    "mig_29_9_12b_hungary": {
+      "date": "2026-12-16",
+      "source": "https://warthunder.com/en/game/changelog/current/1930",
+      "wiki": "https://wiki.warthunder.com/unit/mig_29_9_12b_hungary",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 12.3,
+            "rb": 12.3,
+            "sb": 12.0,
+            "ground_rb": 11.3,
+            "ground_sb": 11.3,
+            "naval_ab": 12.3,
+            "naval_rb": 12.3
+          }
+        },
+        {
+          "id": "r-27er",
+          "label_ru": "Р-27ЭР",
+          "label_en": "R-27ER",
+          "br": {
+            "ab": 12.7,
+            "rb": 12.7,
+            "sb": 12.3,
+            "ground_rb": 11.7,
+            "ground_sb": 11.7,
+            "naval_ab": 12.7,
+            "naval_rb": 12.7
+          },
+          "derived_modes": [
+            "naval_ab",
+            "naval_rb"
+          ]
+        }
+      ],
+      "basis": "Spectre 35 custom Battle Ratings. Naval increments inferred from air BR steps.",
+      "previous_br": {
+        "ab": 12.7,
+        "rb": 12.7,
+        "sb": 12.3,
+        "ground_rb": 11.7,
+        "ground_sb": 12.3
+      }
+    },
+    "mig_29_9_12_sniper": {
+      "date": "2026-12-16",
+      "source": "https://warthunder.com/en/game/changelog/current/1930",
+      "wiki": "https://wiki.warthunder.com/unit/mig_29_9_12_sniper",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 12.3,
+            "rb": 12.3,
+            "sb": 12.0,
+            "ground_rb": 11.3,
+            "ground_sb": 11.3,
+            "naval_ab": 12.3,
+            "naval_rb": 12.3
+          }
+        },
+        {
+          "id": "r-27er",
+          "label_ru": "Р-27ЭР",
+          "label_en": "R-27ER",
+          "br": {
+            "ab": 12.7,
+            "rb": 12.7,
+            "sb": 12.3,
+            "ground_rb": 11.7,
+            "ground_sb": 11.7,
+            "naval_ab": 12.7,
+            "naval_rb": 12.7
+          },
+          "derived_modes": [
+            "naval_ab",
+            "naval_rb"
+          ]
+        },
+        {
+          "id": "r-73",
+          "label_ru": "Р-73",
+          "label_en": "R-73",
+          "br": {
+            "ab": 13.0,
+            "rb": 13.0,
+            "sb": 12.7,
+            "ground_rb": 12.0,
+            "ground_sb": 12.0,
+            "naval_ab": 13.0,
+            "naval_rb": 13.0
+          },
+          "derived_modes": [
+            "naval_ab",
+            "naval_rb"
+          ]
+        }
+      ],
+      "basis": "Spectre 35 custom Battle Ratings. Naval increments inferred from air BR steps.",
+      "previous_br": {
+        "ab": 12.7,
+        "rb": 12.7,
+        "sb": 12.3,
+        "ground_rb": 11.7,
+        "ground_sb": 12.3
+      }
+    },
+    "mig_23mld": {
+      "date": "2026-12-16",
+      "source": "https://warthunder.com/en/game/changelog/current/1930",
+      "wiki": "https://wiki.warthunder.com/unit/mig_23mld",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 11.7,
+            "rb": 11.7,
+            "sb": 11.3,
+            "ground_rb": 10.7,
+            "ground_sb": 10.7,
+            "naval_ab": 11.7,
+            "naval_rb": 11.7
+          }
+        },
+        {
+          "id": "r-73",
+          "label_ru": "Р-73",
+          "label_en": "R-73",
+          "br": {
+            "ab": 12.0,
+            "rb": 12.0,
+            "sb": 11.7,
+            "ground_rb": 11.0,
+            "ground_sb": 11.0,
+            "naval_ab": 12.0,
+            "naval_rb": 12.0
+          },
+          "derived_modes": [
+            "naval_ab",
+            "naval_rb"
+          ]
+        }
+      ],
+      "basis": "Spectre 35 custom Battle Ratings. Naval increments inferred from air BR steps.",
+      "previous_br": {
+        "ab": 11.7,
+        "rb": 11.7,
+        "sb": 11.3,
+        "ground_rb": 10.7,
+        "ground_sb": 11.3
+      }
+    },
+    "mig_29_9_12": {
+      "date": "2026-12-16",
+      "source": "https://warthunder.com/en/game/changelog/current/1930",
+      "wiki": "https://wiki.warthunder.com/unit/mig_29_9_12",
+      "options": [
+        {
+          "id": "base",
+          "label_ru": "Базовый",
+          "label_en": "Base",
+          "br": {
+            "ab": 12.3,
+            "rb": 12.3,
+            "sb": 12.0,
+            "ground_rb": 11.3,
+            "ground_sb": 11.3,
+            "naval_ab": 12.3,
+            "naval_rb": 12.3
+          }
+        },
+        {
+          "id": "r-27er",
+          "label_ru": "Р-27ЭР",
+          "label_en": "R-27ER",
+          "br": {
+            "ab": 12.7,
+            "rb": 12.7,
+            "sb": 12.3,
+            "ground_rb": 11.7,
+            "ground_sb": 11.7,
+            "naval_ab": 12.7,
+            "naval_rb": 12.7
+          },
+          "derived_modes": [
+            "naval_ab",
+            "naval_rb"
+          ]
+        }
+      ],
+      "basis": "Spectre 35 custom Battle Ratings. Naval increments inferred from air BR steps.",
+      "previous_br": {
+        "ab": 12.7,
+        "rb": 12.7,
+        "sb": 12.3,
+        "ground_rb": 11.7,
+        "ground_sb": 12.3
+      }
     }
   }
 }

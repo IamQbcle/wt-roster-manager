@@ -1,19 +1,19 @@
 {
   "schema": "wt-roster-game-patch-status-v2",
-  "manager_data_patch": "v3.93 / 2026-12-10",
-  "latest_known_patch": "2.61.0.67",
-  "latest_public_signal": "Update 2.61.0.67, 9 December 2026",
-  "checked_at": "2026-12-10",
+  "manager_data_patch": "v3.94 / 2026-12-18",
+  "latest_known_patch": "2.63.0.21",
+  "latest_public_signal": "Update 2.63.0.21, 18 December 2026",
+  "checked_at": "2026-12-18",
   "needs_review": false,
   "notes": {
-    "ru": "Сверены публичные изменения Eagle’s Shadow по 10 декабря.",
-    "en": "Public Eagle’s Shadow changes reviewed through 10 December."
+    "ru": "Сверены «Спектр 35» и изменения по 18 декабря.",
+    "en": "Spectre 35 and updates through 18 December reviewed."
   },
-  "data_verified_game_version": "2.61.0.67",
+  "data_verified_game_version": "2.63.0.21",
   "version_check_mode": "official_changelog_news_wiki_api_manual_review",
   "deferred": {
     "current_event_tracking": [
-      "F-16XL — Space Program event reward; currently treated as event / owner-only in the stable database."
+      "Winter event ends 2027-01-07. Review coupons for HIMAG, HMS King George V and Su-22M4 (Iran) on 2027-01-12."
     ],
     "temporary_sales_not_persistent": [
       "YP-38",
@@ -26,13 +26,13 @@
       "Wetmore’s P-51D-10"
     ]
   },
-  "major_update_id": "eagles-shadow-2026-11-11",
-  "major_update_title": "Eagle's Shadow",
-  "major_update_date": "2026-11-11",
+  "major_update_id": "spectre-35-2026-12-16",
+  "major_update_title": "Spectre 35",
+  "major_update_date": "2026-12-16",
   "latest_major_update": {
-    "id": "major-eagle-s-shadow-2026-11-11",
-    "title": "Eagle's Shadow",
-    "date": "2026-11-11",
-    "source_url": "https://warthunder.com/en/game/changelog/current/1915"
+    "id": "major-spectre-35-2026-12-16",
+    "title": "Spectre 35",
+    "date": "2026-12-16",
+    "source_url": "https://warthunder.com/en/game/changelog/current/1930"
   }
 }

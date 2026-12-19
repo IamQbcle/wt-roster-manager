@@ -88,7 +88,7 @@ if (window.location.protocol === 'file:') {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="shortcut icon" href="assets/favicon.ico">
-<title>War Thunder Roster Manager v3.93</title>
+<title>War Thunder Roster Manager v3.94</title>
 <style>
 :root{--bg:#0b0f16;--panel:#121a26;--panel2:#172132;--panel3:#0f1622;--line:#2b3546;--ink:#ecf3ff;--muted:#94a3b8;--accent:#d8a22d;--good:#36b97d;--bad:#d45b65;--warn:#e4b33b;--chip:#233149;--blue:#6da8ff}*{box-sizing:border-box}body{margin:0;background:#0b0f16;color:var(--ink);font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;font-size:15px}button,input,select,textarea{font:inherit}button{border:0;border-radius:10px;min-height:32px;padding:7px 12px;font-weight:900;cursor:pointer;background:var(--accent);color:#191104}button.secondary{background:#26344c;color:var(--ink)}button.ghost{background:#0e141e;color:var(--muted);border:1px solid var(--line)}button.danger{background:#76323d;color:#fff}button.buy{background:#2d7a57;color:#eafff3}button.unset{background:#b98b22;color:#15100a}input,select,textarea{background:#0d131d;border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:8px 10px;min-height:36px;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--accent)}label{font-size:12px;color:var(--muted)}header{position:sticky;top:0;z-index:100;background:rgba(8,12,18,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}.top{display:flex;gap:12px;align-items:center;padding:10px 16px}.logo{width:38px;height:38px;border-radius:10px;border:1px solid #536881;display:grid;place-items:center;font-weight:1000;font-size:18px;background:#162131}.brand h1{font-size:20px;margin:0}.brand .ver{font-size:13px;color:var(--muted);margin-left:4px}.tabs{display:flex;gap:8px;padding:0 16px 10px}.tab{background:#1a2638;color:#e8f0fb;border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-weight:900}.tab.active{border-color:var(--accent);box-shadow:inset 0 0 0 1px rgba(216,162,45,.25)}main{padding:14px;max-width:1900px;margin:0 auto}.view{display:none}.view.active{display:block}.card{background:rgba(17,25,37,.9);border:1px solid var(--line);border-radius:16px;padding:14px}.grid2{display:grid;grid-template-columns:440px minmax(0,1fr);gap:14px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:end}.field{display:flex;flex-direction:column;gap:4px}.filter-grid{display:grid;grid-template-columns:210px 150px 170px 150px 140px 140px 130px 130px 130px;gap:7px;align-items:end}.type-line{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:7px}.check-mini{display:flex;gap:5px;align-items:center;border:1px solid var(--line);background:#182337;border-radius:8px;min-height:26px;padding:2px 8px;color:var(--muted);font-size:12px;white-space:nowrap}.check-mini input{min-height:auto}.found{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--accent);border-radius:999px;padding:5px 14px;font-weight:1000;font-size:17px;background:#233047;min-width:136px}.reset-inline{background:#24334d;color:#fff;min-height:30px;padding:5px 12px}.notice{border:1px dashed var(--line);border-radius:14px;background:rgba(255,255,255,.025);padding:12px;color:var(--muted);line-height:1.4}.roster-sticky{position:sticky;top:54px;z-index:50;background:#0d141f;border:1px solid var(--line);border-radius:14px;padding:8px;margin-bottom:8px}.roster-actions{display:flex;gap:8px;margin:8px 0 0}.view-toggle{background:#1b2940;color:#e8f0fb;border:1px solid #3a4b67;border-radius:10px;min-height:34px;padding:7px 16px;font-weight:1000}.view-toggle.active{background:#d8a22d;color:#191104;border-color:#d8a22d}.table-wrap{border:1px solid var(--line);border-radius:14px;overflow:auto;background:#0e151f}.veh-table{width:100%;border-collapse:separate;border-spacing:0}.veh-table th,.veh-table td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle;text-align:left}.veh-table th{position:sticky;top:0;background:#141d2b;color:#cbd6e6;font-size:12px;z-index:4}.veh-cell{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center}.thumb{width:96px;height:58px;border-radius:9px;background:#08101a;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}.thumb img{max-width:100%;max-height:100%;object-fit:contain}.thumb.small{width:82px;height:52px}.id{font-size:11px;color:var(--muted);font-family:Consolas,monospace;margin-top:3px}.pill{display:inline-flex;align-items:center;border-radius:999px;background:var(--chip);border:1px solid var(--line);padding:3px 8px;font-size:12px}.pill.good{background:rgba(54,185,125,.15);border-color:rgba(54,185,125,.55)}.pill.warn{background:rgba(228,179,59,.14);border-color:rgba(228,179,59,.55)}.role-img{display:inline-block;width:18px;height:18px;vertical-align:-4px;margin-right:7px}.role-img img{max-width:18px;max-height:18px;display:block}.role-shape{display:inline-block;width:15px;height:15px;margin-right:7px;vertical-align:-3px;background:#91a0b5;border-radius:50%}.role-shape.fighter{background:#ec9449;transform:rotate(45deg);border-radius:3px}.role-shape.bomber{width:0;height:0;background:transparent;border-left:8px solid transparent;border-right:8px solid transparent;border-top:16px solid #89a3ff}.role-shape.attacker{background:#a9dea1;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);border-radius:0}.role-shape.spaa{background:#c596ff;clip-path:polygon(20% 100%,45% 0,55% 0,80% 100%,65% 100%,50% 35%,35% 100%)}.tree-wrap{display:flex;flex-direction:column;gap:14px}.rank-block{border:1px solid var(--line);border-radius:16px;padding:12px;background:#111925}.rank-block h3{margin:0 0 12px}.tree-columns{display:grid;grid-template-columns:minmax(0,5fr) minmax(320px,2fr);gap:18px}.tree-title{font-weight:900;color:#c8d4e5;margin:0 0 8px}.tree-grid-left{display:grid;grid-template-columns:repeat(5,minmax(190px,1fr));gap:10px}.tree-grid-right{display:grid;grid-template-columns:repeat(2,minmax(190px,1fr));gap:10px}.tree-card{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:13px;background:#122034;min-height:96px;padding:8px;overflow:hidden}.tree-card.special{background:rgba(92,78,29,.6);border-color:#795e1d}.tree-card.owned{border-color:#28a96d;box-shadow:inset 0 0 0 1px rgba(40,169,109,.45)}.tree-name{font-weight:1000;white-space:normal;line-height:1.16;overflow-wrap:anywhere}.tree-meta{color:#bdd0e8;font-size:13px;line-height:1.35;margin-top:2px}.tree-buttons{display:flex;gap:6px;flex-wrap:nowrap}.lineup-layout{display:grid;grid-template-columns:420px minmax(0,1fr);gap:14px}.lineup-filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}.lineup-list{display:flex;flex-direction:column;gap:9px;max-height:68vh;overflow:auto}.lineup-item{border:1px solid var(--line);background:#172133;border-radius:12px;padding:10px;cursor:pointer}.lineup-item.active{border-color:var(--accent);box-shadow:inset 0 0 0 1px rgba(216,162,45,.22)}.meta{color:var(--muted);font-size:12px}.editor-head{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:8px}.editor-filters{display:grid;grid-template-columns:170px 170px 120px 120px 110px 110px;gap:8px;margin-bottom:10px}.slots{display:grid;grid-template-columns:repeat(2,minmax(520px,1fr));gap:10px}.slot{border:1px solid var(--line);background:#101823;border-radius:14px;padding:8px}.slot-top{display:grid;grid-template-columns:180px minmax(180px,1fr) 160px 145px;gap:8px;align-items:center;margin-bottom:7px}.slot-title{font-weight:1000;display:flex;gap:8px;align-items:center}.drag-handle{width:22px;height:22px;display:inline-grid;place-items:center;cursor:grab;flex:0 0 auto}.slot.dragging,.slot.drop-target{border-color:var(--accent);box-shadow:0 0 0 2px rgba(216,162,45,.25)}.slot-result{min-height:80px;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:8px;background:rgba(255,255,255,.025)}.slot-result.good{border-color:rgba(54,185,125,.7);background:rgba(54,185,125,.08)}.slot-result.missing{border-color:rgba(228,179,59,.65);background:rgba(228,179,59,.08)}.slot-card{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:10px;align-items:center}.slot-name{font-weight:1000;font-size:18px;line-height:1.1}.slot-meta{font-size:14px;color:#c3d1e4;margin-top:2px}.chipline{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}.suggest-wrap{position:relative}.suggest{display:none;position:absolute;z-index:80;top:39px;left:0;right:0;max-height:250px;overflow:auto;background:#0b111a;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 45px rgba(0,0,0,.45)}.suggest.open{display:block}.suggest div{padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.06);cursor:pointer}.suggest div:hover{background:#182335}.modal{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.65);padding:18px}.modal.open{display:flex}.modal-box{width:min(980px,96vw);max-height:92vh;overflow:auto;background:#121a26;border:1px solid var(--line);border-radius:18px;padding:18px}.modal-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.check-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.big-check{display:flex;align-items:center;gap:10px;background:#172133;border:1px solid var(--line);border-radius:12px;padding:10px}.magic-warning{border:1px solid var(--bad);background:rgba(212,91,101,.16);border-radius:13px;padding:12px;margin:12px 0;font-weight:900;color:#ffe7e7}.magic-warning .nums{font-weight:700;margin-top:6px}.footer-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.settings-grid{display:grid;grid-template-columns:repeat(2,minmax(280px,1fr));gap:12px}.hidden{display:none!important}@media(max-width:1200px){.filter-grid{grid-template-columns:repeat(4,1fr)}.slots{grid-template-columns:1fr}.tree-grid-left{grid-template-columns:repeat(3,1fr)}.tree-columns{grid-template-columns:1fr}.lineup-layout{grid-template-columns:1fr}.editor-filters{grid-template-columns:repeat(3,1fr)}}
 
@@ -621,7 +621,7 @@ main{padding:0 10px 10px!important;max-width:1920px!important}
 </style>
 <style>.br-variant-options{display:flex;flex-wrap:wrap;gap:4px 10px;margin:6px 0;align-items:center}.br-variant-option{display:inline-flex;align-items:center;gap:3px;font-size:12px;cursor:pointer}.br-variant-option input{width:auto;margin:0;accent-color:#dda72c}.br-variant-option small{font-size:10px;color:var(--muted,#9ba9bd)}.br-variant-warning{color:#e9ba62;font-size:11px;width:100%}.slot-card .br-variant-options{min-width:0}</style></head>
 <body>
-<header><div class="top one-line"><nav class="tabs"><button class="tab" data-view="dashboard">Обзор</button><button class="tab" data-view="lineups">Наборы</button><button class="tab active" data-view="roster">Ростер</button><button class="tab" data-view="changes">Изменения</button><button class="tab" data-view="squad">Отряд</button><span id="topLangMount" class="top-lang-mount"></span></nav><div class="brand"><h1><span class="logo mini">WT</span> War Thunder Roster Manager <span class="ver">v3.93</span></h1></div></div></header>
+<header><div class="top one-line"><nav class="tabs"><button class="tab" data-view="dashboard">Обзор</button><button class="tab" data-view="lineups">Наборы</button><button class="tab active" data-view="roster">Ростер</button><button class="tab" data-view="changes">Изменения</button><button class="tab" data-view="squad">Отряд</button><span id="topLangMount" class="top-lang-mount"></span></nav><div class="brand"><h1><span class="logo mini">WT</span> War Thunder Roster Manager <span class="ver">v3.94</span></h1></div></div></header>
 <main>
 <section id="dashboard" class="view"><div class="card"><h2>Обзор</h2><div id="overviewStats" class="stats"></div></div></section>
 <section id="lineups" class="view"><div class="lineup-layout"><aside class="card"><div id="lineupFilters" class="lineup-filters"></div><div class="toolbar lineup-toolbar"><button id="newLineup">Новый</button><button id="copyLineup" class="secondary">Копия</button><button id="deleteLineup" class="danger">Удалить</button><button id="autopickBtn" style="width:100%;background:#7a47df;color:#fff">Автоподбор</button><button id="rouletteBtn" class="secondary" style="width:100%;background:#38506f;color:#fff">🎲🎲 Рулетка</button><button id="sortLineups" class="secondary" style="width:100%">Автосортировка</button></div><div id="lineupList" class="lineup-list"></div></aside><section class="card lineup-editor-card"><h2>Редактор набора</h2><div class="editor-head"><div class="field"><label>Название</label><input id="pName" placeholder="Название набора"></div><div class="field"><label>Комментарий</label><input id="pComment" placeholder="Комментарий к набору"></div></div><div class="editor-filters"><div class="field"><label>Нация</label><select id="pNation"></select></div><div class="field"><label>Режим</label><select id="pMode"></select></div><div class="field"><label>BR от</label><select id="pBrMin"></select></div><div class="field"><label>BR до</label><select id="pBrMax"></select></div><div class="field"><label>Ранг от</label><select id="pRankMin"></select></div><div class="field"><label>Ранг до</label><select id="pRankMax"></select></div></div><div id="slots" class="slots"></div></section></div></section>
@@ -633,11 +633,11 @@ main{padding:0 10px 10px!important;max-width:1920px!important}
 <div id="modal" class="modal"><div id="modalBox" class="modal-box"></div></div>
 <script>
 'use strict';
-const VERSION='3.93';
+const VERSION='3.94';
 const LS_KEY='wt_roster_manager_state_v62';
 const OLD_KEYS=['wt_roster_manager_state_v61','wt_roster_manager_state_v60','wt_roster_manager_state_v58','wt_roster_manager_state_v57','wt_roster_manager_state_v55','wt_roster_manager_state_v54','wt_rm_v2_16_state','wt_roster_manager_state','wt_rm_state','wt_roster_manager_state_v2'];
 const RANKS=['I','II','III','IV','V','VI','VII','VIII','IX'];
-const BR_VALUES=[1.0,1.3,1.7,2.0,2.3,2.7,3.0,3.3,3.7,4.0,4.3,4.7,5.0,5.3,5.7,6.0,6.3,6.7,7.0,7.3,7.7,8.0,8.3,8.7,9.0,9.3,9.7,10.0,10.3,10.7,11.0,11.3,11.7,12.0,12.3,12.7,13.0,13.3,13.7,14.0,14.3,14.7];
+const BR_VALUES=[1.0,1.3,1.7,2.0,2.3,2.7,3.0,3.3,3.7,4.0,4.3,4.7,5.0,5.3,5.7,6.0,6.3,6.7,7.0,7.3,7.7,8.0,8.3,8.7,9.0,9.3,9.7,10.0,10.3,10.7,11.0,11.3,11.7,12.0,12.3,12.7,13.0,13.3,13.7,14.0,14.3,14.7,15.0,15.3];
 const CLASS_LABEL={air:'Авиация',ground:'Наземка',heli:'Вертолёты',coastal:'Малый флот',bluewater:'Большой флот'};
 const CLASS_KEYS=['air','ground','heli','coastal','bluewater'];
 const STATUS_ORDER=['Обычная','Премиум','Пакетная','Акционная','Полковая','Маркет','Спец.'];
@@ -685,15 +685,19 @@ Object.assign(I18N.en,{sortLineups:'Auto-sort',resetLineupFilter:'Reset filter',
 const CLASS_LABEL_EN={air:'Aviation',ground:'Ground',heli:'Helicopters',coastal:'Coastal fleet',bluewater:'Bluewater fleet'};
 const STATUS_LABEL_EN={'Обычная':'Regular','Премиум':'Premium','Пакетная':'Pack','Акционная':'Event','Полковая':'Squadron','Маркет':'Market','Спец.':'Special'};
 const STATUS_LABEL_RU={'Обычная':'Обычная','Премиум':'Премиум','Пакетная':'Пакетная','Акционная':'Акционная','Полковая':'Полковая','Маркет':'Маркет','Спец.':'Спец.'};
-const ROLE_RU_TO_EN={'Истреб.':'Fighter','Бомбер':'Bomber','Бомбардировщик':'Bomber','Штурмовик':'Attacker','Ударный':'Strike aircraft','ЛТ':'Light tank','СТ':'Medium tank','ТТ':'Heavy tank','ПТ-САУ':'Tank destroyer','ЗСУ':'SPAA','Катер':'Boat','Эсминец':'Destroyer','Крейсер':'Cruiser','ЛК':'Battleship','Фрегат':'Frigate','Вертолёт':'Helicopter','Ударный верт.':'Attack helicopter'};
-function roleLabel(v){return lang()==='en'?(v.roleEn||ROLE_RU_TO_EN[v.role]||v.role||''):(v.role||'')}
+const ROLE_RU_TO_EN={'Истреб.':'Fighter','Бомбер':'Bomber','Бомбардировщик':'Bomber','Штурмовик':'Attacker','Ударный':'Strike aircraft','ЛТ':'Light tank','СТ':'Medium tank','ТТ':'Heavy tank','ПТ-САУ':'Tank destroyer','ЗСУ':'SPAA','Катер':'Boat','Подлодка':'Submarine','Эсминец':'Destroyer','Крейсер':'Cruiser','ЛК':'Battleship','Фрегат':'Frigate','Вертолёт':'Helicopter','Ударный верт.':'Attack helicopter'};
+function roleLabel(v){
+  const label=lang()==='en'?(v.roleEn||ROLE_RU_TO_EN[v.role]||v.role||''):(v.role||'');
+  if(v.boatRoles?.includes('submarine_chaser'))return label+' · '+rolePrefOptionLabel('coastal','submarine_chaser');
+  return label;
+}
 function statusDisplay(s){return lang()==='en'?(STATUS_LABEL_EN[s]||s):(STATUS_LABEL_RU[s]||s)}
 const ROLE_PREFS={
   air:[['fighter','Истребитель'],['attacker','Штурмовик'],['bomber','Бомбардировщик']],
   ground:[['light','Лёгкий танк'],['medium','Средний танк'],['heavy','Тяжёлый танк'],['td','ПТ-САУ'],['spaa','ЗСУ']],
   heli:[['heli','Вертолёт']],
-  coastal:[['boat','Катер'],['gunboat','Канонерка / тяжёлый катер'],['frigate','Фрегат']],
-  bluewater:[['destroyer','Эсминец'],['cruiser','Крейсер'],['battleship','Линкор']]
+  coastal:[['boat','Катер'],['heavy_boat','Тяжёлый катер'],['submarine_chaser','Морской охотник'],['gunboat','Канонерка'],['frigate','Фрегат']],
+  bluewater:[['destroyer','Эсминец'],['cruiser','Крейсер'],['battleship','Линкор'],['submarine','Подлодка']]
 };
 const MODE_INFO={
   air_ab:{label:'Air AB',br:'ab',classes:['air'],primary:['air']},
@@ -823,7 +827,7 @@ const STATUS_RIGHT_OVERRIDES={
   'p-63c-5_ussr':'Акционная',
   'yak-3t':'Акционная',
   'sw_patria_bmp_3':'Акционная',
-  'jh_7a_prototype':'Пакетная',
+  'jh_7a_prototype':'Премиум',
   'germ_s_700_s_706':'Акционная',
   'germ_panzerjager_panther_g2':'Акционная',
   'fw_190a_8_mistel':'Акционная',
@@ -901,6 +905,7 @@ function rawStatusOf(v){
 function effectiveStatus(v){const rs=rawStatusOf(v); return rs||statusOf(v)}
 function applyRawStatusAndPlacement(v){
   const id=idOf(v);
+  if(v.treePlacementSource==='reviewed-2.63')return v;
   const rs=rawStatusOf(v);
   if(rs){ v.status=rs; }
   const tp=wikiPlacementItems[id]||null;
@@ -1000,11 +1005,13 @@ function roleKey(v){
     if(/fighter|истреб/.test(r))return 'fighter';
   }
   if(c==='bluewater'){
+    if(r==='submarine'||r==='подлодка')return 'submarine';
     if(/battleship|линкор|(^|\s)лк(\s|$)/.test(r))return 'battleship';
     if(/cruiser|крейсер/.test(r))return 'cruiser';
     if(/destroyer|эсмин/.test(r))return 'destroyer';
   }
   if(c==='coastal'){
+    if(r==='heavy boat'||r==='тяжёлый катер')return 'heavy_boat';
     if(/frigate|фрег/.test(r))return 'frigate';
     if(/gun boat|канонер/.test(r))return 'gunboat';
     if(/boat|катер/.test(r))return 'boat';
@@ -1019,7 +1026,7 @@ function roleKey(v){
   if(/destroyer|эсмин/.test(r))return 'destroyer';
   return 'default'
 }
-function roleIconPath(v){const k=roleKey(v);const m={fighter:'assets/icons/Aviation/fighter.png',bomber:'assets/icons/Aviation/bomber.png',attacker:'assets/icons/Aviation/assault.png',spaa:'assets/icons/Ground/spaa.png',td:'assets/icons/Ground/tank_destroyer.png',heavy:'assets/icons/Ground/heavy_tank.png',medium:'assets/icons/Ground/medium_tank.png',light:'assets/icons/Ground/light_tank.png',destroyer:'assets/icons/Bluewater/destroyer.png',cruiser:'assets/icons/Bluewater/cruiser.png',battleship:'assets/icons/Bluewater/battleship.png',boat:'assets/icons/Coastal/gun_boat.png',gunboat:'assets/icons/Coastal/gun_boat.png',frigate:'assets/icons/Coastal/frigate.png',heli:'assets/icons/Helicopters/Attack helicopter.png'};return m[k]||''}
+function roleIconPath(v){const k=roleKey(v);const m={fighter:'assets/icons/Aviation/fighter.png',bomber:'assets/icons/Aviation/bomber.png',attacker:'assets/icons/Aviation/assault.png',spaa:'assets/icons/Ground/spaa.png',td:'assets/icons/Ground/tank_destroyer.png',heavy:'assets/icons/Ground/heavy_tank.png',medium:'assets/icons/Ground/medium_tank.png',light:'assets/icons/Ground/light_tank.png',submarine:'assets/icons/Bluewater/Sub.webp',destroyer:'assets/icons/Bluewater/destroyer.png',cruiser:'assets/icons/Bluewater/cruiser.png',battleship:'assets/icons/Bluewater/battleship.png',heavy_boat:'assets/icons/Coastal/Heavy_boat.webp',boat:'assets/icons/Coastal/gun_boat.png',gunboat:'assets/icons/Coastal/gun_boat.png',frigate:'assets/icons/Coastal/frigate.png',heli:'assets/icons/Helicopters/Attack helicopter.png'};return m[k]||''}
 function roleIcon(v){
   const k=roleKey(v), p=roleIconPath(v);
   if(p)return `<span class="role-img"><img src="${esc(p)}" onerror="this.style.display='none';this.parentNode.classList.add('missing-icon')"></span>`;
@@ -1463,7 +1470,7 @@ function fillEditorOptions(p){fillSelect(pNation,nations().map(n=>({value:n,labe
 
 function modeAllowedClasses(mode){return MODE_INFO[mode]?.classes||CLASS_KEYS}
 
-const ROLE_PREF_LABEL_EN={air:{fighter:'Fighter',attacker:'Attacker',bomber:'Bomber'},ground:{light:'Light tank',medium:'Medium tank',heavy:'Heavy tank',td:'Tank destroyer',spaa:'SPAA'},heli:{heli:'Helicopter'},coastal:{boat:'Boat',gunboat:'Gunboat / heavy boat',frigate:'Frigate'},bluewater:{destroyer:'Destroyer',cruiser:'Cruiser',battleship:'Battleship'}};
+const ROLE_PREF_LABEL_EN={air:{fighter:'Fighter',attacker:'Attacker',bomber:'Bomber'},ground:{light:'Light tank',medium:'Medium tank',heavy:'Heavy tank',td:'Tank destroyer',spaa:'SPAA'},heli:{heli:'Helicopter'},coastal:{boat:'Boat',heavy_boat:'Heavy boat',submarine_chaser:'Sub-chaser',gunboat:'Gunboat',frigate:'Frigate'},bluewater:{submarine:'Submarine',destroyer:'Destroyer',cruiser:'Cruiser',battleship:'Battleship'}};
 function rolePrefOptionLabel(c,k){const pair=(ROLE_PREFS[c]||[]).find(x=>x[0]===k);return lang()==='en'?(ROLE_PREF_LABEL_EN[c]?.[k]||pair?.[1]||k):(pair?.[1]||k)}
 function rolePrefOptionsForMode(mode,selected=''){
   const allowed=modeAllowedClasses(mode);
@@ -1479,7 +1486,10 @@ function rolePrefOptionsForMode(mode,selected=''){
 function rolePrefState(v,pref){
   if(!v||!pref)return '';
   const [c,k]=String(pref).split(':');
-  return (c===classOf(v)&&k===roleKey(v))?'match':'mismatch'
+  if(c!==classOf(v))return 'mismatch';
+  if(k===roleKey(v))return 'match';
+  if(c==='coastal' && v.boatRoles?.includes(k==='gunboat'?'gun_boat':k))return 'match';
+  return 'mismatch'
 }
 function rolePrefLabel(pref){
   if(!pref)return '';
@@ -2045,7 +2055,7 @@ window.addEventListener('unhandledrejection', function(e){
 /* v3.26 overrides: final QoL polish */
 const MARKET_UNIT_OVERRIDES=new Set(['p-26a_34','p_26a_34','p-26a-34','f2g-1','f2g_1','f7f-3','f7f3','f7f_3','f11f-1','f11f_1','f4d-1','f4d_1','f_106a','f106a','f-106a']);
 function rawTruth(v){return v===true||v===1||v==='1'||String(v).toLowerCase()==='true'}
-function isMarketVehicle(v){const id=idOf(v);const r=rawMeta(v)||{};return MARKET_UNIT_OVERRIDES.has(id)||rawTruth(r.on_marketplace)||rawTruth(r.is_market)||rawTruth(r.isMarket)||rawTruth(r.market)||String(v?.status||'')==='Маркет'}
+function isMarketVehicle(v){const id=idOf(v);const r=rawMeta(v)||{};return !!v?.market_available||MARKET_UNIT_OVERRIDES.has(id)||rawTruth(r.on_marketplace)||rawTruth(r.is_market)||rawTruth(r.isMarket)||rawTruth(r.market)||String(v?.status||'')==='Маркет'}
 function statusOf(v){if(!v)return 'Обычная'; if(v.source==='Wiki unit supplement')return 'Спец.'; if(isMarketVehicle(v))return 'Маркет'; return String(v?.status||'Обычная')}
 function defaultRosterFilter(){return {q:'',nation:'all',class:'all',mode:'ab',brMin:'all',brMax:'all',rankMin:'all',rankMax:'all',owned:'all',types:[...STATUS_ORDER]}}
 function filterRosterRows(){const f=state.settings.rosterFilter||defaultRosterFilter();const q=norm(f.q);const brMode=f.mode||'ab';return vehicles.filter(v=>{if(f.nation!=='all'&&v.nation!==f.nation)return false;if(f.class!=='all'&&classOf(v)!==f.class)return false;if(f.owned==='owned'&&!isOwned(v))return false;if(f.owned==='missing'&&isOwned(v))return false;if(f.types&&!f.types.includes(statusOf(v)))return false;const br=brVal(v,brMode);if(f.brMin!=='all'&&br<Number(f.brMin))return false;if(f.brMax!=='all'&&br>Number(f.brMax))return false;const ri=rankIdx(guardedRank(v));if(f.rankMin&&f.rankMin!=='all'&&ri<rankIdx(f.rankMin))return false;if(f.rankMax&&f.rankMax!=='all'&&ri>rankIdx(f.rankMax))return false;if(q&&!v._search.includes(q))return false;return true})}
@@ -2850,7 +2860,7 @@ const _availabilityOf_v340 = availabilityOf;
 availabilityOf = function(v){
   if(!v)return 'available';
   if(isMarketVehicle(v))return 'available';
-  if(isEventOwnerOnlyStatusV340(v))return 'unavailable';
+  if(isEventOwnerOnlyStatusV340(v))return v.treePlacementSource==='reviewed-2.63' ? v.availability : 'unavailable';
   return _availabilityOf_v340(v);
 };
 
@@ -3037,7 +3047,7 @@ const _nameOf_v342 = nameOf;
 nameOf = function(v){return cleanPrefixGlyphsV342(_nameOf_v342(v));};
 roleIcon = function(v){
   const k=roleKey(v), p=roleIconPath(v);
-  const base=p?`<span class="role-img"><img src="${esc(p)}" onerror="this.style.display='none';this.parentNode.classList.add('missing-icon')"></span>`:`<span class="role-shape ${esc(k)}"></span>`;
+  const base=p?`<span class="role-img" title="${esc(roleLabel(v))}"><img alt="${esc(roleLabel(v))}" src="${esc(p)}" onerror="this.style.display='none';this.parentNode.classList.add('missing-icon')"></span>`:`<span class="role-shape ${esc(k)}"></span>`;
   return base + prefixBadgeV342(v);
 };
 
@@ -3088,7 +3098,7 @@ function prefixBadgeFromGlyphV344(g){
 prefixBadgeV342 = function(v){return prefixBadgeFromGlyphV344(prefixGlyphForVehicleV342(v));};
 roleIcon = function(v){
   const k=roleKey(v), p=roleIconPath(v);
-  const base=p?`<span class="role-img"><img src="${esc(p)}" onerror="this.style.display='none';this.parentNode.classList.add('missing-icon')"></span>`:`<span class="role-shape ${esc(k)}"></span>`;
+  const base=p?`<span class="role-img" title="${esc(roleLabel(v))}"><img alt="${esc(roleLabel(v))}" src="${esc(p)}" onerror="this.style.display='none';this.parentNode.classList.add('missing-icon')"></span>`:`<span class="role-shape ${esc(k)}"></span>`;
   return base + prefixBadgeV342(v);
 };
 function folderPrefixGlyphV344(node, present=[]){
@@ -3158,7 +3168,7 @@ WT_PREFIX_ID_FALLBACK_V344['ussr_t_80ue1_sm']='◍';
 // Hard owner-only / temporary-sale corrections. Keep the keys lowercase here; older data can keep mixed case.
 const AVAILABILITY_OVERRIDE_V345 = {
   'us_pce_842_class':'market_available',
-  'cn_t_34_85_tpo_50':'available',
+  'cn_t_34_85_tpo_50':'market_available',
   'f2a-1_nvidia':'unavailable',
   'us_m3a1_stuart_nvidia':'unavailable',
   'nf_5a_netherlands':'available',
@@ -5008,7 +5018,7 @@ brVal = function(v,mode='ab'){
   const n=Number(typeof b==='object'?(b[key]??b[baseModeKeyV381(mode)]??b.ab??b.rb??b.sb):b);
   return Number.isFinite(n)?n:0;
 };
-// v3.93: a vehicle remains one owned object; BR configuration belongs to a lineup slot.
+// v3.94: a vehicle remains one owned object; BR configuration belongs to a lineup slot.
 function brOptionsV392(v,mode){
   const key=brKeyForVehicleV381(v,mode), opts=v?.br_variants||[];
   const base={id:'base',label_ru:'Базовый',label_en:'Base',value:brVal(v,mode)};
@@ -5410,7 +5420,7 @@ groupChanges = function(changes){
    not leave stale records because the index is rebuilt from current state every time.
    Autopick now strongly prefers owned vehicles already seen on the same crew, and a new
    "keep all filled slots" option allows the user to lock planned lineups before autofill. */
-const WT_APP_VERSION_V386='v3.93';
+const WT_APP_VERSION_V386='v3.94';
 const WT_APP_BUILD_DATE_V386='2026-12-10';
 Object.assign(I18N.ru,{
   keepAllFilled:'не трогать все заполненные слоты',

@@ -1,6 +1,6 @@
 {
   "logic_version": "v2.62-status-tree-unit-supplements",
-  "updated_at": "2026-11-27T09:49:23+00:00",
+  "updated_at": "2026-12-18T14:50:01+00:00",
   "links": {
     "a6m2_mod11": [
       "a6m2_n_zero",
@@ -8697,6 +8697,94 @@
     "ussr_battleship_imperator_nikolai_pervyi": [
       "ussr_battleship_imperatritsa_mariya",
       "ussr_battlecruiser_izmail"
+    ],
+    "germ_sub_type_9c_40": [
+      "germ_sub_type_7c_41"
+    ],
+    "germ_sub_type_7c_41": [
+      "germ_sub_type_7",
+      "germ_sub_type_9c_40"
+    ],
+    "germ_type148_marder": [
+      "germ_minelayer_drache",
+      "germ_type143_albatros"
+    ],
+    "fr_destroyer_jurien_de_la_graviere_class_duchaffault": [
+      "fr_destroyer_desaix_class_kleber"
+    ],
+    "jp_destroyer_akizuki1959": [
+      "jp_destroyer_kagero",
+      "jp_armoredcruiser_ikoma"
+    ],
+    "jp_mmpm": [
+      "jp_harimau"
+    ],
+    "germ_leopard_1a3": [
+      "germ_leopard_I",
+      "germ_leopard_I_a1"
+    ],
+    "j_35": [
+      "j_15t"
+    ],
+    "f_35a_italy": [
+      "m_346fa"
+    ],
+    "f_35a": [
+      "f_16c_block_52_aesa"
+    ],
+    "it_c1_ariete_hitfact_mk2": [
+      "it_centauro_mgs_120",
+      "it_centauro_2"
+    ],
+    "f_35a_raaf": [
+      "fa_18f_block_2_raaf"
+    ],
+    "f_35a_netherlands": [
+      "f_16am_block_15_mlu_belgium"
+    ],
+    "p_35a": [
+      "p-36g"
+    ],
+    "f_35a_germany": [
+      "tornado_ids_de_assta3_sle"
+    ],
+    "f_35a_finland": [
+      "fa_18c_mlu_2_finland"
+    ],
+    "f_35i_adir": [
+      "f_16c_block_40_barak_2"
+    ],
+    "f_35a_japan": [
+      "f_15j"
+    ],
+    "cn_vn_20": [
+      "cn_zbd_04a"
+    ],
+    "us_cruiser_juneau_class": [
+      "us_cruiser_atlanta_class_atlanta"
+    ],
+    "us_sub_porpoise": [
+      "us_sub_cachalot",
+      "us_sub_dolphin"
+    ],
+    "us_sub_cachalot": [
+      "us_sub_porpoise"
+    ],
+    "us_sub_dolphin": [
+      "us_sub_porpoise"
+    ],
+    "us_m1134": [
+      "us_m3_bradley",
+      "us_m3a3_bradley"
+    ],
+    "ussr_t_80bv_rm": [
+      "ussr_t_80bvm"
+    ],
+    "su_35s": [
+      "su_30sm2"
+    ],
+    "germ_sub_type_7": [
+      "germ_sub_type_7c_41"
     ]
   },
   "note": "Parsed from Wiki unit Research order / Порядок исследования where available. Group/folder thumbnails can use assets/vehicles/slots/<group_id>.png or static.encyclopedia.warthunder.com/slots/<group_id>.png."

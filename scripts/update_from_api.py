@@ -678,6 +678,7 @@ def role_short(row: dict[str, Any]) -> tuple[str, str]:
     if "gun boat" in s or "gunboat" in s: return "Канон.", "Gun boat"
     if "barge" in s: return "Баржа", "Barge"
     if "frigate" in s: return "Фрег.", "Frigate"
+    if raw == "heavy boat": return "Тяжёлый катер", "Heavy boat"
     if "boat" in s: return "Катер", "Boat"
     if "helicopter" in s or "heli" in s: return "Ударный верт.", "Helicopter"
     return str(first_defined(row, ["role", "type"], "Прочее")), str(first_defined(row, ["role", "type"], ""))
@@ -1611,7 +1612,7 @@ def main(argv: list[str] | None = None) -> int:
             parse_wiki_tree_group_icons(rows)
         except Exception as e:
             print("WARNING: Wiki tree group icon parser failed:", e)
-    print(f"Done. Vehicles: {len(rows)}. Images available: {len(image_map)}. Newly downloaded: {ok}. Cached: {cached}. Missing: {missing}.")
+    print(f"Done. Input rows: {len(rows)}. Images available: {len(image_map)}. Newly downloaded: {ok}. Cached: {cached}. Missing: {missing}.")
     print("Local folders are portable: assets/vehicles, data, and the manifest can be copied into future versions.")
     return 0
 
@@ -2882,7 +2883,7 @@ def main(argv: list[str] | None = None) -> int:  # v2.30 override
             parse_wiki_tree_group_icons(rows)
         except Exception as e:
             print("WARNING: Wiki tree group icon parser failed:", e)
-    print(f"Done. Vehicles: {len(rows)}. Images available: {len(image_map)}. Newly downloaded: {ok}. Cached: {cached}. Missing: {missing}.")
+    print(f"Done. Input rows: {len(rows)}. Images available: {len(image_map)}. Newly downloaded: {ok}. Cached: {cached}. Missing: {missing}.")
     print("Local folders are portable: assets/vehicles, data, and the manifest can be copied into future versions.")
     return 0
 # --- end v2.30 layer ---
@@ -3248,6 +3249,7 @@ def normalize_status(row: dict[str, Any]) -> str:  # v2.34 override
     if _is_creator_or_hidden_special_v234(row):
         return "Акционная"
     rid = norm_id(row_identifier(row)).replace("-", "_").lower()
+    if rid == "germ_sub_type_7": return "Обычная"
     if re.search(r"(?:^|_)(sub_type_7|submarine_type_7|type_vii_sub|type_7_sub)(?:$|_)", rid):
         return "Спец."
     return _old_normalize_status_v234(row)
@@ -5260,7 +5262,7 @@ def build_wiki_tree_layout_v272(rows: list[dict[str, Any]]) -> dict[str, Any]:
 # and duplicate event variants already represented by real tree units.
 HIDDEN_EXACT_IDS_V284 = {
     'fokker_d7','zeppelin','germ_a7v','germ_a7v_event','germ_beutepanzer_mk_iv','germ_beutepanzer_mk_iv_event',
-    'germ_garford_putilov','germ_garford_putilov_event','germ_sub_type_7','mig-21_bis_event',
+    'germ_garford_putilov','germ_garford_putilov_event','mig-21_bis_event',
     'kor_1','kor_2','spad_13','fairey_3f_mk3b','osprey_mk4','walrus_mk1','uk_garford_putilov_event',
     'ussr_garford_putilov','uk_mark_v','uk_mark_v_event','uk_saint_chamond_event','aichi_e13a','e7k2','e8n2',
     'pe-2-359_china','cn_bt_5','cn_type_95_ha_go','ro_43','re_2000_ga_ep','gl_832','loire_130',
@@ -5696,12 +5698,12 @@ def update_patch_history_v300() -> None:
         history = {"current_version": "", "patches": []}
     known_patches = {str(p.get("version")) for p in history.get("patches", []) if isinstance(p, dict)}
     if not changes:
-        print("v3.00 patch history: no new data changes; existing history unchanged.")
+        print("v3.94 patch history: no new data changes; existing history unchanged.")
         return
     # No inferred 'unknown-YYYY-MM-DD' patch. Daily API/Wiki/market status
     # differences may not represent a genuine War Thunder update. Keep the
     # candidate report separate until a new patch version has been confirmed.
-    if not version or version in known_patches:
+    if not version or version in known_patches or version == history.get('current_version'):
         pending = DATA_DIR / "pending_patch_changes.json"
         previous_pending = _json_load_v300(pending, {})
         merged = {(c.get('unit_id'), c.get('change_type')): c for c in previous_pending.get('vehicle_changes', []) if isinstance(c, dict)} if isinstance(previous_pending, dict) else {}
@@ -5720,7 +5722,7 @@ def update_patch_history_v300() -> None:
             "reason": "unverified-version" if not version else "already-recorded-version",
             "vehicle_changes": changes,
         })
-        print(f"v3.93 patch history: {len(changes)} candidate changes; not recorded as a game patch. See data/pending_patch_changes.json.")
+        print(f"v3.94 patch history: {len(changes)} candidate changes; not recorded as a game patch. See data/pending_patch_changes.json.")
         return
     # A real new version was supplied explicitly (WT_GAME_VERSION or
     # data/game_version.txt). Only now can we create a new history block.
@@ -5760,7 +5762,7 @@ def update_patch_history_v300() -> None:
     _json_write_v300(snap_dir / "vehicles_snapshot.json", vehicles_now)
     _json_write_v300(snap_dir / "tech_tree_layout_snapshot.json", layout_now)
     (DATA_DIR / "pending_patch_changes.json").unlink(missing_ok=True)
-    print(f"v3.93 patch history: recorded {len(changes)} changes for verified game version {version}.")
+    print(f"v3.94 patch history: recorded {len(changes)} changes for verified game version {version}.")
 
 
 # --- v3.00 network hardening: adaptive API page size for fragile routes ---
@@ -7286,11 +7288,15 @@ def write_lightweight_vehicles(rows: list[dict[str, Any]], image_map: dict[str, 
     except Exception as e:
         print("WARNING: Eagle's Shadow curated supplement failed:",e)
     from br_variants import apply_catalogue
+    from spectre import apply_vehicles
+    apply_vehicles(DATA_DIR, rows)
     apply_catalogue(DATA_DIR)
 
 _old_parse_wiki_tree_order_eagles_261 = parse_wiki_tree_order
 def parse_wiki_tree_order(rows: list[dict[str, Any]]) -> dict[str, list[str]]:
     order = _old_parse_wiki_tree_order_eagles_261(rows)
+    from spectre import apply_layout
+    apply_layout(DATA_DIR, order)
     for nation in NO_NAVAL_RESEARCH_NATIONS_261:
         for cls in ('bluewater','coastal'):
             order.pop(f'{nation}|{cls}',None)

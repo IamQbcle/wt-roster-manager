@@ -29648,6 +29648,401 @@
       "reason": "not found",
       "logic_version": "v2.62-status-tree-unit-supplements",
       "updated_at": "2026-11-27T09:49:23+00:00"
+    },
+    "germ_sub_type_9c_40": {
+      "status": "ok",
+      "links": [
+        "germ_sub_type_7c_41"
+      ],
+      "reason": "germ_sub_type_9c_40; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:52+00:00"
+    },
+    "germ_sub_type_7c_41": {
+      "status": "ok",
+      "links": [
+        "germ_sub_type_7",
+        "germ_sub_type_9c_40"
+      ],
+      "reason": "germ_sub_type_7c_41; raw=2 resolved=2",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:53+00:00"
+    },
+    "germ_sub_type_21": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:53+00:00"
+    },
+    "germ_type148_marder": {
+      "status": "ok",
+      "links": [
+        "germ_minelayer_drache",
+        "germ_type143_albatros"
+      ],
+      "reason": "germ_type148_marder; raw=2 resolved=2",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:54+00:00"
+    },
+    "fr_destroyer_jurien_de_la_graviere_class_duchaffault": {
+      "status": "ok",
+      "links": [
+        "fr_destroyer_desaix_class_kleber"
+      ],
+      "reason": "fr_destroyer_jurien_de_la_graviere_class_duchaffault; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:54+00:00"
+    },
+    "jp_destroyer_akizuki1959": {
+      "status": "ok",
+      "links": [
+        "jp_destroyer_kagero",
+        "jp_armoredcruiser_ikoma"
+      ],
+      "reason": "jp_destroyer_akizuki1959; raw=2 resolved=2",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:54+00:00"
+    },
+    "jp_mmpm": {
+      "status": "ok",
+      "links": [
+        "jp_harimau"
+      ],
+      "reason": "jp_mmpm; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:54+00:00"
+    },
+    "germ_leopard_1a3": {
+      "status": "ok",
+      "links": [
+        "germ_leopard_I",
+        "germ_leopard_I_a1"
+      ],
+      "reason": "germ_leopard_1a3; raw=2 resolved=2",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:55+00:00"
+    },
+    "j_35": {
+      "status": "ok",
+      "links": [
+        "j_15t"
+      ],
+      "reason": "j_35; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:55+00:00"
+    },
+    "f_35a_italy": {
+      "status": "ok",
+      "links": [
+        "m_346fa"
+      ],
+      "reason": "f_35a_italy; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:56+00:00"
+    },
+    "f_35a": {
+      "status": "ok",
+      "links": [
+        "f_16c_block_52_aesa"
+      ],
+      "reason": "f_35a; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:56+00:00"
+    },
+    "it_c1_ariete_hitfact_mk2": {
+      "status": "ok",
+      "links": [
+        "it_centauro_mgs_120",
+        "it_centauro_2"
+      ],
+      "reason": "it_c1_ariete_hitfact_mk2; raw=2 resolved=2",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:56+00:00"
+    },
+    "f_35a_raaf": {
+      "status": "ok",
+      "links": [
+        "fa_18f_block_2_raaf"
+      ],
+      "reason": "f_35a_raaf; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:56+00:00"
+    },
+    "f_35a_netherlands": {
+      "status": "ok",
+      "links": [
+        "f_16am_block_15_mlu_belgium"
+      ],
+      "reason": "f_35a_netherlands; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:56+00:00"
+    },
+    "p_35a": {
+      "status": "ok",
+      "links": [
+        "p-36g"
+      ],
+      "reason": "p_35a; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:56+00:00"
+    },
+    "f_35a_germany": {
+      "status": "ok",
+      "links": [
+        "tornado_ids_de_assta3_sle"
+      ],
+      "reason": "f_35a_germany; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:57+00:00"
+    },
+    "f_35a_finland": {
+      "status": "ok",
+      "links": [
+        "fa_18c_mlu_2_finland"
+      ],
+      "reason": "f_35a_finland; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:57+00:00"
+    },
+    "f_35i_adir": {
+      "status": "ok",
+      "links": [
+        "f_16c_block_40_barak_2"
+      ],
+      "reason": "f_35i_adir; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:57+00:00"
+    },
+    "f_35a_japan": {
+      "status": "ok",
+      "links": [
+        "f_15j"
+      ],
+      "reason": "f_35a_japan; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:57+00:00"
+    },
+    "cn_vn_20": {
+      "status": "ok",
+      "links": [
+        "cn_zbd_04a"
+      ],
+      "reason": "cn_vn_20; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:57+00:00"
+    },
+    "germ_sub_type_7b": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:57+00:00"
+    },
+    "cn_t_34_85_tpo_50": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:58+00:00"
+    },
+    "us_cruiser_juneau_class": {
+      "status": "ok",
+      "links": [
+        "us_cruiser_atlanta_class_atlanta"
+      ],
+      "reason": "us_cruiser_juneau_class; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:58+00:00"
+    },
+    "us_sub_porpoise": {
+      "status": "ok",
+      "links": [
+        "us_sub_cachalot",
+        "us_sub_dolphin"
+      ],
+      "reason": "us_sub_porpoise; raw=2 resolved=2",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:58+00:00"
+    },
+    "us_sub_cachalot": {
+      "status": "ok",
+      "links": [
+        "us_sub_porpoise"
+      ],
+      "reason": "us_sub_cachalot; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "us_himag": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "us_sub_dolphin": {
+      "status": "ok",
+      "links": [
+        "us_sub_porpoise"
+      ],
+      "reason": "us_sub_dolphin; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "f_4f_kws_lv_wtd61": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "su_22m4_iriaf": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "f_16bm_indonesia": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "r_38_belgium": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "us_mark6": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "j_15": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "fr_vbci_philoctetes": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "us_m1134": {
+      "status": "ok",
+      "links": [
+        "us_m3_bradley",
+        "us_m3a3_bradley"
+      ],
+      "reason": "us_m1134; raw=2 resolved=2",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "ussr_t_80bv_rm": {
+      "status": "ok",
+      "links": [
+        "ussr_t_80bvm"
+      ],
+      "reason": "ussr_t_80bv_rm; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:49:59+00:00"
+    },
+    "su_35s": {
+      "status": "ok",
+      "links": [
+        "su_30sm2"
+      ],
+      "reason": "su_35s; raw=1 resolved=1",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:00+00:00"
+    },
+    "uk_battleship_king_georg_v": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:00+00:00"
+    },
+    "sw_aero_mr_vp": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:00+00:00"
+    },
+    "us_sub_tang": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:00+00:00"
+    },
+    "mig_29k_india": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:00+00:00"
+    },
+    "mirage_2000_9ead_uae": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:00+00:00"
+    },
+    "us_sub_plunger": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:01+00:00"
+    },
+    "mig_29m2_egypt": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:01+00:00"
+    },
+    "ussr_aero_nkl_26": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:01+00:00"
+    },
+    "ussr_tk_1003": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:01+00:00"
+    },
+    "ussr_aero_nkl_26_42": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:01+00:00"
+    },
+    "spad_13_event": {
+      "status": "missing",
+      "links": [],
+      "reason": "not found",
+      "logic_version": "v2.62-status-tree-unit-supplements",
+      "updated_at": "2026-12-18T14:50:01+00:00"
     }
   }
 }

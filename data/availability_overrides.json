@@ -337,9 +337,9 @@
       "ru": "Только у владельцев / скрыто из обычного дерева клиента. Hidden/old French premium helicopter absent from current client tree."
     },
     "iar_81c_db_605": {
-      "availability": "unavailable",
-      "en": "Battle Pass Season 24 vehicle; treated as owner-only/unavailable in the stable database.",
-      "ru": "Техника 24 сезона Боевого пропуска; в стабильной базе считается недоступной / только у владельцев."
+      "availability": "available",
+      "ru": "Биржа при наличии купонов",
+      "en": "Market when coupons are listed"
     },
     "it_41m_turan_2": {
       "availability": "unavailable",
@@ -362,9 +362,9 @@
       "ru": "Только у владельцев / скрыто из обычного дерева клиента. Hidden/old Italian premium absent from current client tree."
     },
     "it_fiat_6616_ub": {
-      "availability": "unavailable",
-      "en": "Battle Pass Season 24 vehicle; treated as owner-only/unavailable in the stable database.",
-      "ru": "Техника 24 сезона Боевого пропуска; в стабильной базе считается недоступной / только у владельцев."
+      "availability": "available",
+      "ru": "Биржа при наличии купонов",
+      "en": "Market when coupons are listed"
     },
     "it_mc_485": {
       "availability": "unavailable",
@@ -402,9 +402,9 @@
       "ru": "Возвращена в продажу после акции к первому полёту МиГ-21; доступна по полной цене после акции."
     },
     "jh_7a_prototype": {
-      "availability": "unavailable",
-      "en": "Pack removed from sale after the 2026 Summer Sale; treated as owner-only/unavailable for new players.",
-      "ru": "Набор снят с продажи после летней распродажи 2026; для новых игроков считается недоступным / только у владельцев."
+      "availability": "available",
+      "ru": "За Золотые орлы",
+      "en": "Golden Eagles"
     },
     "jp_destroyer_hayanami": {
       "availability": "unavailable",
@@ -417,9 +417,9 @@
       "ru": "Временная акция/продажа; обычно скрыта / только у владельцев."
     },
     "jp_destroyer_suzutsuki": {
-      "availability": "unavailable",
-      "en": "Owner-only / hidden from the regular client tree. Hidden/old Japanese naval pack absent from current client tree.",
-      "ru": "Только у владельцев / скрыто из обычного дерева клиента. Hidden/old Japanese naval pack absent from current client tree."
+      "availability": "available",
+      "ru": "Биржа при наличии купонов",
+      "en": "Market when coupons are listed"
     },
     "jp_kusen_tei_13_1942": {
       "availability": "unavailable",
@@ -712,9 +712,9 @@
       "ru": "Только у владельцев / скрыто из обычного дерева клиента. Hidden/old British premium absent from current client tree."
     },
     "uk_fv107_scimitar_mk2": {
-      "availability": "unavailable",
-      "en": "Strike of the Scimitar event reward; treated as owner-only/unavailable in the stable database.",
-      "ru": "Событийная техника «Удар скимитара»; в стабильной базе считается недоступной / только у владельцев."
+      "availability": "available",
+      "ru": "Биржа при наличии купонов",
+      "en": "Market when coupons are listed"
     },
     "uk_gay_class_archer": {
       "availability": "unavailable",
@@ -912,10 +912,9 @@
       "source": "official Ho-Ri removal news"
     },
     "ussr_battleship_oktyabrskaya_revolutsiya": {
-      "availability": "unavailable",
-      "en": "Guardian of the Baltic Sea event reward; owner-only/unavailable by default.",
-      "ru": "Награда события «Защитник Балтийского моря»; по умолчанию считается недоступной / только у владельцев.",
-      "source": "official Guardian of the Baltic Sea event news"
+      "availability": "available",
+      "ru": "Биржа при наличии купонов",
+      "en": "Market when coupons are listed"
     },
     "us_battleship_arkansas": {
       "availability": "available",
@@ -928,9 +927,9 @@
       "ru": "Снят с продажи в крупном обновлении «Небесная одиссея»; только для владельцев."
     },
     "f_16xl": {
-      "availability": "unavailable",
-      "en": "Space Program 2026 event reward; not normally obtainable after the event.",
-      "ru": "Награда события «Космическая программа» 2026; после события обычно недоступен новым игрокам."
+      "availability": "available",
+      "ru": "Биржа при наличии купонов",
+      "en": "Market when coupons are listed"
     },
     "la-11": {
       "availability": "unavailable",
@@ -995,10 +994,9 @@
       "source": "v3.90 curated audit"
     },
     "sw_patria_bmp_3": {
-      "availability": "unavailable",
-      "en": "Desert Predator 2026 event reward; event acquisition has ended.",
-      "ru": "Награда события «Пустынный хищник» 2026; получение в событии завершено.",
-      "source": "v3.90 curated audit"
+      "availability": "available",
+      "ru": "Биржа при наличии купонов",
+      "en": "Market when coupons are listed"
     },
     "germ_s_700_s_706": {
       "availability": "unavailable",
@@ -1044,8 +1042,8 @@
     },
     "us_pce_842_class": {
       "availability": "available",
-      "ru": "Через Биржу при наличии купонов",
-      "en": "Tradable Coastal Defender coupon"
+      "en": "Tradable Coastal Defender coupon",
+      "ru": "Tradable Coastal Defender coupon"
     },
     "f2a-1_nvidia": {
       "availability": "unavailable",
@@ -1064,8 +1062,38 @@
     },
     "cn_t_34_85_tpo_50": {
       "availability": "available",
-      "ru": "Награда события «Танк-дракон»",
-      "en": "Dragon Tank event reward"
+      "ru": "Биржа при наличии купонов",
+      "en": "Market when coupons are listed"
+    },
+    "uk_battleship_king_georg_v": {
+      "availability": "available",
+      "ru": "Новогодний марафон",
+      "en": "New Year’s Action Movie"
+    },
+    "uk_vickers_gbt_155": {
+      "availability": "available",
+      "ru": "За Золотые орлы",
+      "en": "Golden Eagles"
+    },
+    "r_38_belgium": {
+      "availability": "available",
+      "ru": "Новогодний марафон",
+      "en": "New Year’s Action Movie"
+    },
+    "ah_64d_lightweight_japan": {
+      "availability": "available",
+      "ru": "За Золотые орлы",
+      "en": "Golden Eagles"
+    },
+    "us_himag": {
+      "availability": "available",
+      "ru": "Новогодний марафон",
+      "en": "New Year’s Action Movie"
+    },
+    "su_22m4_iriaf": {
+      "availability": "available",
+      "ru": "Новогодний марафон",
+      "en": "New Year’s Action Movie"
     }
   }
 }

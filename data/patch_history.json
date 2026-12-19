@@ -1,6 +1,2284 @@
 {
-  "current_version": "2.61.0.67",
+  "current_version": "2.63.0.21",
   "patches": [
+    {
+      "version": "review-2026-12-18",
+      "date": "2026-12-18",
+      "title_i18n": {
+        "ru": "Сводка за 11–18 декабря",
+        "en": "Review for 11–18 Dec"
+      },
+      "notes_i18n": {
+        "ru": "Новогодний марафон, возвращение премиумов за Золотые орлы, купоны и повышение БР авиации до 15.3.",
+        "en": "Winter event, returning Golden Eagles premiums, tradable coupons and aircraft BR increases up to 15.3."
+      },
+      "vehicle_changes": [
+        {
+          "unit_id": "ah_64d_lightweight_japan",
+          "change_type": "status",
+          "old": "Пакетная",
+          "new": "Премиум",
+          "source_url": "https://warthunder.com/en/news/10374-shop-the-ah-64djp-at-returns-for-the-anniversary-of-the-yah-64s-competition-win-en",
+          "source_date": "2026-12-10",
+          "patch_version": "review-2026-12-18",
+          "nation": "Japan",
+          "rank": "VII",
+          "name": "AH-64DJP (AT)",
+          "name_i18n": {
+            "ru": "AH-64DJP (AT)",
+            "en": "AH-64DJP (AT)"
+          },
+          "class": "heli"
+        },
+        {
+          "unit_id": "f_16xl",
+          "change_type": "status",
+          "old": "Акционная",
+          "new": "Маркет",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USA",
+          "rank": "VIII",
+          "name": "F-16XL",
+          "name_i18n": {
+            "ru": "F-16XL",
+            "en": "F-16XL"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "iar_81c_db_605",
+          "change_type": "status",
+          "old": "Пакетная",
+          "new": "Маркет",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Italy",
+          "rank": "III",
+          "name": "IAR-81C (DB 605)",
+          "name_i18n": {
+            "ru": "IAR-81C (DB 605)",
+            "en": "IAR-81C (DB 605)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "it_fiat_6616_ub",
+          "change_type": "status",
+          "old": "Пакетная",
+          "new": "Маркет",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Italy",
+          "rank": "IV",
+          "name": "FIAT 6616UB",
+          "name_i18n": {
+            "ru": "FIAT 6616UB",
+            "en": "FIAT 6616UB"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "jh_7a_prototype",
+          "change_type": "status",
+          "old": "Пакетная",
+          "new": "Премиум",
+          "source_url": "https://warthunder.com/en/news/10386-shop-the-jh-7a-prototype-is-available-at-a-discount-to-mark-the-anniversary-of-the-jh-7s-first-flight-en",
+          "source_date": "2026-12-14",
+          "patch_version": "review-2026-12-18",
+          "nation": "China",
+          "rank": "VIII",
+          "name": "JH-7A Prototype",
+          "name_i18n": {
+            "ru": "JH-7A Prototype",
+            "en": "JH-7A Prototype"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "jp_destroyer_suzutsuki",
+          "change_type": "status",
+          "old": "Пакетная",
+          "new": "Маркет",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Japan",
+          "rank": "III",
+          "name": "IJN Suzutsuki",
+          "name_i18n": {
+            "ru": "IJN Suzutsuki",
+            "en": "IJN Suzutsuki"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "r_38_belgium",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Акционная, available)",
+          "source_url": "https://warthunder.com/en/news/10395-event-vehicles-decals-and-decorations-await-you-in-the-new-years-action-movie-event-en",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "France",
+          "rank": "II",
+          "name": "R-38 (Бельгия)",
+          "name_i18n": {
+            "ru": "R-38 (Бельгия)",
+            "en": "R-38 (Belgium)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "su_22m4_iriaf",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Акционная, available)",
+          "source_url": "https://warthunder.com/en/news/10395-event-vehicles-decals-and-decorations-await-you-in-the-new-years-action-movie-event-en",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USSR",
+          "rank": "VII",
+          "name": "Су-22М4 (Иран)",
+          "name_i18n": {
+            "ru": "Су-22М4 (Иран)",
+            "en": "Su-22M4 (Iran)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "sw_patria_bmp_3",
+          "change_type": "status",
+          "old": "Акционная",
+          "new": "Маркет",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Sweden",
+          "rank": "VI",
+          "name": "AMV (BMP-3)",
+          "name_i18n": {
+            "ru": "AMV (BMP-3)",
+            "en": "AMV (BMP-3)"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "uk_battleship_king_georg_v",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Акционная, available)",
+          "source_url": "https://warthunder.com/en/news/10395-event-vehicles-decals-and-decorations-await-you-in-the-new-years-action-movie-event-en",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Britain",
+          "rank": "VI",
+          "name": "HMS King George V",
+          "name_i18n": {
+            "ru": "HMS King George V",
+            "en": "HMS King George V"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "uk_fv107_scimitar_mk2",
+          "change_type": "status",
+          "old": "Акционная",
+          "new": "Маркет",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Britain",
+          "rank": "VI",
+          "name": "Scimitar Mk.2",
+          "name_i18n": {
+            "ru": "Scimitar Mk.2",
+            "en": "Scimitar Mk.2"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "uk_vickers_gbt_155",
+          "change_type": "status",
+          "old": "Пакетная",
+          "new": "Премиум",
+          "source_url": "https://warthunder.com/en/news/10388-shop-the-vickers-gbt-155-is-available-at-a-discount-for-golden-eagles-en",
+          "source_date": "2026-12-16",
+          "patch_version": "review-2026-12-18",
+          "nation": "Britain",
+          "rank": "IV",
+          "name": "GBT 155",
+          "name_i18n": {
+            "ru": "GBT 155",
+            "en": "GBT 155"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "us_himag",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Акционная, available)",
+          "source_url": "https://warthunder.com/en/news/10395-event-vehicles-decals-and-decorations-await-you-in-the-new-years-action-movie-event-en",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USA",
+          "rank": "VII",
+          "name": "HIMAG",
+          "name_i18n": {
+            "ru": "HIMAG",
+            "en": "HIMAG"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "ussr_battleship_oktyabrskaya_revolutsiya",
+          "change_type": "status",
+          "old": "Акционная",
+          "new": "Маркет",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USSR",
+          "rank": "V",
+          "name": "Октябрьская Революция",
+          "name_i18n": {
+            "ru": "Октябрьская Революция",
+            "en": "Oktyabrskaya Revolutsiya"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "f_16xl",
+          "change_type": "availability",
+          "old": "unavailable",
+          "new": "available",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USA",
+          "rank": "VIII",
+          "name": "F-16XL",
+          "name_i18n": {
+            "ru": "F-16XL",
+            "en": "F-16XL"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "iar_81c_db_605",
+          "change_type": "availability",
+          "old": "unavailable",
+          "new": "available",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Italy",
+          "rank": "III",
+          "name": "IAR-81C (DB 605)",
+          "name_i18n": {
+            "ru": "IAR-81C (DB 605)",
+            "en": "IAR-81C (DB 605)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "it_fiat_6616_ub",
+          "change_type": "availability",
+          "old": "unavailable",
+          "new": "available",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Italy",
+          "rank": "IV",
+          "name": "FIAT 6616UB",
+          "name_i18n": {
+            "ru": "FIAT 6616UB",
+            "en": "FIAT 6616UB"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "jh_7a_prototype",
+          "change_type": "availability",
+          "old": "unavailable",
+          "new": "available",
+          "source_url": "https://warthunder.com/en/news/10386-shop-the-jh-7a-prototype-is-available-at-a-discount-to-mark-the-anniversary-of-the-jh-7s-first-flight-en",
+          "source_date": "2026-12-14",
+          "patch_version": "review-2026-12-18",
+          "nation": "China",
+          "rank": "VIII",
+          "name": "JH-7A Prototype",
+          "name_i18n": {
+            "ru": "JH-7A Prototype",
+            "en": "JH-7A Prototype"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "jp_destroyer_suzutsuki",
+          "change_type": "availability",
+          "old": "unavailable",
+          "new": "available",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Japan",
+          "rank": "III",
+          "name": "IJN Suzutsuki",
+          "name_i18n": {
+            "ru": "IJN Suzutsuki",
+            "en": "IJN Suzutsuki"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "sw_patria_bmp_3",
+          "change_type": "availability",
+          "old": "unavailable",
+          "new": "available",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Sweden",
+          "rank": "VI",
+          "name": "AMV (BMP-3)",
+          "name_i18n": {
+            "ru": "AMV (BMP-3)",
+            "en": "AMV (BMP-3)"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "uk_fv107_scimitar_mk2",
+          "change_type": "availability",
+          "old": "unavailable",
+          "new": "available",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Britain",
+          "rank": "VI",
+          "name": "Scimitar Mk.2",
+          "name_i18n": {
+            "ru": "Scimitar Mk.2",
+            "en": "Scimitar Mk.2"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "ussr_battleship_oktyabrskaya_revolutsiya",
+          "change_type": "availability",
+          "old": "unavailable",
+          "new": "available",
+          "source_url": "https://github.com/gszabi99/War-Thunder-Datamine/blob/master/char.vromfs.bin_u/config/shop.blkx",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USSR",
+          "rank": "V",
+          "name": "Октябрьская Революция",
+          "name_i18n": {
+            "ru": "Октябрьская Революция",
+            "en": "Oktyabrskaya Revolutsiya"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "fa_18f_block_2_raaf",
+          "change_type": "br",
+          "old": {
+            "ab": 14.7,
+            "rb": 14.7,
+            "sb": 14.7,
+            "ground_rb": 14.0,
+            "ground_sb": 14.7
+          },
+          "new": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Britain",
+          "rank": "IX",
+          "name": "F/A-18F (Великобритания)",
+          "name_i18n": {
+            "ru": "F/A-18F (Великобритания)",
+            "en": "F/A-18F (Great Britain)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "ef_2000_fgr4",
+          "change_type": "br",
+          "old": {
+            "ab": 14.7,
+            "rb": 14.7,
+            "sb": 14.7,
+            "ground_rb": 14.0,
+            "ground_sb": 14.7
+          },
+          "new": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Britain",
+          "rank": "IX",
+          "name": "Typhoon FGR.4",
+          "name_i18n": {
+            "ru": "Typhoon FGR.4",
+            "en": "Typhoon FGR.4"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_raaf",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Britain",
+          "rank": "IX",
+          "name": "F-35A (Австралия)",
+          "name_i18n": {
+            "ru": "F-35A (Австралия)",
+            "en": "F-35A (Australia)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "ef_2000_typhoon_aesa",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Britain",
+          "rank": "IX",
+          "name": "Typhoon (AESA)",
+          "name_i18n": {
+            "ru": "Typhoon (AESA)",
+            "en": "Typhoon (AESA)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "j_10c",
+          "change_type": "br",
+          "old": {
+            "ab": 14.7,
+            "rb": 14.7,
+            "sb": 14.7,
+            "ground_rb": 14.0,
+            "ground_sb": 14.7
+          },
+          "new": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "China",
+          "rank": "IX",
+          "name": "J-10C",
+          "name_i18n": {
+            "ru": "J-10C",
+            "en": "J-10C"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "j_15t",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "China",
+          "rank": "IX",
+          "name": "J-15T",
+          "name_i18n": {
+            "ru": "J-15T",
+            "en": "J-15T"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "j_16",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "China",
+          "rank": "IX",
+          "name": "J-16",
+          "name_i18n": {
+            "ru": "J-16",
+            "en": "J-16"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "j_35",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "China",
+          "rank": "IX",
+          "name": "J-35",
+          "name_i18n": {
+            "ru": "J-35",
+            "en": "J-35"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_netherlands",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "France",
+          "rank": "IX",
+          "name": "F-35A (Нидерланды)",
+          "name_i18n": {
+            "ru": "F-35A (Нидерланды)",
+            "en": "F-35A (Netherlands)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "rafale_c_f3",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "France",
+          "rank": "IX",
+          "name": "Rafale C F3",
+          "name_i18n": {
+            "ru": "Rafale C F3",
+            "en": "Rafale C F3"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "rafale_m_f3r",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "France",
+          "rank": "IX",
+          "name": "Rafale M F3-R",
+          "name_i18n": {
+            "ru": "Rafale M F3-R",
+            "en": "Rafale M F3-R"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "ef_2000_block_10",
+          "change_type": "br",
+          "old": {
+            "ab": 14.7,
+            "rb": 14.7,
+            "sb": 14.7,
+            "ground_rb": 14.0,
+            "ground_sb": 14.7
+          },
+          "new": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Germany",
+          "rank": "IX",
+          "name": "EF-2000 (Германия)",
+          "name_i18n": {
+            "ru": "EF-2000 (Германия)",
+            "en": "EF-2000 (Germany)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "ef_2000_aesa",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Germany",
+          "rank": "IX",
+          "name": "EF-2000 (AESA) (Германия)",
+          "name_i18n": {
+            "ru": "EF-2000 (AESA) (Германия)",
+            "en": "EF-2000 (AESA) (Germany)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_germany",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Germany",
+          "rank": "IX",
+          "name": "F-35A (Германия)",
+          "name_i18n": {
+            "ru": "F-35A (Германия)",
+            "en": "F-35A (Germany)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_15ia",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Israel",
+          "rank": "IX",
+          "name": "F-15IA Raam II (Израиль)",
+          "name_i18n": {
+            "ru": "F-15IA Raam II (Израиль)",
+            "en": "F-15IA Raam II (Israel)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35i_adir",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Israel",
+          "rank": "IX",
+          "name": "F-35I",
+          "name_i18n": {
+            "ru": "F-35I",
+            "en": "F-35I"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "rafale_eg_greece",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Israel",
+          "rank": "IX",
+          "name": "Rafale EG (Израиль)",
+          "name_i18n": {
+            "ru": "Rafale EG (Израиль)",
+            "en": "Rafale EG (Israel)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "ef_2000a",
+          "change_type": "br",
+          "old": {
+            "ab": 14.7,
+            "rb": 14.7,
+            "sb": 14.7,
+            "ground_rb": 14.0,
+            "ground_sb": 14.7
+          },
+          "new": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Italy",
+          "rank": "IX",
+          "name": "F-2000A",
+          "name_i18n": {
+            "ru": "F-2000A",
+            "en": "F-2000A"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "ef_2000a_aesa",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Italy",
+          "rank": "IX",
+          "name": "F-2000A (AESA)",
+          "name_i18n": {
+            "ru": "F-2000A (AESA)",
+            "en": "F-2000A (AESA)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_italy",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Italy",
+          "rank": "IX",
+          "name": "F-35A (Италия)",
+          "name_i18n": {
+            "ru": "F-35A (Италия)",
+            "en": "F-35A (Italy)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "su_30mkm",
+          "change_type": "br",
+          "old": {
+            "ab": 14.7,
+            "rb": 14.7,
+            "sb": 14.7,
+            "ground_rb": 14.0,
+            "ground_sb": 14.7
+          },
+          "new": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Japan",
+          "rank": "IX",
+          "name": "Su-30MKM (Япония)",
+          "name_i18n": {
+            "ru": "Su-30MKM (Япония)",
+            "en": "Su-30MKM (Japan)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_japan",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Japan",
+          "rank": "IX",
+          "name": "F-35A (Япония)",
+          "name_i18n": {
+            "ru": "F-35A (Япония)",
+            "en": "F-35A (Japan)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_finland",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Sweden",
+          "rank": "IX",
+          "name": "F-35A (Финляндия)",
+          "name_i18n": {
+            "ru": "F-35A (Финляндия)",
+            "en": "F-35A (Finland)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "saab_jas39e",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "Sweden",
+          "rank": "IX",
+          "name": "JAS39E",
+          "name_i18n": {
+            "ru": "JAS39E",
+            "en": "JAS39E"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "fa_18e_block_2",
+          "change_type": "br",
+          "old": {
+            "ab": 14.7,
+            "rb": 14.7,
+            "sb": 14.7,
+            "ground_rb": 14.0,
+            "ground_sb": 14.7
+          },
+          "new": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USA",
+          "rank": "IX",
+          "name": "F/A-18E",
+          "name_i18n": {
+            "ru": "F/A-18E",
+            "en": "F/A-18E"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_15c_golden_eagle",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USA",
+          "rank": "IX",
+          "name": "F-15C Golden Eagle",
+          "name_i18n": {
+            "ru": "F-15C Golden Eagle",
+            "en": "F-15C Golden Eagle"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_15ex",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USA",
+          "rank": "IX",
+          "name": "F-15EX",
+          "name_i18n": {
+            "ru": "F-15EX",
+            "en": "F-15EX"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USA",
+          "rank": "IX",
+          "name": "F-35A",
+          "name_i18n": {
+            "ru": "F-35A",
+            "en": "F-35A"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "su_30sm",
+          "change_type": "br",
+          "old": {
+            "ab": 14.7,
+            "rb": 14.7,
+            "sb": 14.7,
+            "ground_rb": 14.0,
+            "ground_sb": 14.7
+          },
+          "new": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USSR",
+          "rank": "IX",
+          "name": "Су-30СМ",
+          "name_i18n": {
+            "ru": "Су-30СМ",
+            "en": "Su-30SM"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "su_30sm2",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 13.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USSR",
+          "rank": "IX",
+          "name": "Су-30СМ2",
+          "name_i18n": {
+            "ru": "Су-30СМ2",
+            "en": "Su-30SM2"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "su_35s",
+          "change_type": "br",
+          "old": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "new": {
+            "ab": 15.3,
+            "rb": 15.3,
+            "sb": 15.3,
+            "ground_rb": 14.3,
+            "ground_sb": 14.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1932",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "USSR",
+          "rank": "IX",
+          "name": "Су-35С",
+          "name_i18n": {
+            "ru": "Су-35С",
+            "en": "Su-35S"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "cn_t_34_85_tpo_50",
+          "change_type": "status",
+          "old": "Акционная",
+          "new": "Маркет",
+          "source_url": "https://warthunder.com/en/news/10351-event-get-the-t-34-85-tpo-50-in-the-dragon-tank-event-en",
+          "source_date": "2026-12-18",
+          "patch_version": "review-2026-12-18",
+          "nation": "China",
+          "rank": "III",
+          "name": "Т-34-85 (ТПО-50)",
+          "name_i18n": {
+            "ru": "Т-34-85 (ТПО-50)",
+            "en": "T-34-85 (TPO-50)"
+          },
+          "class": "ground"
+        }
+      ]
+    },
+    {
+      "version": "2.63-spectre-35-2026-12-16",
+      "date": "2026-12-16",
+      "title_i18n": {
+        "ru": "Крупное обновление «Спектр 35»",
+        "en": "Spectre 35 major update"
+      },
+      "notes_i18n": {
+        "ru": "38 машин, включая восемь подлодок. Варианты БР МиГ-29 и МиГ-23МЛД зависят от ракет.",
+        "en": "38 vehicles including eight submarines. MiG-29 and MiG-23MLD ratings depend on missile selection."
+      },
+      "vehicle_changes": [
+        {
+          "unit_id": "cn_vn_20",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "China",
+          "rank": "VII",
+          "name": "VN20",
+          "name_i18n": {
+            "ru": "VN20",
+            "en": "VN20"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "f_16bm_indonesia",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Пакетная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Japan",
+          "rank": "VIII",
+          "name": "F-16BM (Индонезия)",
+          "name_i18n": {
+            "ru": "F-16BM (Индонезия)",
+            "en": "F-16BM (Indonesia)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USA",
+          "rank": "IX",
+          "name": "F-35A",
+          "name_i18n": {
+            "ru": "F-35A",
+            "en": "F-35A"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_finland",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Sweden",
+          "rank": "IX",
+          "name": "F-35A (Финляндия)",
+          "name_i18n": {
+            "ru": "F-35A (Финляндия)",
+            "en": "F-35A (Finland)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_germany",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Germany",
+          "rank": "IX",
+          "name": "F-35A (Германия)",
+          "name_i18n": {
+            "ru": "F-35A (Германия)",
+            "en": "F-35A (Germany)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_italy",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Italy",
+          "rank": "IX",
+          "name": "F-35A (Италия)",
+          "name_i18n": {
+            "ru": "F-35A (Италия)",
+            "en": "F-35A (Italy)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_japan",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Japan",
+          "rank": "IX",
+          "name": "F-35A (Япония)",
+          "name_i18n": {
+            "ru": "F-35A (Япония)",
+            "en": "F-35A (Japan)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_netherlands",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "France",
+          "rank": "IX",
+          "name": "F-35A (Нидерланды)",
+          "name_i18n": {
+            "ru": "F-35A (Нидерланды)",
+            "en": "F-35A (Netherlands)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35a_raaf",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Britain",
+          "rank": "IX",
+          "name": "F-35A (Австралия)",
+          "name_i18n": {
+            "ru": "F-35A (Австралия)",
+            "en": "F-35A (Australia)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_35i_adir",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Israel",
+          "rank": "IX",
+          "name": "F-35I",
+          "name_i18n": {
+            "ru": "F-35I",
+            "en": "F-35I"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "f_4f_kws_lv_wtd61",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Пакетная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Germany",
+          "rank": "VIII",
+          "name": "F-4F KWS LV WTD61 (Германия)",
+          "name_i18n": {
+            "ru": "F-4F KWS LV WTD61 (Германия)",
+            "en": "F-4F KWS LV WTD61 (Germany)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "fr_destroyer_jurien_de_la_graviere_class_duchaffault",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "France",
+          "rank": "II",
+          "name": "Jurien de la Gravière",
+          "name_i18n": {
+            "ru": "Jurien de la Gravière",
+            "en": "Jurien de la Gravière"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "fr_vbci_philoctetes",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Пакетная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "France",
+          "rank": "VII",
+          "name": "VBCI/T40",
+          "name_i18n": {
+            "ru": "VBCI/T40",
+            "en": "VBCI/T40"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "germ_leopard_1a3",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Germany",
+          "rank": "V",
+          "name": "Leopard A3A1",
+          "name_i18n": {
+            "ru": "Leopard A3A1",
+            "en": "Leopard A3A1"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "germ_mkpz_m48a2ga2",
+          "change_type": "rank",
+          "old": "VI",
+          "new": "V",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Germany",
+          "rank": "V",
+          "name": "M48A2 G A2",
+          "name_i18n": {
+            "ru": "M48A2 G A2",
+            "en": "M48A2 G A2"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "germ_sub_type_7",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Germany",
+          "rank": "III",
+          "name": "U-27",
+          "name_i18n": {
+            "ru": "U-27",
+            "en": "U-27"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "germ_sub_type_7b",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Пакетная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Germany",
+          "rank": "IV",
+          "name": "U-45",
+          "name_i18n": {
+            "ru": "U-45",
+            "en": "U-45"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "germ_sub_type_7c_41",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Germany",
+          "rank": "IV",
+          "name": "U-292",
+          "name_i18n": {
+            "ru": "U-292",
+            "en": "U-292"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "germ_sub_type_9c_40",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Germany",
+          "rank": "V",
+          "name": "U-167",
+          "name_i18n": {
+            "ru": "U-167",
+            "en": "U-167"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "germ_type148_marder",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Germany",
+          "rank": "V",
+          "name": "Marder",
+          "name_i18n": {
+            "ru": "Marder",
+            "en": "Marder"
+          },
+          "class": "coastal"
+        },
+        {
+          "unit_id": "it_c1_ariete_hitfact_mk2",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Italy",
+          "rank": "VIII",
+          "name": "C1 Hitfact Mk.2",
+          "name_i18n": {
+            "ru": "C1 Hitfact Mk.2",
+            "en": "C1 Hitfact Mk.2"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "j_15",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Пакетная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "China",
+          "rank": "VIII",
+          "name": "J-15",
+          "name_i18n": {
+            "ru": "J-15",
+            "en": "J-15"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "j_35",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "China",
+          "rank": "IX",
+          "name": "J-35",
+          "name_i18n": {
+            "ru": "J-35",
+            "en": "J-35"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "jp_destroyer_akizuki1959",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Japan",
+          "rank": "IV",
+          "name": "JDS Akizuki",
+          "name_i18n": {
+            "ru": "JDS Akizuki",
+            "en": "JDS Akizuki"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "jp_mmpm",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Japan",
+          "rank": "VII",
+          "name": "MMPM",
+          "name_i18n": {
+            "ru": "MMPM",
+            "en": "MMPM"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "mig_23mld",
+          "change_type": "br",
+          "old": {
+            "ab": 11.7,
+            "rb": 11.7,
+            "sb": 11.3,
+            "ground_rb": 10.7,
+            "ground_sb": 11.3
+          },
+          "new": {
+            "ab": [
+              11.7,
+              12.0
+            ],
+            "rb": [
+              11.7,
+              12.0
+            ],
+            "sb": [
+              11.3,
+              11.7
+            ],
+            "ground_rb": [
+              10.7,
+              11.0
+            ],
+            "ground_sb": [
+              10.7,
+              11.0
+            ],
+            "naval_ab": [
+              11.7,
+              12.0
+            ],
+            "naval_rb": [
+              11.7,
+              12.0
+            ]
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USSR",
+          "rank": "VII",
+          "name": "МиГ-23МЛД",
+          "name_i18n": {
+            "ru": "МиГ-23МЛД",
+            "en": "MiG-23MLD"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "mig_29_9_12",
+          "change_type": "br",
+          "old": {
+            "ab": 12.7,
+            "rb": 12.7,
+            "sb": 12.3,
+            "ground_rb": 11.7,
+            "ground_sb": 12.3
+          },
+          "new": {
+            "ab": [
+              12.3,
+              12.7
+            ],
+            "rb": [
+              12.3,
+              12.7
+            ],
+            "sb": [
+              12.0,
+              12.3
+            ],
+            "ground_rb": [
+              11.3,
+              11.7
+            ],
+            "ground_sb": [
+              11.3,
+              11.7
+            ],
+            "naval_ab": [
+              12.3,
+              12.7
+            ],
+            "naval_rb": [
+              12.3,
+              12.7
+            ]
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USSR",
+          "rank": "VIII",
+          "name": "МиГ-29 (9-12)",
+          "name_i18n": {
+            "ru": "МиГ-29 (9-12)",
+            "en": "MiG-29 (9-12)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "mig_29_9_12_germany",
+          "change_type": "br",
+          "old": {
+            "ab": 12.7,
+            "rb": 12.7,
+            "sb": 12.3,
+            "ground_rb": 11.7,
+            "ground_sb": 12.3
+          },
+          "new": {
+            "ab": [
+              12.3,
+              12.7
+            ],
+            "rb": [
+              12.3,
+              12.7
+            ],
+            "sb": [
+              12.0,
+              12.3
+            ],
+            "ground_rb": [
+              11.3,
+              11.7
+            ],
+            "ground_sb": [
+              11.3,
+              11.7
+            ],
+            "naval_ab": [
+              12.3,
+              12.7
+            ],
+            "naval_rb": [
+              12.3,
+              12.7
+            ]
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Germany",
+          "rank": "VIII",
+          "name": "MiG-29 (9-12A) (Германия)",
+          "name_i18n": {
+            "ru": "MiG-29 (9-12A) (Германия)",
+            "en": "MiG-29 (9-12A) (Germany)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "mig_29_9_12_sniper",
+          "change_type": "br",
+          "old": {
+            "ab": 12.7,
+            "rb": 12.7,
+            "sb": 12.3,
+            "ground_rb": 11.7,
+            "ground_sb": 12.3
+          },
+          "new": {
+            "ab": [
+              12.3,
+              12.7,
+              13.0
+            ],
+            "rb": [
+              12.3,
+              12.7,
+              13.0
+            ],
+            "sb": [
+              12.0,
+              12.3,
+              12.7
+            ],
+            "ground_rb": [
+              11.3,
+              11.7,
+              12.0
+            ],
+            "ground_sb": [
+              11.3,
+              11.7,
+              12.0
+            ],
+            "naval_ab": [
+              12.3,
+              12.7,
+              13.0
+            ],
+            "naval_rb": [
+              12.3,
+              12.7,
+              13.0
+            ]
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Italy",
+          "rank": "VIII",
+          "name": "MiG-29 Sniper",
+          "name_i18n": {
+            "ru": "MiG-29 Sniper",
+            "en": "MiG-29 Sniper"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "mig_29_9_12b_hungary",
+          "change_type": "br",
+          "old": {
+            "ab": 12.7,
+            "rb": 12.7,
+            "sb": 12.3,
+            "ground_rb": 11.7,
+            "ground_sb": 12.3
+          },
+          "new": {
+            "ab": [
+              12.3,
+              12.7
+            ],
+            "rb": [
+              12.3,
+              12.7
+            ],
+            "sb": [
+              12.0,
+              12.3
+            ],
+            "ground_rb": [
+              11.3,
+              11.7
+            ],
+            "ground_sb": [
+              11.3,
+              11.7
+            ],
+            "naval_ab": [
+              12.3,
+              12.7
+            ],
+            "naval_rb": [
+              12.3,
+              12.7
+            ]
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Italy",
+          "rank": "VIII",
+          "name": "MiG-29 (9-12B) (Италия)",
+          "name_i18n": {
+            "ru": "MiG-29 (9-12B) (Италия)",
+            "en": "MiG-29 (9-12B) (Italy)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "mig_29k_india",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Пакетная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Britain",
+          "rank": "VIII",
+          "name": "МиГ-29К (Индия)",
+          "name_i18n": {
+            "ru": "МиГ-29К (Индия)",
+            "en": "MiG-29K (India)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "mig_29m2_egypt",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Пакетная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USSR",
+          "rank": "VIII",
+          "name": "МиГ-29М2 (Египет)",
+          "name_i18n": {
+            "ru": "МиГ-29М2 (Египет)",
+            "en": "MiG-29M2 (Egypt)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "mirage_2000_9ead_uae",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Пакетная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "France",
+          "rank": "VIII",
+          "name": "Mirage 2000-9EAD (ОАЭ)",
+          "name_i18n": {
+            "ru": "Mirage 2000-9EAD (ОАЭ)",
+            "en": "Mirage 2000-9EAD (UAE)"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "p_35a",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USA",
+          "rank": "II",
+          "name": "P-35A",
+          "name_i18n": {
+            "ru": "P-35A",
+            "en": "P-35A"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "saab_jas39e",
+          "change_type": "br",
+          "old": {
+            "ab": 14.7,
+            "rb": 14.7,
+            "sb": 14.7,
+            "ground_rb": 14.0,
+            "ground_sb": 14.7
+          },
+          "new": {
+            "ab": 15.0,
+            "rb": 15.0,
+            "sb": 15.0,
+            "ground_rb": 14.0,
+            "ground_sb": 15.0
+          },
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "Sweden",
+          "rank": "IX",
+          "name": "JAS39E",
+          "name_i18n": {
+            "ru": "JAS39E",
+            "en": "JAS39E"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "su_35s",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USSR",
+          "rank": "IX",
+          "name": "Су-35С",
+          "name_i18n": {
+            "ru": "Су-35С",
+            "en": "Su-35S"
+          },
+          "class": "air"
+        },
+        {
+          "unit_id": "us_cruiser_juneau_class",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USA",
+          "rank": "IV",
+          "name": "USS Juneau",
+          "name_i18n": {
+            "ru": "USS Juneau",
+            "en": "USS Juneau"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "us_m1134",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USA",
+          "rank": "VI",
+          "name": "M1134",
+          "name_i18n": {
+            "ru": "M1134",
+            "en": "M1134"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "us_mark6",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Премиум, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USA",
+          "rank": "IV",
+          "name": "Mark VI",
+          "name_i18n": {
+            "ru": "Mark VI",
+            "en": "Mark VI"
+          },
+          "class": "coastal"
+        },
+        {
+          "unit_id": "us_sub_cachalot",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USA",
+          "rank": "III",
+          "name": "USS Cachalot",
+          "name_i18n": {
+            "ru": "USS Cachalot",
+            "en": "USS Cachalot"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "us_sub_dolphin",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USA",
+          "rank": "V",
+          "name": "USS Dolphin",
+          "name_i18n": {
+            "ru": "USS Dolphin",
+            "en": "USS Dolphin"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "us_sub_plunger",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Пакетная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USA",
+          "rank": "IV",
+          "name": "USS Plunger",
+          "name_i18n": {
+            "ru": "USS Plunger",
+            "en": "USS Plunger"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "us_sub_porpoise",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USA",
+          "rank": "IV",
+          "name": "USS Porpoise",
+          "name_i18n": {
+            "ru": "USS Porpoise",
+            "en": "USS Porpoise"
+          },
+          "class": "bluewater"
+        },
+        {
+          "unit_id": "ussr_t_80bv_rm",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Обычная, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USSR",
+          "rank": "VIII",
+          "name": "Т-80БВ-РМ",
+          "name_i18n": {
+            "ru": "Т-80БВ-РМ",
+            "en": "T-80BV-RM"
+          },
+          "class": "ground"
+        },
+        {
+          "unit_id": "ussr_tk_1003",
+          "change_type": "added",
+          "old": "missing",
+          "new": "present (Премиум, available)",
+          "source_url": "https://warthunder.com/en/game/changelog/current/1930",
+          "source_date": "2026-12-16",
+          "patch_version": "2.63-spectre-35-2026-12-16",
+          "nation": "USSR",
+          "rank": "II",
+          "name": "ТК-1003",
+          "name_i18n": {
+            "ru": "ТК-1003",
+            "en": "TK-1003"
+          },
+          "class": "coastal"
+        }
+      ],
+      "source_url": "https://warthunder.com/en/game/changelog/current/1930"
+    },
     {
       "version": "review-2026-12-10",
       "date": "2026-12-10",
